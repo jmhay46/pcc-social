@@ -169,7 +169,7 @@ class Nothing:
 ENDINGS = {"card": Card, "stamp": Stamp, "ribbon": Ribbon, "none": Nothing}
 
 # Formats to pitch from (see WORKFLOW step 4). Not the same format as either of the last two videos.
-FORMATS = ["question (genuinely open)", "challenge / can you", "relatable fail", "explainer / how it works",
+FORMATS = ["question (genuinely open; never 'X or out?' ball-outcome guesses)", "challenge / can you", "relatable fail", "explainer / how it works",
            "single take, no edits", "split screen (two takes side by side)", "POV text over one play",
            "countdown or list", "story-mode moment", "feature reveal (kit bag, bowling, career)"]
 

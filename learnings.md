@@ -19,6 +19,7 @@ Read before pitching. Update after each 7-day result. Keep it short: replace old
 - Gameplay that looks fake: batter dodging the ball, scoreboards that don't add up, shots going the wrong way off the bat.
 - Flashes, abrupt zoom-blur, the zoom "beat" pulse. Slow-mo unless it's the point.
 - Premises that don't hold up on screen. 8 Dec "Rope or catch?": the flight made it obvious it wasn't a catch, so the question had no tension (Michael). The question has to be genuinely open when it's asked, or it looks made up.
+- **No "X or out?" outcome-guess videos** (four or caught, six or out, rope or catch). Michael, 9 Dec, on "Four or caught?": the answer was obvious before the reveal, and it shouldn't have passed QA. The game's shot panel and the ball's path give it away, and it can't be made reliably open with automated timing. Get questions from other angles (a debate, a "which would you rather", "can you do better"), not by guessing a ball's result.
 - Every video looking the same (Michael, 8 Dec test 2): the same pixel wipes, the same structure, the same end card every time. Vary the format, transitions and ending (`style.pick`); not every video needs an end card.
 - Smash cuts (Michael): hitting the ball, then cutting straight to what happened. Keep a play continuous to its result and speed it up instead (`style.ramp`).
 - Text boxes that aren't centred, words left hanging on their own line, uneven stacked boxes, plain black end cards (Michael rejected both 8 Dec test videos for this).

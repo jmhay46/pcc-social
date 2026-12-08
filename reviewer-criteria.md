@@ -49,6 +49,7 @@ Then the reviewer looks at a contact sheet of frames (every second, plus the fir
 ## Rules (reject if broken)
 
 - Real, unaltered gameplay from the **dev** build; only the tap timing may be automated.
+- No "X or out?" outcome-guess posts: four or caught, six or out, rope or catch, or any post asking the viewer to guess how a ball ends (Michael, 9 Dec: the answer is obvious too early and it can't be made reliably open). Reject at stage 1 and fail at QA.
 - Spoof cricketer names; never show Michael's real name.
 - Music from the game, or new pixel/chiptune made by the rig. No copyrighted audio, and no track reused within 14 videos.
 - No flashes, zoom-blur or zoom "beat" pulses; no slow-mo unless the idea needs it. Pixel-block wipes are fine.
