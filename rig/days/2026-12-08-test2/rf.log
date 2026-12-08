@@ -1,0 +1,8 @@
+batting first after 2 boot(s)
+/tmp/rig/clips/t2f_b0/ 306 frames
+ball 0 ['result', 'FOUR!', 'Slash over point · 67 m', 4, 0, 1] after: ['wait', None, None, 4, 0, 1]
+/tmp/rig/clips/t2f_b1/ 157 frames
+ball 1 ['result', 'BEATEN', 'Swing and a miss', 4, 0, 2] after: ['result', 'BEATEN', 'Swing and a miss', 4, 0, 2]
+/tmp/rig/clips/t2f_b2/ 195 frames
+ball 2 ['result', 'CAUGHT!', 'Taken at First slip', 4, 1, 3] after: ['wait', None, None, 4, 1, 3]
+errors: []
