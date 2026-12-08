@@ -5,7 +5,7 @@ cheering story characters as stickers, pixel fireworks and confetti over a sunse
     card = endcard.EndCard(cta="Tag a mate who'd do this")   # cta is optional, one short line
     im = card.frame(k)              # k = frames since the card started (about 90 frames = 3 s is right)
 
-Use it as the last 2.5 to 3.5 s of every video, entering with a pixel wipe:
+When style.pick() chooses the "card" ending (not every video has one), use it as the last 2.5 to 3.5 s:
     E.wipe(last_gameplay_frame, card.frame(k), (k + 1) / 12)  for the first 12 frames, then card.frame(k).
 
 Characters are drawn by the game itself (its drawChar() and story cast CHARS, dev build), saved once per session

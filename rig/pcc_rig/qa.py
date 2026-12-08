@@ -7,7 +7,8 @@ Hard fails: wrong size or frame rate, no audio, any silence over 0.3 s, black fr
 The contact sheet shows the first 2 seconds every 0.25 s, then one frame a second, with the areas TikTok
 covers shaded red (on-screen text must sit outside them) and a blue centre line (every text box must be
 centred on it). Text layout is also a hard check: render() logs every overlay that is off-centre, too wide
-or outside the safe area to <video>-layout.json, and any entry there is a fail.
+or outside the safe area to <video>-layout.json, and any entry there is a fail. So is any smash cut inside a play
+(a jump forward within one clip; render() logs these too).
 """
 import json, os, re, subprocess, sys
 from PIL import Image, ImageDraw
@@ -55,6 +56,8 @@ def check(p, sheet_path=None):
         L = json.load(open(lay))
         for q in L.get("problems", []):
             fails.append(f"text layout: {q['why']} ({q['w']}x{q['h']} box at {q['cx']},{q['cy']})")
+        for c in L.get("cuts", []):
+            fails.append(f"smash cut inside a play at {c['at']}s ({c['clip']} frame {c['frm']} -> {c['to']}): keep it continuous, speed it up with style.ramp")
     else:
         fails.append("no layout report (render with pcc_rig.edit.render so text centring and safe area are checked)")
     r.update(passed=not fails, fails=fails, notes=notes)

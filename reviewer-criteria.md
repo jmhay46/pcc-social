@@ -21,7 +21,7 @@ Score each 1 to 5, with one line of reasoning per score.
 
 Total out of 40. **A 1 or 2 on criterion 8 is a reject**, whatever the total: a post that confuses people or feels contrived comes across as slop. For every pitch, write one sentence: "A viewer would read this as ..."; if that isn't what the pitch intends, score 8 low.
 
-Pick the top two, but **not two of the same kind** (for example not two "question" posts) unless the gap is big. Flag anything that breaks a rule below as **reject**, whatever its score.
+Pick the top two, but **not two of the same kind**, and not the same format as either of the last two videos (`stats/style-used.csv`, `format` column) (for example not two "question" posts) unless the gap is big. Flag anything that breaks a rule below as **reject**, whatever its score.
 
 ## Stage 2: finished videos (QA, pass or fail)
 
@@ -35,7 +35,9 @@ Then the reviewer looks at a contact sheet of frames (every second, plus the fir
 - **Not broken:** no frozen frames, black frames, glitches, loading screens or stray debug text; ends cleanly.
 - **On-screen text is readable on a phone:** large, high contrast, fully inside the safe area (not under the TikTok buttons on the right or the caption area at the bottom), on screen long enough to read twice.
 - **Text is centred and tidy:** every caption, callout and box is centred left to right on the frame (symmetrical about the blue centre line on the contact sheet). Moving text off-centre to dodge the TikTok buttons is a fail: make it narrower instead. No word left hanging alone on a line; lines in a box are similar lengths and break in sensible places. Boxes stacked together are the same width. Nothing overlaps or covers the icon, another box or the action. Any entry in the QA layout report (`<video>-layout.json`) is a fail.
-- **Designed end card:** the last 2.5 to 3.5 s is the designed end card from `pcc_rig.endcard` (icon, PLAY FREE NOW, bat/bowl, career and story, the web address, cheering characters, fireworks and confetti), entered with a pixel wipe. A plain black or flat screen with text is a fail.
+- **No smash cuts:** once the bat hits the ball (or the ball is bowled), the footage runs on continuously to the result. A long play is sped up (`style.ramp`), never cut from the shot to "what happened". Cuts between two separate deliveries are fine. Any `cuts` entry in the layout report is a fail.
+- **Varied, not samey:** the transition and ending come from `style.pick` (logged in `stats/style-used.csv`) and differ from the last two videos; the structure isn't a copy of the last video's (same hook-counter-payoff-card shape with new footage is a fail).
+- **Ending fits:** one of the `style.ENDINGS`: the full designed end card (`card`), the short `stamp` (icon, PLAY FREE, web address over the dimmed last frame), a web-address `ribbon` over the last gameplay, or `none` (ends on the payoff). Whichever it is, it's designed, centred and readable; a plain black or flat screen with text is a fail.
 - **Gameplay is honest:** the batter really tries to hit the ball, the scoreboard adds up, shots go where the bat sends them.
 - **No real names:** Michael's name never appears (replaced, not blurred); cricketers' names are spoofed.
 - **Length:** 10 to 25 seconds.

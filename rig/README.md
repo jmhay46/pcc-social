@@ -17,8 +17,10 @@ python3 -m pcc_rig.qa videos/<file>.mp4 # QA report + contact sheet (<file>-qa.p
   - `SETUP_EX` starts an exhibition match (format, teams, who bats first). `RENAME` renames an exhibition player in the Editor (always spoofed names).
   - Other modes, from earlier videos (see `legacy/`): career `startCreate()` / `draft` / `draftView()`; story `MACT.stgo("1")`, `STU.first`/`STU.last` (set both), `window.__stPlayLevel(n)`; bowling `bowlClick`, `lockBar1`, `lockBar2`; kit bag `MACT.lkopen`. Exhibition sims: `MACT.exsim`.
 - **`edit.py`**: `fr`, `seq`, `meta`, `result_frame`; text: `caption` (white TikTok boxes), `pill` (big pixel-font callout, `minw` to make a stack one width), `ptxt`, `paste`, `pop`; `wipe` (pixel-block transition), `zoom`, `ease`; audio `Mix`, `music_bed`, `load_wav`; `render(path, n, draw, mix)` (loudness -14 LUFS); `sheet()` preview. `SAFE` is the area TikTok doesn't cover.
+  - **Smash cuts:** while `render()` runs, `fr()` notes any jump forward of more than `MAX_SPEED` (6) frames inside one clip; they go in `<video>-layout.json` as `cuts` and fail QA.
   - **Text layout:** paste all text centred at `E.W / 2`. `caption()` and `pill()` wrap to `TEXT_W` (700 px), the widest centred box that clears TikTok's right-hand buttons, and balance the lines so no word hangs on its own; use `"\n"` to choose the break. `paste()` logs any text that is off-centre, too wide or outside `SAFE` (pass `decor=True` only for pictures like stickers), and `render()` writes it to `<video>-layout.json`, which `qa.py` fails on.
 - **`endcard.py`**: `EndCard(cta=None).frame(k)`, the designed end card for every video: game icon, PLAY FREE NOW, BAT. BOWL. BE THE HERO. / START YOUR CAREER / PLAY THE STORY, the web address, the story cast (Greg, Lachy, Kim) cheering as stickers drawn by the game's own `drawChar()`, pixel fireworks and confetti over a sunset. About 90 frames, pixel wipe in. Stickers are rendered from the dev build once per session into `/tmp/rig/stickers/`.
+- **`style.py`**: variety and continuity. `pick(video, fmt)` chooses a transition and an ending that differ from the last two videos (logged to `stats/style-used.csv`). `TRANSITIONS`: `pixel`, `push`, `rise`, `iris`, `blinds`, `cut` (between deliveries only). `ENDINGS`: `card` (the full end card), `stamp` (about 2 s over the dimmed last frame), `ribbon` (web address over the last gameplay; call `overlay`), `none`. `ramp(clip, a, b, n)` keeps a play continuous, sped up in the middle (max 6x) instead of cutting. `FORMATS` lists formats to pitch from. Worked example: `days/2026-12-08-test2/edit_v2.py`.
 - **`music.py`**: the game's 13 music tracks rendered from the dev build (`game_tracks()`, cached), its sound effects (`sfx("bat")`, six, cheer, ooh, groan, stumps, applause, swing), and `chiptune(seed)`, which writes a new pixel/chiptune track per seed (key, mode, tempo, chords, melody and drums all vary). **Always choose music with `pick(video, mood)`**: it never reuses a track from the last 14 videos, mixes game tracks with new chiptune, and logs to `stats/music-used.csv`.
 - **`qa.py`**: hard checks (size, 30 fps, 10 to 25 s, audio present, no silence over 0.3 s, no black frames, text layout from `-layout.json`), stills listed for the reviewer, and a contact sheet with TikTok's covered areas shaded red and a blue centre line.
 
@@ -29,7 +31,8 @@ python3 -m pcc_rig.qa videos/<file>.mp4 # QA report + contact sheet (<file>-qa.p
 - Spoofed cricketer names; never Michael's real name (replace, don't blur).
 - Payoff or question in the first 2 seconds. Pixel wipes, no flashes, zoom-blur or zoom pulses, no slow-mo unless it's the point.
 - Big, readable text inside `SAFE`, centred, no hanging words. Never call fielders "riders".
-- End on the designed end card (`endcard.py`), never a plain screen.
+- No smash cuts inside a play: keep it continuous and speed it up (`style.ramp`). `render()` logs jumps inside a clip; QA fails them.
+- Vary transitions, endings and structure (`style.pick`). Not every video needs the full end card; never a plain screen.
 
 ## `legacy/`
 

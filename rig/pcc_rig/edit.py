@@ -1,7 +1,8 @@
 """Editing: frames in, a 1080x1920 30 fps mp4 with mixed audio out.
 
-Style rules (Michael): pixel-block wipes are good; no flashes, zoom-blur or zoom "beat" pulses; no slow-mo
-unless the idea needs it; large, clear callouts; music from the first frame to the last.
+Style rules (Michael): no flashes, zoom-blur or zoom "beat" pulses; no slow-mo unless the idea needs it; no smash
+cuts inside a play (speed it up instead: style.ramp); vary transitions and endings (style.pick); large, clear
+callouts; music from the first frame to the last.
 """
 import functools, json, math, os, subprocess, wave
 import numpy as np
@@ -22,6 +23,13 @@ SAFE = dict(top=150, bottom=H - 420, left=60, right=W - 190)
 # centred box can be at most TEXT_W wide. caption() and pill() wrap to fit; paste() checks every overlay.
 TEXT_W = 2 * (SAFE["right"] - W // 2)   # 700
 LAYOUT = []   # problems found by paste(): off-centre or outside SAFE. render() writes them to <video>-layout.json
+# No smash cuts (Michael, 8 Dec): inside one clip (one delivery), footage must run on continuously from the shot to
+# the result. Speed it up (style.ramp) rather than cutting. While render() runs, fr() notes any jump forward of more
+# than MAX_SPEED source frames between consecutive output frames of the same clip; render() writes them to the
+# layout report and qa.py fails on them. Cutting between two different clips (two deliveries) is fine.
+MAX_SPEED = 6
+JUMPS = []
+_RENDER = {"i": None, "seen": {}}
 
 
 # ---------------------------------------------------------------- frames
@@ -37,6 +45,13 @@ def _img(clip, i):
 
 def fr(clip, i):
     """A copy of frame i of a clip (fractional i rounds down)."""
+    o = _RENDER["i"]
+    if o is not None:
+        prev = _RENDER["seen"].get(clip)
+        if prev and prev[0] == o - 1 and int(i) - prev[1] > MAX_SPEED:
+            JUMPS.append((clip, prev[1], int(i), o))
+        if not prev or prev[0] != o:
+            _RENDER["seen"][clip] = (o, int(i))
     return _img(clip, int(i)).copy()
 
 
@@ -238,8 +253,11 @@ def render(path, n, draw, mix, loudness=-14.0):
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                           "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-crf", "18", "-preset", "veryfast",
                           "-pix_fmt", "yuv420p", tmpv], stdin=subprocess.PIPE)
+    JUMPS.clear(); _RENDER["seen"] = {}
     for i in range(n):
+        _RENDER["i"] = i
         p.stdin.write(draw(i).convert("RGB").resize((W, H)).tobytes())
+    _RENDER["i"] = None
     p.stdin.close()
     assert p.wait() == 0
     x = mix.x[: int(n / FPS * SR)]
@@ -253,9 +271,10 @@ def render(path, n, draw, mix, loudness=-14.0):
                     "-af", f"volume={loudness - li:.2f}dB,alimiter=limit=0.84:level=false,aresample=48000",
                     "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", path], check=True)
     os.remove(tmpv); os.remove(tmpa)
-    rep = dict(ok=not LAYOUT, problems=[dict(w=a, h=b, cx=c, cy=d, why=e) for a, b, c, d, e in LAYOUT])
+    rep = dict(ok=not LAYOUT and not JUMPS, problems=[dict(w=a, h=b, cx=c, cy=d, why=e) for a, b, c, d, e in LAYOUT],
+               cuts=[dict(clip=c, frm=a, to=b, at=round(o / FPS, 2)) for c, a, b, o in JUMPS])
     json.dump(rep, open(path.rsplit(".", 1)[0] + "-layout.json", "w"), indent=1)
-    print("rendered", path, f"{n / FPS:.1f}s", "layout OK" if not LAYOUT else f"LAYOUT PROBLEMS: {rep['problems']}", flush=True)
+    print("rendered", path, f"{n / FPS:.1f}s", ("layout OK" if not LAYOUT else f"LAYOUT PROBLEMS: {rep['problems']}") + ("" if not JUMPS else f"; SMASH CUTS: {rep['cuts']}"), flush=True)
     return path
 
 
