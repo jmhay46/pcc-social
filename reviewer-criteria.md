@@ -17,12 +17,17 @@ Score each 1 to 5, with one line of reasoning per score.
 | 5 | **Timely** | Tied to today's cricket: a match today or just played, a moment going round, a fixture coming up. |
 | 6 | **Shows the game honestly** | Real gameplay from the current build, features a new player would care about, nothing faked. |
 | 7 | **Makeable today** | Can be recorded and edited this morning with the rig, without anything the game can't do. |
+| 8 | **Makes sense to a cold viewer** | Someone who has never seen the game understands, beat by beat, what they are looking at and why. The premise is honest: a question post asks something that is genuinely open at the moment it's asked; a "fail" really looks like a fail; the text matches what's on screen. Nothing reads as filler, a stretch or made up. |
 
-Total out of 35. Pick the top two, but **not two of the same kind** (for example not two "question" posts) unless the gap is big. Flag anything that breaks a rule below as **reject**, whatever its score.
+Total out of 40. **A 1 or 2 on criterion 8 is a reject**, whatever the total: a post that confuses people or feels contrived comes across as slop. For every pitch, write one sentence: "A viewer would read this as ..."; if that isn't what the pitch intends, score 8 low.
+
+Pick the top two, but **not two of the same kind** (for example not two "question" posts) unless the gap is big. Flag anything that breaks a rule below as **reject**, whatever its score.
 
 ## Stage 2: finished videos (QA, pass or fail)
 
-The reviewer looks at a contact sheet of frames (every second, plus the first 2 seconds frame by frame, with TikTok's covered areas shaded red and a blue centre line), the audio levels, the layout report, and the caption. Judge every frame that has text on it, including the end card. **Any fail sends the video back** for a fix (at most two rounds; after that it goes to Michael marked "did not pass QA").
+**First, the cold read (before anything else).** The reviewer is given only the contact sheet and the caption, not the pitch or the maker's notes, and writes down what a first-time viewer would understand at each beat: what's happening, what the text is asking or claiming, and how they'd feel at the end. Then it compares that with the intent. If the two don't match, the video fails on **Makes sense**.
+
+Then the reviewer looks at a contact sheet of frames (every second, plus the first 2 seconds frame by frame, with TikTok's covered areas shaded red and a blue centre line), the audio levels, the layout report, and the caption. Judge every frame that has text on it, including the end card. **Any fail sends the video back** for a fix (at most two rounds; after that it goes to Michael marked "did not pass QA").
 
 - **Hook:** the first 2 seconds show the payoff or a clear question.
 - **Music plays the whole time:** no silent gap anywhere, no cut-off at the end (audio checked for silence over 0.3 s).
@@ -35,6 +40,8 @@ The reviewer looks at a contact sheet of frames (every second, plus the first 2 
 - **No real names:** Michael's name never appears (replaced, not blurred); cricketers' names are spoofed.
 - **Length:** 10 to 25 seconds.
 - **Caption:** follows the format below.
+- **Makes sense (cold read):** the viewer's read matches the intent. Each beat follows from the last; the text agrees with what's on screen; a reason to keep watching is clear. For a question or prediction post, the answer is **genuinely uncertain at the moment the question is asked** (both answers plausible from what's on screen); if the picture already gives it away, it fails. A "fail" or "near miss" must look like one without the caption. Any moment a viewer could fairly think "that's obviously staged", "what am I looking at?" or "so what?" is a fail.
+- **Intentional, not slop:** every shot and line earns its place; no padding, no repeated footage without a reason, no generic text that could go on any video. If you can't say in one sentence why each beat is there, fail it.
 - **Gut check:** would the target audience watch to the end? One sentence on why or why not.
 
 ## Rules (reject if broken)

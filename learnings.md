@@ -17,6 +17,7 @@ Read before pitching. Update after each 7-day result. Keep it short: replace old
 - Photos and stills.
 - Gameplay that looks fake: batter dodging the ball, scoreboards that don't add up, shots going the wrong way off the bat.
 - Flashes, abrupt zoom-blur, the zoom "beat" pulse. Slow-mo unless it's the point.
+- Premises that don't hold up on screen. 8 Dec "Rope or catch?": the flight made it obvious it wasn't a catch, so the question had no tension (Michael). The question has to be genuinely open when it's asked, or it looks made up.
 - Text boxes that aren't centred, words left hanging on their own line, uneven stacked boxes, plain black end cards (Michael rejected both 8 Dec test videos for this).
 - TikTok ads optimised for likes: high like rate, very low watch-through. Judge by visits and plays, not likes.
 
