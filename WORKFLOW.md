@@ -3,7 +3,7 @@
 Organic posting for Pixel Cricket Club: **two posts a day**, each going to TikTok and Instagram. Times are Melbourne/Sydney.
 
 ```
-05:45  Stats sync (scheduled)      Buffer stats -> stats/*.csv here + Supabase social_posts
+05:43  Stats sync (scheduled)      Buffer stats -> stats/*.csv here + Supabase social_posts
 07:00  Morning run (scheduled)     review -> research -> 5 ideas -> reviewer picks 2
                                    -> make 2 videos -> reviewer QA -> captions -> commit
 ~08:00 Notification to Michael     "2 posts ready for review"
