@@ -8,6 +8,9 @@ Read before pitching. Update after each 7-day result. Keep it short: replace old
 - Questions that invite a comment ("six or out?", "can you do better?").
 - Showing the actual features being talked about: kit bag spin, story cutscenes, bowling, exhibition setup.
 - Pixel-block wipes, large clear callouts, our own chiptune at high energy.
+- Moment clips (a fail, a near miss, a close call) hold viewers 7 to 9 s on TikTok. Launch, trailer and announcement posts hold about 2 to 3 s: people scroll past anything that looks like an ad.
+- Comments come from a direct question or a relatable fail (six or out: 8, "hate when this happens": 10).
+- TikTok reaches about 3 to 5 times more people than Instagram for the same video.
 
 ## What doesn't
 - Photos and stills.
