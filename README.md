@@ -6,6 +6,8 @@ This repo is public so Buffer can fetch the videos. Keep it free of secrets, key
 
 ## Daily loop
 
+Full detail in `WORKFLOW.md`; the reviewer's checklist and caption format are in `reviewer-criteria.md`.
+
 1. **Research**: cricket news, fixtures and current TikTok/Reels trends. Read `learnings.md` and the last few logs.
 2. **Pitch**: five ideas, each with a hook (payoff in the first 2 seconds), the gameplay needed and the call to action.
 3. **Review**: a separate reviewer scores the five against `reviewer-criteria.md` and ranks them.
@@ -18,6 +20,7 @@ This repo is public so Buffer can fetch the videos. Keep it free of secrets, key
 ## Layout
 
 - `learnings.md`: what works and what doesn't, kept short and current.
+- `stats/posts.csv`: every post with its latest Buffer numbers and our kind tag (edit the tag by hand if it's wrong). `stats/history.csv`: one row per post per daily sync, to see growth. Made by `scripts/buffer_stats.py`.
 - `reviewer-criteria.md`: how ideas are scored.
 - `logs/YYYY-MM-DD.md`: one file per day: research, pitches, scores, pick, post details, results.
 - `videos/YYYY-MM-DD-name.mp4`: the date prefix drives cleanup. Link for Buffer: `https://raw.githubusercontent.com/jmhay46/pcc-social/main/videos/<file>`.
