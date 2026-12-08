@@ -1,0 +1,32 @@
+# Learnings
+
+Read before pitching. Update after each 7-day result. Keep it short: replace old lines rather than piling up.
+
+## What works
+- Best organic posts so far: "rain on 99*" and "Shane Warne 99*". Both are a tense moment with a payoff people want to see.
+- Hook: show the payoff in the first 2 seconds, then make people watch to the end.
+- Questions that invite a comment ("six or out?", "can you do better?").
+- Showing the actual features being talked about: kit bag spin, story cutscenes, bowling, exhibition setup.
+- Pixel-block wipes, large clear callouts, our own chiptune at high energy.
+
+## What doesn't
+- Photos and stills.
+- Gameplay that looks fake: batter dodging the ball, scoreboards that don't add up, shots going the wrong way off the bat.
+- Flashes, abrupt zoom-blur, the zoom "beat" pulse. Slow-mo unless it's the point.
+- TikTok ads optimised for likes: high like rate, very low watch-through. Judge by visits and plays, not likes.
+
+## Rules
+- Real, unaltered gameplay. Only the tap timing may be automated.
+- Spoof cricketer names. Never show Michael's real name: replace it, don't blur it.
+- Never call fielders "riders".
+- Our own pixel/chiptune music only (also avoids TikTok sound-library limits on auto-publish).
+- Say plainly in the log what was staged.
+
+## Benchmarks (site, all time to 8 Dec 2026, new players)
+| Channel | Played 1+ min | 10+ min | 60+ min | Came back |
+|---|---|---|---|---|
+| Instagram ads | 59% | 29% | 12% | 18% |
+| Google search | 94% | 70% | 41% | 52% |
+| Direct | 68% | 50% | 32% | 39% |
+
+Bio link: `https://pixelcricketclub.com/?utm_source=tiktok&utm_medium=social` (Instagram: `utm_source=instagram`).

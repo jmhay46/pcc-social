@@ -1,0 +1,28 @@
+name: Delete videos older than 7 days
+
+on:
+  schedule:
+    - cron: "17 16 * * *"   # about 3am Sydney
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Delete old post releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          cutoff=$(date -u -d '7 days ago' +%s)
+          gh release list --repo "$REPO" --limit 200 --json tagName,createdAt \
+            --jq '.[] | select(.tagName | startswith("post-")) | "\(.tagName) \(.createdAt)"' |
+          while read -r tag created; do
+            if [ "$(date -u -d "$created" +%s)" -lt "$cutoff" ]; then
+              echo "Deleting $tag ($created)"
+              gh release delete "$tag" --repo "$REPO" --yes --cleanup-tag
+            fi
+          done
