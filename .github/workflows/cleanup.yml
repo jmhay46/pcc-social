@@ -12,17 +12,29 @@ jobs:
   cleanup:
     runs-on: ubuntu-latest
     steps:
-      - name: Delete old post releases
-        env:
-          GH_TOKEN: ${{ github.token }}
-          REPO: ${{ github.repository }}
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Delete old videos and squash history
         run: |
-          cutoff=$(date -u -d '7 days ago' +%s)
-          gh release list --repo "$REPO" --limit 200 --json tagName,createdAt \
-            --jq '.[] | select(.tagName | startswith("post-")) | "\(.tagName) \(.createdAt)"' |
-          while read -r tag created; do
-            if [ "$(date -u -d "$created" +%s)" -lt "$cutoff" ]; then
-              echo "Deleting $tag ($created)"
-              gh release delete "$tag" --repo "$REPO" --yes --cleanup-tag
+          cutoff=$(date -u -d '7 days ago' +%Y-%m-%d)
+          removed=0
+          for f in videos/*.mp4; do
+            [ -e "$f" ] || continue
+            d=$(basename "$f" | cut -c1-10)   # files are named YYYY-MM-DD-name.mp4
+            if [[ "$d" < "$cutoff" ]]; then
+              echo "Deleting $f"
+              git rm -q "$f"
+              removed=1
             fi
           done
+          if [ "$removed" = 0 ]; then echo "Nothing older than $cutoff"; exit 0; fi
+
+          # Replace history with one commit of the current files, so deleted
+          # videos don't stay in the repo. Logs and learnings are kept as files.
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git checkout -q --orphan squashed
+          git commit -q -m "Videos older than $cutoff removed; history squashed"
+          git push -f origin squashed:main
