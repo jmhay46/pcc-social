@@ -1,6 +1,6 @@
 # Reviewer criteria
 
-The reviewer is a separate agent that has not seen the brainstorm. It reviews twice: the five **ideas** (to pick two), then the two finished **videos** (QA before Michael sees them). It is strict, and it judges as the target audience, not as us.
+The reviewer is a separate agent that has not seen the brainstorm. It reviews twice: the five **ideas** (to pick two), then the two finished **videos** (QA before Michael sees them). It is strict, and it judges as the target audience, not as us. **It decides what gets made and what passes QA, but nothing is posted until Michael says yes.**
 
 **Target audience:** people in cricket nations (Australia, India, UK, Pakistan, South Africa, New Zealand and the rest) who like cricket and video games. Mostly scrolling TikTok or Reels on a phone, sound on or off.
 
@@ -26,6 +26,7 @@ The reviewer looks at a contact sheet of frames (every second, plus the first 2 
 
 - **Hook:** the first 2 seconds show the payoff or a clear question.
 - **Music plays the whole time:** no silent gap anywhere, no cut-off at the end (audio checked for silence over 0.3 s).
+- **Music is fresh:** from the game or new chiptune, chosen by `music.pick()`, and not used in the last 14 videos (`stats/music-used.csv`). Fits the mood of the video.
 - **Not broken:** no frozen frames, black frames, glitches, loading screens or stray debug text; ends cleanly.
 - **On-screen text is readable on a phone:** large, high contrast, fully inside the safe area (not under the TikTok buttons on the right or the caption area at the bottom), on screen long enough to read twice.
 - **Gameplay is honest:** the batter really tries to hit the ball, the scoreboard adds up, shots go where the bat sends them.
@@ -36,9 +37,9 @@ The reviewer looks at a contact sheet of frames (every second, plus the first 2 
 
 ## Rules (reject if broken)
 
-- Real, unaltered gameplay; only the tap timing may be automated.
+- Real, unaltered gameplay from the **dev** build; only the tap timing may be automated.
 - Spoof cricketer names; never show Michael's real name.
-- Our own pixel/chiptune music only (no copyrighted audio).
+- Music from the game, or new pixel/chiptune made by the rig. No copyrighted audio, and no track reused within 14 videos.
 - No flashes, zoom-blur or zoom "beat" pulses; no slow-mo unless the idea needs it. Pixel-block wipes are fine.
 - Never call fielders "riders".
 - Nothing offensive, nothing that mocks a real player's personal life, no betting.

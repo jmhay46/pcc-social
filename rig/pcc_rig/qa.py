@@ -1,0 +1,79 @@
+"""Checks a finished video before Michael sees it. Produces a report and a contact sheet for the reviewer.
+
+  python3 -m pcc_rig.qa videos/2026-12-09-a-name.mp4
+
+Hard fails: wrong size or frame rate, no audio, any silence over 0.3 s, black frames, length outside
+10 to 25 s. Freezes over 1.5 s are listed for the reviewer to judge (a held result can be on purpose).
+The contact sheet shows the first 2 seconds every 0.25 s, then one frame a second, with the areas TikTok
+covers shaded red: on-screen text must sit outside them.
+"""
+import json, re, subprocess, sys
+from PIL import Image, ImageDraw
+from .edit import SAFE, W, H
+
+
+def _probe(p):
+    j = json.loads(subprocess.check_output(["ffprobe", "-v", "error", "-show_streams", "-show_format", "-of", "json", p]))
+    v = next((s for s in j["streams"] if s["codec_type"] == "video"), {})
+    a = next((s for s in j["streams"] if s["codec_type"] == "audio"), None)
+    num, den = (v.get("r_frame_rate") or "0/1").split("/")
+    return dict(w=v.get("width"), h=v.get("height"), fps=round(int(num) / int(den), 2), dur=float(j["format"]["duration"]), audio=bool(a))
+
+
+def _filter(p, vf=None, af=None):
+    cmd = ["ffmpeg", "-hide_banner", "-nostats", "-i", p] + (["-vf", vf] if vf else []) + (["-af", af] if af else []) + ["-f", "null", "-"]
+    return subprocess.run(cmd, capture_output=True, text=True).stderr
+
+
+def check(p, sheet_path=None):
+    r = _probe(p)
+    fails, notes = [], []
+    if (r["w"], r["h"]) != (W, H): fails.append(f"size {r['w']}x{r['h']}, want {W}x{H}")
+    if abs(r["fps"] - 30) > 0.1: fails.append(f"frame rate {r['fps']}")
+    if not 10 <= r["dur"] <= 25: fails.append(f"length {r['dur']:.1f}s (want 10 to 25)")
+    if not r["audio"]:
+        fails.append("no audio")
+    else:
+        s = _filter(p, af="silencedetect=noise=-40dB:d=0.3")
+        sil = [(float(a), float(b)) for a, b in zip(re.findall(r"silence_start: ([\d.]+)", s), re.findall(r"silence_end: ([\d.]+)", s))]
+        tail = re.findall(r"silence_start: ([\d.]+)", s)
+        if len(tail) > len(sil): sil.append((float(tail[-1]), r["dur"]))
+        if sil: fails.append("silence (music stops) at " + ", ".join(f"{a:.1f}-{b:.1f}s" for a, b in sil))
+        l = _filter(p, af="ebur128")
+        li = re.findall(r"I:\s+(-?[\d.]+) LUFS", l)
+        r["lufs"] = float(li[-1]) if li else None
+    b = _filter(p, vf="blackdetect=d=0.1:pix_th=0.06")
+    bl = re.findall(r"black_start:([\d.]+) black_end:([\d.]+)", b)
+    if bl: fails.append("black frames at " + ", ".join(f"{float(a):.1f}-{float(c):.1f}s" for a, c in bl))
+    fz = _filter(p, vf="freezedetect=n=0.002:d=1.5")
+    fs = re.findall(r"freeze_start: ([\d.]+)", fz); fe = re.findall(r"freeze_end: ([\d.]+)", fz)
+    if fs: notes.append("still picture (check it's on purpose) at " + ", ".join(f"{float(a):.1f}-{float(c):.1f}s" for a, c in zip(fs, fe + [str(r['dur'])])))
+    r.update(passed=not fails, fails=fails, notes=notes)
+    if sheet_path:
+        r["sheet"] = sheet(p, r["dur"], sheet_path)
+    return r
+
+
+def sheet(p, dur, path):
+    times = [i * 0.25 for i in range(9)] + [float(t) for t in range(3, int(dur) + 1)]
+    times = [t for t in times if t < dur - 0.05] + [dur - 0.1]
+    tw, th, cols = 216, 384, 8
+    s = Image.new("RGB", (cols * tw, ((len(times) + cols - 1) // cols) * (th + 18)), "white")
+    d = ImageDraw.Draw(s)
+    for j, t in enumerate(times):
+        raw = subprocess.check_output(["ffmpeg", "-loglevel", "error", "-ss", f"{t:.2f}", "-i", p, "-frames:v", "1", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"])
+        im = Image.frombytes("RGB", (W, H), raw).convert("RGBA")
+        ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); o = ImageDraw.Draw(ov)
+        o.rectangle([0, SAFE["bottom"], W, H], fill=(255, 0, 0, 55)); o.rectangle([SAFE["right"], 600, W, SAFE["bottom"]], fill=(255, 0, 0, 55))
+        o.rectangle([0, 0, W, SAFE["top"]], fill=(255, 0, 0, 40))
+        im = Image.alpha_composite(im, ov).convert("RGB").resize((tw, th))
+        x, y = (j % cols) * tw, (j // cols) * (th + 18)
+        s.paste(im, (x, y + 18)); d.text((x + 4, y + 2), f"{t:.2f}s", fill="black")
+    s.save(path)
+    return path
+
+
+if __name__ == "__main__":
+    for v in sys.argv[1:]:
+        r = check(v, v.rsplit(".", 1)[0] + "-qa.png")
+        print(json.dumps(r, indent=1))

@@ -1,0 +1,32 @@
+# The rig: recording and editing tools
+
+Everything needed to turn **real gameplay from the dev build** into a 1080x1920, 30 fps TikTok/Reels video.
+
+```
+bash rig/setup.sh                       # once per session: Python packages, Chromium, ffmpeg, checks the game clone
+cd rig && python3 examples/demo.py record && python3 examples/demo.py edit /tmp/rig/demo.mp4   # smoke test
+python3 -m pcc_rig.qa videos/<file>.mp4 # QA report + contact sheet (<file>-qa.png) for the reviewer
+```
+
+## Pieces (`rig/pcc_rig/`)
+
+- **`record.py`**: opens the game from `/home/claude/pcc-dev/public/` (set `PCC_PUBLIC` to change) in a phone-shaped browser with no network, freezes its clock and steps it 1/30 s per frame, saving JPEG frames to `/tmp/rig/clips/<name>/` with a `meta.json` of game state per frame.
+  - `boot()`, `adv()`, `Rec`, `record_ball()` (one delivery, guard to result).
+  - `HOOK` swings automatically when the ball is `lead` seconds away (0.17 is on time). Only the timing is automated: where the ball goes is the game's own physics. `TAP` answers the phone "tap to face" card.
+  - `SETUP_EX` starts an exhibition match (format, teams, who bats first). `RENAME` renames an exhibition player in the Editor (always spoofed names).
+  - Other modes, from earlier videos (see `legacy/`): career `startCreate()` / `draft` / `draftView()`; story `MACT.stgo("1")`, `STU.first`/`STU.last` (set both), `window.__stPlayLevel(n)`; bowling `bowlClick`, `lockBar1`, `lockBar2`; kit bag `MACT.lkopen`. Exhibition sims: `MACT.exsim`.
+- **`edit.py`**: `fr`, `seq`, `meta`, `result_frame`; text: `caption` (white TikTok boxes), `pill` (big pixel-font callout), `ptxt`, `paste`, `pop`; `wipe` (pixel-block transition), `zoom`, `ease`; audio `Mix`, `music_bed`, `load_wav`; `render(path, n, draw, mix)` (loudness -14 LUFS); `sheet()` preview. `SAFE` is the area TikTok doesn't cover: keep text inside it.
+- **`music.py`**: the game's 13 music tracks rendered from the dev build (`game_tracks()`, cached), its sound effects (`sfx("bat")`, six, cheer, ooh, groan, stumps, applause, swing), and `chiptune(seed)`, which writes a new pixel/chiptune track per seed (key, mode, tempo, chords, melody and drums all vary). **Always choose music with `pick(video, mood)`**: it never reuses a track from the last 14 videos, mixes game tracks with new chiptune, and logs to `stats/music-used.csv`.
+- **`qa.py`**: hard checks (size, 30 fps, 10 to 25 s, audio present, no silence over 0.3 s, no black frames), stills listed for the reviewer, and a contact sheet with TikTok's covered areas shaded red.
+
+## Rules for every video
+
+- Real gameplay from the **dev** build, recorded here. No faked results; the batter really tries to hit the ball; the scoreboard must add up.
+- Music from the game or new chiptune from `music.py`, through `pick()`. Never copyrighted audio. Music from the first frame to the last.
+- Spoofed cricketer names; never Michael's real name (replace, don't blur).
+- Payoff or question in the first 2 seconds. Pixel wipes, no flashes, zoom-blur or zoom pulses, no slow-mo unless it's the point.
+- Big, readable text inside `SAFE`. Never call fielders "riders".
+
+## `legacy/`
+
+Scripts from the first videos (Dec 2026), kept as worked examples of other modes and edits: `cap_*.py` record matches, career, kit bag, story and bowling; `ed_*.py` are full edits (trailer, sim, century, "we listened"). They use older import paths (`/tmp/w3`, `/tmp/work`); copy the ideas, not the paths.

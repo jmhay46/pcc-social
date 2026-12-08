@@ -6,7 +6,7 @@ This repo is public so Buffer can fetch the videos. Keep it free of secrets, key
 
 ## Daily loop
 
-Full detail in `WORKFLOW.md`; the reviewer's checklist and caption format are in `reviewer-criteria.md`.
+Full detail in `WORKFLOW.md`; the recording and editing tools are in `rig/` (see `rig/README.md`); the reviewer's checklist and caption format are in `reviewer-criteria.md`.
 
 1. **Research**: cricket news, fixtures and current TikTok/Reels trends. Read `learnings.md` and the last few logs.
 2. **Pitch**: five ideas, each with a hook (payoff in the first 2 seconds), the gameplay needed and the call to action.

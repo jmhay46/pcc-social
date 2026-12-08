@@ -19,10 +19,10 @@ Read before pitching. Update after each 7-day result. Keep it short: replace old
 - TikTok ads optimised for likes: high like rate, very low watch-through. Judge by visits and plays, not likes.
 
 ## Rules
-- Real, unaltered gameplay. Only the tap timing may be automated.
+- Real, unaltered gameplay from the dev build. Only the tap timing may be automated.
 - Spoof cricketer names. Never show Michael's real name: replace it, don't blur it.
 - Never call fielders "riders".
-- Our own pixel/chiptune music only (also avoids TikTok sound-library limits on auto-publish).
+- Game music or new chiptune only, different every time (also avoids TikTok sound-library limits on auto-publish).
 - Say plainly in the log what was staged.
 
 ## Benchmarks (site, all time to 8 Dec 2026, new players)
