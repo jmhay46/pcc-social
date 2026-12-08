@@ -18,6 +18,10 @@ GOLD, RED, INK, WHITE, BLUE = (242, 205, 85), (201, 60, 50), (20, 18, 28), (255,
 
 # TikTok/Reels covers these areas with its own buttons and caption: keep text out of them.
 SAFE = dict(top=150, bottom=H - 420, left=60, right=W - 190)
+# All text is centred on the frame (x = 540). The right-hand TikTok buttons start at SAFE["right"], so a
+# centred box can be at most TEXT_W wide. caption() and pill() wrap to fit; paste() checks every overlay.
+TEXT_W = 2 * (SAFE["right"] - W // 2)   # 700
+LAYOUT = []   # problems found by paste(): off-centre or outside SAFE. render() writes them to <video>-layout.json
 
 
 # ---------------------------------------------------------------- frames
@@ -87,7 +91,7 @@ def wipe(a, b, t):
 
 
 # ---------------------------------------------------------------- text
-def _wrap(text, f, maxw):
+def _greedy(text, f, maxw):
     out, cur = [], ""
     for w in text.split():
         t = (cur + " " + w).strip()
@@ -99,11 +103,30 @@ def _wrap(text, f, maxw):
     return out + [cur]
 
 
-def caption(text, size=58, maxw=820):
-    """White rounded boxes with black text (the TikTok caption look)."""
+def _wrap(text, f, maxw):
+    """Wrap to the fewest lines that fit maxw, then balance them so lines are similar lengths:
+    never one long line with a word left hanging underneath. Put "\n" in the text to choose the breaks
+    yourself (e.g. "Your Test debut.\nFirst ball."); each line is still wrapped if it is too wide."""
+    if "\n" in text:
+        return [l for part in text.split("\n") for l in _wrap(part.strip(), f, maxw)]
+    lines = _greedy(text, f, maxw)
+    if len(lines) == 1:
+        return lines
+    lo, hi = max(f.getlength(w) for w in text.split()), maxw
+    while hi - lo > 2:
+        mid = (lo + hi) / 2
+        if len(_greedy(text, f, mid)) <= len(lines):
+            hi = mid
+        else:
+            lo = mid
+    return _greedy(text, f, hi)
+
+
+def caption(text, size=58, maxw=TEXT_W):
+    """White rounded boxes with black text (the TikTok caption look). The whole box fits in maxw."""
     f = ImageFont.truetype(FB, size)
-    lines = _wrap(text, f, maxw)
     lh, pad = int(size * 1.32), int(size * 0.42)
+    lines = _wrap(text, f, maxw - 2 * pad)
     ws = [f.getlength(l) for l in lines]
     bw, bh = int(max(ws) + 2 * pad), lh * len(lines) + pad
     im = Image.new("RGBA", (bw, bh))
@@ -116,20 +139,22 @@ def caption(text, size=58, maxw=820):
     return im
 
 
-def pill(text, size=96, maxw=860, fg=INK, bg=GOLD):
-    """Big pixel-font callout in a box with a hard drop shadow (game style)."""
+def pill(text, size=96, maxw=TEXT_W, fg=INK, bg=GOLD, minw=0):
+    """Big pixel-font callout in a box with a hard drop shadow (game style). The whole box fits in maxw."""
     f = ImageFont.truetype(PX, size)
-    lines = _wrap(text, f, maxw - 60)
+    lines = _wrap(text, f, maxw - 84)
     pad, lh = 30, int(size * 1.05)
-    bw = int(max(f.getlength(l) for l in lines) + 2 * pad)
+    bw = max(int(minw), int(max(f.getlength(l) for l in lines) + 2 * pad))   # minw: make a stack of pills one width
     bh = lh * len(lines) + int(size * 0.45)
-    im = Image.new("RGBA", (bw + 12, bh + 12), (0, 0, 0, 0))
+    # 12 px transparent margin on the left balances the shadow on the right, so the face of the box
+    # (not box + shadow) is what sits on the centre line.
+    im = Image.new("RGBA", (bw + 24, bh + 12), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
-    d.rectangle([12, 12, bw + 11, bh + 11], fill=INK + (255,))
-    d.rectangle([0, 0, bw - 1, bh - 1], fill=tuple(bg) + (255,))
-    d.rectangle([0, 0, bw - 1, bh - 1], outline=INK + (255,), width=6)
+    d.rectangle([24, 12, bw + 23, bh + 11], fill=INK + (255,))
+    d.rectangle([12, 0, bw + 11, bh - 1], fill=tuple(bg) + (255,))
+    d.rectangle([12, 0, bw + 11, bh - 1], outline=INK + (255,), width=6)
     for i, l in enumerate(lines):
-        d.text(((bw - f.getlength(l)) / 2, int(size * 0.12) + i * lh), l, font=f, fill=fg)
+        d.text((12 + (bw - f.getlength(l)) / 2, int(size * 0.12) + i * lh), l, font=f, fill=fg)
     return im
 
 
@@ -145,8 +170,19 @@ def ptxt(text, size, fill=WHITE, shadow=10):
     return im
 
 
-def paste(frame, overlay, cx, cy, scale=1.0):
-    """Paste an RGBA overlay centred on (cx, cy)."""
+def paste(frame, overlay, cx, cy, scale=1.0, decor=False):
+    """Paste an RGBA overlay centred on (cx, cy). Text must be centred on the frame (cx = W/2) and inside
+    SAFE; anything else is logged to LAYOUT and fails QA. decor=True skips the check (stickers, confetti)."""
+    if not decor and scale == 1.0:
+        x0, y0 = cx - overlay.width / 2, cy - overlay.height / 2
+        x1, y1 = x0 + overlay.width, y0 + overlay.height
+        why = []
+        if abs(cx - W / 2) > 2: why.append(f"not centred (x={cx:.0f}, want {W // 2})")
+        if x0 < SAFE["left"] - 13 or x1 > SAFE["right"] + 13: why.append(f"too wide ({overlay.width}px, max {TEXT_W})")
+        if y0 < SAFE["top"] or y1 > SAFE["bottom"]: why.append(f"outside safe top/bottom (y {y0:.0f}-{y1:.0f})")
+        if why:
+            k = (overlay.width, overlay.height, round(cx), round(cy), "; ".join(why))
+            if k not in LAYOUT: LAYOUT.append(k)
     if scale != 1:
         overlay = overlay.resize((max(1, int(overlay.width * scale)), max(1, int(overlay.height * scale))), Image.BICUBIC)
     frame.paste(overlay, (int(cx - overlay.width / 2), int(cy - overlay.height / 2)), overlay)
@@ -217,7 +253,9 @@ def render(path, n, draw, mix, loudness=-14.0):
                     "-af", f"volume={loudness - li:.2f}dB,alimiter=limit=0.84:level=false,aresample=48000",
                     "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", path], check=True)
     os.remove(tmpv); os.remove(tmpa)
-    print("rendered", path, f"{n / FPS:.1f}s", flush=True)
+    rep = dict(ok=not LAYOUT, problems=[dict(w=a, h=b, cx=c, cy=d, why=e) for a, b, c, d, e in LAYOUT])
+    json.dump(rep, open(path.rsplit(".", 1)[0] + "-layout.json", "w"), indent=1)
+    print("rendered", path, f"{n / FPS:.1f}s", "layout OK" if not LAYOUT else f"LAYOUT PROBLEMS: {rep['problems']}", flush=True)
     return path
 
 

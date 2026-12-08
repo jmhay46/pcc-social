@@ -12,12 +12,15 @@ python3 -m pcc_rig.qa videos/<file>.mp4 # QA report + contact sheet (<file>-qa.p
 
 - **`record.py`**: opens the game from `/home/claude/pcc-dev/public/` (set `PCC_PUBLIC` to change) in a phone-shaped browser with no network, freezes its clock and steps it 1/30 s per frame, saving JPEG frames to `/tmp/rig/clips/<name>/` with a `meta.json` of game state per frame.
   - `boot()`, `adv()`, `Rec`, `record_ball()` (one delivery, guard to result).
-  - `HOOK` swings automatically when the ball is `lead` seconds away (0.17 is on time). Only the timing is automated: where the ball goes is the game's own physics. `TAP` answers the phone "tap to face" card.
+  - `HOOK` swings automatically when the ball is `lead` seconds away (0.17 is on time). Only the timing is automated: where the ball goes is the game's own physics. `TAP` answers the phone "tap to face" card. Set `window.__kind` ('loft', 'drive') before it. 8 Dec: lofts at 0.17 kept missing or edging; 0.11 gave a lofted four and a catch. Early swings (0.30) give plays-and-misses and bowleds.
+  - `boot_batting(p, fmt, my, opp)` starts an exhibition where we bat first. Tests ignore SETUP_EX's first-bat option and use the game's random toss, so it reloads until "You bat first".
   - `SETUP_EX` starts an exhibition match (format, teams, who bats first). `RENAME` renames an exhibition player in the Editor (always spoofed names).
   - Other modes, from earlier videos (see `legacy/`): career `startCreate()` / `draft` / `draftView()`; story `MACT.stgo("1")`, `STU.first`/`STU.last` (set both), `window.__stPlayLevel(n)`; bowling `bowlClick`, `lockBar1`, `lockBar2`; kit bag `MACT.lkopen`. Exhibition sims: `MACT.exsim`.
-- **`edit.py`**: `fr`, `seq`, `meta`, `result_frame`; text: `caption` (white TikTok boxes), `pill` (big pixel-font callout), `ptxt`, `paste`, `pop`; `wipe` (pixel-block transition), `zoom`, `ease`; audio `Mix`, `music_bed`, `load_wav`; `render(path, n, draw, mix)` (loudness -14 LUFS); `sheet()` preview. `SAFE` is the area TikTok doesn't cover: keep text inside it.
+- **`edit.py`**: `fr`, `seq`, `meta`, `result_frame`; text: `caption` (white TikTok boxes), `pill` (big pixel-font callout, `minw` to make a stack one width), `ptxt`, `paste`, `pop`; `wipe` (pixel-block transition), `zoom`, `ease`; audio `Mix`, `music_bed`, `load_wav`; `render(path, n, draw, mix)` (loudness -14 LUFS); `sheet()` preview. `SAFE` is the area TikTok doesn't cover.
+  - **Text layout:** paste all text centred at `E.W / 2`. `caption()` and `pill()` wrap to `TEXT_W` (700 px), the widest centred box that clears TikTok's right-hand buttons, and balance the lines so no word hangs on its own; use `"\n"` to choose the break. `paste()` logs any text that is off-centre, too wide or outside `SAFE` (pass `decor=True` only for pictures like stickers), and `render()` writes it to `<video>-layout.json`, which `qa.py` fails on.
+- **`endcard.py`**: `EndCard(cta=None).frame(k)`, the designed end card for every video: game icon, PLAY FREE NOW, BAT. BOWL. BE THE HERO. / START YOUR CAREER / PLAY THE STORY, the web address, the story cast (Greg, Lachy, Kim) cheering as stickers drawn by the game's own `drawChar()`, pixel fireworks and confetti over a sunset. About 90 frames, pixel wipe in. Stickers are rendered from the dev build once per session into `/tmp/rig/stickers/`.
 - **`music.py`**: the game's 13 music tracks rendered from the dev build (`game_tracks()`, cached), its sound effects (`sfx("bat")`, six, cheer, ooh, groan, stumps, applause, swing), and `chiptune(seed)`, which writes a new pixel/chiptune track per seed (key, mode, tempo, chords, melody and drums all vary). **Always choose music with `pick(video, mood)`**: it never reuses a track from the last 14 videos, mixes game tracks with new chiptune, and logs to `stats/music-used.csv`.
-- **`qa.py`**: hard checks (size, 30 fps, 10 to 25 s, audio present, no silence over 0.3 s, no black frames), stills listed for the reviewer, and a contact sheet with TikTok's covered areas shaded red.
+- **`qa.py`**: hard checks (size, 30 fps, 10 to 25 s, audio present, no silence over 0.3 s, no black frames, text layout from `-layout.json`), stills listed for the reviewer, and a contact sheet with TikTok's covered areas shaded red and a blue centre line.
 
 ## Rules for every video
 
@@ -25,7 +28,8 @@ python3 -m pcc_rig.qa videos/<file>.mp4 # QA report + contact sheet (<file>-qa.p
 - Music from the game or new chiptune from `music.py`, through `pick()`. Never copyrighted audio. Music from the first frame to the last.
 - Spoofed cricketer names; never Michael's real name (replace, don't blur).
 - Payoff or question in the first 2 seconds. Pixel wipes, no flashes, zoom-blur or zoom pulses, no slow-mo unless it's the point.
-- Big, readable text inside `SAFE`. Never call fielders "riders".
+- Big, readable text inside `SAFE`, centred, no hanging words. Never call fielders "riders".
+- End on the designed end card (`endcard.py`), never a plain screen.
 
 ## `legacy/`
 

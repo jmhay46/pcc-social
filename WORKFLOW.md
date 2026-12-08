@@ -31,14 +31,20 @@ Everything the run needs is in this repo; it starts with no memory of earlier da
 4. **Pitch 5 ideas.** Each: a one-line hook, what happens second by second, which part of the game it shows, why the audience would care, the call to action, the caption, and the music mood (fast or calm).
 5. **Reviewer, stage 1.** A separate agent (the Agent tool, given only the five pitches, `reviewer-criteria.md` and `learnings.md`, not steps 2 to 4) scores the five and picks two.
 6. **Make the two videos** with the rig: record real gameplay from the **dev** build, edit, and choose music with `music.pick()` so no track repeats within 14 videos (game tracks and new chiptune). Save to `videos/YYYY-MM-DD-a-<name>.mp4` and `videos/YYYY-MM-DD-b-<name>.mp4`.
-7. **Reviewer, stage 2 (QA).** Run `python3 -m pcc_rig.qa` on each; the same reviewer looks at the report and the contact sheet against the QA list. Fix and re-check at most twice. A video that still fails goes to Michael marked "did not pass QA".
+   - All text centred on the frame (`E.W / 2`); `caption()` and `pill()` already wrap to the width that clears the TikTok buttons. Choose line breaks with `"\n"` where a balanced wrap would split a phrase.
+   - End every video on the designed end card (`pcc_rig.endcard.EndCard`, optional one-line `cta`), 2.5 to 3.5 s, pixel wipe in.
+   - Before rendering, look at an `E.sheet()` preview yourself: centring, hanging words, overlaps. `render()` prints `layout OK` or the problems.
+   - Record both videos side by side (two processes) to save time. Save the day's record/edit scripts in `rig/days/YYYY-MM-DD/`.
+7. **Reviewer, stage 2 (QA).** Run `python3 -m pcc_rig.qa` on each (it fails any text that is off-centre, too wide or outside the safe area, from the render's `-layout.json`); the same reviewer looks at the report and the contact sheet against the QA list, including centring, hanging words and the end card. Fix and re-check at most twice. A video that still fails goes to Michael marked "did not pass QA".
 8. **Write it up** in `logs/YYYY-MM-DD.md`, starting with a `Status:` line (`waiting for Michael`, then `scheduled 12:00` / `16:00` / `20:00`, or `changes asked` once he replies): findings, the five pitches, the scores, the two picks, captions, music used, QA results, and anything staged or not verified. Commit and push (videos too).
 9. **Message Michael** (aim for 08:00): both videos attached with `SendUserFile`, their captions, one line each on why they were picked, and the QA result. Ask him to reply "yes", "yes A", "yes B" or what to change. Then schedule the 13:00 follow-up in this same conversation with `send_later`: "If Michael hasn't replied yet, ask him again." That's the second and last ask of the day.
+
+**How long it takes:** the timed test run on 8 Dec took about 20 minutes end to end (12 of them making the two videos side by side). Aim to message Michael within 30 minutes of starting.
 
 ## When Michael replies
 
 - **"yes" / "yes A" / "yes B" / "yes both":** create the Buffer posts for the chosen videos (TikTok, and Instagram as a reel with share to feed, automatic publishing, video link `https://raw.githubusercontent.com/jmhay46/pcc-social/main/videos/<file>`) at the next slot after his reply: **12:00** if before noon, **16:00** if between 12 and 4, **20:00** if between 4 and 8, otherwise **tomorrow 12:00**. Two posts at the same slot go 10 minutes apart. Buffer org "My Organization", channels: TikTok `6b17cc315ead0a865d564f4c`, Instagram `6b17cb955ead0a865d564868`; times with the +11:00 offset (+10:00 from April to October). Update the log's `Status:` line and record the Buffer post ids, commit, and confirm to Michael with the times.
-- **"No" / he doesn't like one or both:** ask what he'd change or whether to make something new, then do that and show him again.
+- **"No" / he doesn't like one or both:** ask what he'd change or whether to make something new, then do that and show him again. Turn anything he says about style into a line in `learnings.md` and, if it's checkable, a QA item in `reviewer-criteria.md`.
 - **Changes asked for:** make them, re-run QA, show him again.
 - **No reply all day:** nothing posts, and the log stays `Status: waiting for Michael`. Tomorrow's run brings the same two back instead of making new ones (step 0).
 - After a post goes out, `send_later` one hour after it to check its stats in Buffer and add them to the log.

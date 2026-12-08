@@ -12,6 +12,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from pcc_rig.record import async_playwright, boot, adv, to_guard, record_ball, HOOK, SETUP_EX, RENAME
 from pcc_rig import edit as E
 from pcc_rig import music as M
+from pcc_rig.endcard import EndCard
 
 BALLS = 4
 
@@ -54,13 +55,12 @@ def make(out):
     r = E.result_frame(clip)
     shot = E.seq(clip, max(0, r - 120), r + 45)            # real time, 4 s before the result to 1.5 s after
     hook = [shot[-30]] * 0                                  # (a held "payoff first" frame could go here)
-    end = 75
+    end = 90                                                # end card, 3 s
     frames = hook + shot
     n = len(frames) + end
-    hook_txt = E.caption("Can you clear the rope?", 62)
+    hook_txt = E.caption("Can you clear the rope?", 62)   # use "\n" to choose a line break
     callout = E.pill(f"+{runs}" if runs else "DOT BALL", 150)
-    cta = E.pill("PLAY FREE", 120)
-    url = E.ptxt("pixelcricketclub.com", 70, E.GOLD)
+    card = EndCard(cta="Can you do better?")          # the designed end card; never a plain screen
     last = E.fr(*frames[-1])
 
     def draw(i):
@@ -72,11 +72,7 @@ def make(out):
                 E.paste(im, callout, E.W / 2, 760, E.pop(i - (len(frames) - 45)))
             return im
         k = i - len(frames)
-        bg = E.wipe(last, E.Image.new("RGB", (E.W, E.H), E.INK), min(1, k / 12))
-        if k >= 12:
-            E.paste(bg, cta, E.W / 2, 820, E.pop(k - 12))
-            E.paste(bg, url, E.W / 2, 1010)
-        return bg
+        return E.wipe(last, card.frame(k), (k + 1) / 12) if k < 12 else card.frame(k)
 
     mix = E.Mix(n)
     track, info = M.pick("demo", mood="fast")

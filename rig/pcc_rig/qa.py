@@ -5,9 +5,11 @@
 Hard fails: wrong size or frame rate, no audio, any silence over 0.3 s, black frames, length outside
 10 to 25 s. Freezes over 1.5 s are listed for the reviewer to judge (a held result can be on purpose).
 The contact sheet shows the first 2 seconds every 0.25 s, then one frame a second, with the areas TikTok
-covers shaded red: on-screen text must sit outside them.
+covers shaded red (on-screen text must sit outside them) and a blue centre line (every text box must be
+centred on it). Text layout is also a hard check: render() logs every overlay that is off-centre, too wide
+or outside the safe area to <video>-layout.json, and any entry there is a fail.
 """
-import json, re, subprocess, sys
+import json, os, re, subprocess, sys
 from PIL import Image, ImageDraw
 from .edit import SAFE, W, H
 
@@ -48,6 +50,13 @@ def check(p, sheet_path=None):
     fz = _filter(p, vf="freezedetect=n=0.002:d=1.5")
     fs = re.findall(r"freeze_start: ([\d.]+)", fz); fe = re.findall(r"freeze_end: ([\d.]+)", fz)
     if fs: notes.append("still picture (check it's on purpose) at " + ", ".join(f"{float(a):.1f}-{float(c):.1f}s" for a, c in zip(fs, fe + [str(r['dur'])])))
+    lay = p.rsplit(".", 1)[0] + "-layout.json"
+    if os.path.exists(lay):
+        L = json.load(open(lay))
+        for q in L.get("problems", []):
+            fails.append(f"text layout: {q['why']} ({q['w']}x{q['h']} box at {q['cx']},{q['cy']})")
+    else:
+        fails.append("no layout report (render with pcc_rig.edit.render so text centring and safe area are checked)")
     r.update(passed=not fails, fails=fails, notes=notes)
     if sheet_path:
         r["sheet"] = sheet(p, r["dur"], sheet_path)
@@ -66,6 +75,7 @@ def sheet(p, dur, path):
         ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); o = ImageDraw.Draw(ov)
         o.rectangle([0, SAFE["bottom"], W, H], fill=(255, 0, 0, 55)); o.rectangle([SAFE["right"], 600, W, SAFE["bottom"]], fill=(255, 0, 0, 55))
         o.rectangle([0, 0, W, SAFE["top"]], fill=(255, 0, 0, 40))
+        o.line([W // 2, 0, W // 2, H], fill=(0, 200, 255, 150), width=4)   # centre line: every text box must be symmetrical about it
         im = Image.alpha_composite(im, ov).convert("RGB").resize((tw, th))
         x, y = (j % cols) * tw, (j // cols) * (th + 18)
         s.paste(im, (x, y + 18)); d.text((x + 4, y + 2), f"{t:.2f}s", fill="black")

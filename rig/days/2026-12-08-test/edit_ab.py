@@ -3,9 +3,10 @@ sys.path.insert(0, "/home/claude/pcc-social/rig")
 from pcc_rig import edit as E
 from pcc_rig import music as M
 from PIL import Image, ImageEnhance
+from pcc_rig.endcard import EndCard
 which = sys.argv[1]; OUT = "/home/claude/pcc-social/videos/"
 SY = E.SAFE["top"] + 230
-CX = (E.SAFE["left"] + E.SAFE["right"]) / 2   # centre of the TikTok-safe column   # caption y inside safe area (below the scoreboard)
+CX = E.W / 2   # all text centred on the frame; widths are capped so it clears the TikTok buttons   # caption y inside safe area (below the scoreboard)
 
 def build(segs):
     """segs: list of ('clip', [(clip,f)...]) or ('card', fn(k)->img, n). Wipes of 12 frames between."""
@@ -16,11 +17,12 @@ def build(segs):
 def make_a():
     s1 = E.seq("a_b0", 58, 179)            # first ball: beaten
     s2 = E.seq("a_b4", 50, 169)            # fourth ball: bowled
-    WP, END = 12, 80
+    WP, END = 12, 90
+    card = EndCard(cta="Tag a mate who'd do this")
     n1, n2 = len(s1), len(s2); n = n1 + WP + n2 + END
     r1 = E.result_frame("a_b0") - 58; r2 = n1 + WP + E.result_frame("a_b4") - 50
-    hook = E.caption("Your Test debut. First ball.", 72, maxw=600)
-    beat = E.pill("PLAYED AND MISSED", 92, maxw=780)
+    hook = E.caption("Your Test debut.\nFirst ball.", 72)
+    beat = E.pill("PLAYED AND MISSED", 88)
     b4 = E.caption("Ball four...", 66)
     duck = E.pill("DEBUT DUCK", 130)
     been = E.caption("We've all been there", 62)
@@ -44,17 +46,14 @@ def make_a():
                 if i >= r2 + 25: E.paste(im, been, CX, SY, E.pop(i - r2 - 25))
             return im
         k -= n2
-        bg = E.wipe(last, ink, min(1, (k + 1) / 12))
-        if k >= 12:
-            E.paste(bg, tag, CX, 640, E.pop(k - 12))
-            E.paste(bg, cta, CX, 860, E.pop(k - 12)); E.paste(bg, url, CX, 1030)
-        return bg
+        return E.wipe(last, card.frame(k), (k + 1) / 12) if k < 12 else card.frame(k)
     return n, draw, [(r1, "ooh"), (r2 - 1, "stumps"), (r2 + 3, "groan")], "test-a-debut-duck", "fast"
 
 def make_b():
     c = "bx_b0"; r = E.result_frame(c)
     hk = E.seq(c, 106, 156); dl = E.seq(c, 40, 140); rv = E.seq(c, 140, 292)
-    WP, Q, END = 12, 66, 75
+    WP, Q, END = 12, 66, 90
+    card = EndCard(cta="Would you have caught it?")
     parts = [("v", hk), ("w",), ("v", dl), ("w",), ("q", Q), ("w",), ("v", rv), ("w",), ("e", END)]
     # flatten to frame list of callables
     fl = []
@@ -71,10 +70,10 @@ def make_b():
     last = E.fr(*rv[-1]); ink = Image.new("RGB", (E.W, E.H), E.INK)
     for j in range(END): fl.append(("e", j))
     n = len(fl)
-    hookt = E.caption("BBL starts Saturday. Rope or catch?", 66)
+    hookt = E.caption("BBL starts Saturday.\nRope or catch?", 66)
     again = E.caption("Watch it again", 60)
     qp = E.pill("ROPE OR CATCH?", 110); qc = E.caption("Comment before the reveal", 60)
-    four = E.pill("FOUR! IT FOUND THE ROPE", 92, maxw=780)
+    four = E.pill("FOUR! IT FOUND\nTHE ROPE", 92)
     cta = E.pill("PLAY FREE", 120); url = E.ptxt("pixelcricketclub.com", 70, E.GOLD)
     call = E.caption("Would you have caught it?", 62)
     rv_res = r - 140
@@ -91,10 +90,8 @@ def make_b():
         if f[0] == "wo": return E.wipe(f[1], E.fr(*f[2]), (f[3] + 1) / WP)
         if f[0] == "q":
             im = qbg.copy(); E.paste(im, qp, CX, 820, E.pop(f[1])); E.paste(im, qc, CX, 1010, E.pop(f[1])); return im
-        k = f[1]; bg = E.wipe(last, ink, min(1, (k + 1) / 12))
-        if k >= 12:
-            E.paste(bg, call, CX, 640, E.pop(k - 12)); E.paste(bg, cta, CX, 860, E.pop(k - 12)); E.paste(bg, url, CX, 1030)
-        return bg
+        k = f[1]
+        return E.wipe(last, card.frame(k), (k + 1) / 12) if k < 12 else card.frame(k)
     contact = next(i for i, f in enumerate(fl) if f[0] == "v" and f[2] == "del" and E.meta(c)[int(f[1][1])][0] == "field")
     rv0 = next(i for i, f in enumerate(fl) if f[0] == "v" and f[2] == "rev")
     return n, draw, [(contact - 2, "bat"), (rv0 + rv_res, "six")], "test-b-rope-or-catch", "fast"

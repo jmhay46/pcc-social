@@ -22,13 +22,15 @@ Total out of 35. Pick the top two, but **not two of the same kind** (for example
 
 ## Stage 2: finished videos (QA, pass or fail)
 
-The reviewer looks at a contact sheet of frames (every second, plus the first 2 seconds frame by frame), the audio levels, and the caption. **Any fail sends the video back** for a fix (at most two rounds; after that it goes to Michael marked "did not pass QA").
+The reviewer looks at a contact sheet of frames (every second, plus the first 2 seconds frame by frame, with TikTok's covered areas shaded red and a blue centre line), the audio levels, the layout report, and the caption. Judge every frame that has text on it, including the end card. **Any fail sends the video back** for a fix (at most two rounds; after that it goes to Michael marked "did not pass QA").
 
 - **Hook:** the first 2 seconds show the payoff or a clear question.
 - **Music plays the whole time:** no silent gap anywhere, no cut-off at the end (audio checked for silence over 0.3 s).
 - **Music is fresh:** from the game or new chiptune, chosen by `music.pick()`, and not used in the last 14 videos (`stats/music-used.csv`). Fits the mood of the video.
 - **Not broken:** no frozen frames, black frames, glitches, loading screens or stray debug text; ends cleanly.
 - **On-screen text is readable on a phone:** large, high contrast, fully inside the safe area (not under the TikTok buttons on the right or the caption area at the bottom), on screen long enough to read twice.
+- **Text is centred and tidy:** every caption, callout and box is centred left to right on the frame (symmetrical about the blue centre line on the contact sheet). Moving text off-centre to dodge the TikTok buttons is a fail: make it narrower instead. No word left hanging alone on a line; lines in a box are similar lengths and break in sensible places. Boxes stacked together are the same width. Nothing overlaps or covers the icon, another box or the action. Any entry in the QA layout report (`<video>-layout.json`) is a fail.
+- **Designed end card:** the last 2.5 to 3.5 s is the designed end card from `pcc_rig.endcard` (icon, PLAY FREE NOW, bat/bowl, career and story, the web address, cheering characters, fireworks and confetti), entered with a pixel wipe. A plain black or flat screen with text is a fail.
 - **Gameplay is honest:** the batter really tries to hit the ball, the scoreboard adds up, shots go where the bat sends them.
 - **No real names:** Michael's name never appears (replaced, not blurred); cricketers' names are spoofed.
 - **Length:** 10 to 25 seconds.

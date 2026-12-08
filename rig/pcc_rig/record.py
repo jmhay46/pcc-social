@@ -125,3 +125,22 @@ async def record_ball(pg, name, max_frames=420, after_result=75):
             break
     R.done()
     return msg
+
+
+async def boot_batting(p, fmt, my, opp, tries=12):
+    """Boot and start an exhibition match where we bat first. Limited-overs matches use SETUP_EX's
+    first-bat option; Tests decide it with the game's own random toss, so this reloads until the game
+    says "You bat first" (usually 1 to 6 tries). Returns (browser, page, errors)."""
+    for t in range(tries):
+        b, pg, errs = await boot(p)
+        await adv(pg, 800)
+        await pg.evaluate(SETUP_EX, {"fmt": fmt, "my": my, "opp": opp})
+        await adv(pg, 200)
+        await pg.evaluate("MACT.exgo()")
+        await adv(pg, 1500)
+        h = await pg.evaluate("()=>(document.querySelector('#screen.on h1')||{}).textContent||''")
+        if "bowl" not in h.lower():
+            print("batting first after", t + 1, "boot(s)", flush=True)
+            return b, pg, errs
+        await b.close()
+    raise RuntimeError("toss never gave us the bat")
