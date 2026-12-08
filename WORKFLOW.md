@@ -6,10 +6,11 @@ Organic posting for Pixel Cricket Club: **two posts a day**, each going to TikTo
 
 ```
 05:43  Stats sync (scheduled)      Buffer stats -> stats/*.csv here + Supabase social_posts
-05:52  Morning run (scheduled)     unanswered pair from yesterday? -> send the same 2 again
+06:53  Morning run (scheduled)     unanswered pair from yesterday? -> send the same 2 again
                                    otherwise: review -> research -> 5 ideas -> reviewer picks 2
                                    -> make 2 videos -> reviewer QA -> captions -> commit
-~08:00 Ask Michael (1st)           "2 posts ready for review", both videos attached
+08:00  Ask Michael (1st)           "2 posts ready for review", both videos attached, push notification
+                                   (a run that's ready early waits with send_later until 08:00)
 13:00  Ask again (2nd) if no reply
        Michael's "yes" before 12:00 -> posts at 12:00
                        12:00-16:00 -> posts at 16:00
@@ -39,7 +40,7 @@ Everything the run needs is in this repo; it starts with no memory of earlier da
    - Record both videos side by side (two processes) to save time. Save the day's record/edit scripts in `rig/days/YYYY-MM-DD/`.
 7. **Reviewer, stage 2 (QA).** Run `python3 -m pcc_rig.qa` on each (it fails any text that is off-centre, too wide or outside the safe area, from the render's `-layout.json`); the reviewer first does a **cold read**: a fresh agent given only the contact sheet and caption (not the pitch or notes) says what a first-time viewer would understand beat by beat; it must match the intent. Then it checks the rest of the QA list, including centring, hanging words and the end card. Fix and re-check at most twice. A video that still fails goes to Michael marked "did not pass QA".
 8. **Write it up** in `logs/YYYY-MM-DD.md`, starting with a `Status:` line (`waiting for Michael`, then `scheduled 12:00` / `16:00` / `20:00`, or `changes asked` once he replies): findings, the five pitches, the scores, the two picks, captions, music used, QA results, and anything staged or not verified. Commit and push (videos too).
-9. **Message Michael** (aim for 08:00): both videos attached with `SendUserFile`, their captions, one line each on why they were picked, and the QA result. Ask him to reply "yes", "yes A", "yes B" or what to change. Then schedule the 13:00 follow-up in this same conversation with `send_later`: "If Michael hasn't replied yet, ask him again." That's the second and last ask of the day.
+9. **Message Michael at 08:00** (not before: if the pair is ready early, `send_later` back into the conversation at 08:00), then push-notify him: both videos attached with `SendUserFile`, their captions, one line each on why they were picked, and the QA result. Ask him to reply "yes", "yes A", "yes B" or what to change. Then schedule the 13:00 follow-up in this same conversation with `send_later`: "If Michael hasn't replied yet, ask him again." That's the second and last ask of the day.
 
 **How long it takes:** the timed test run on 8 Dec took about 20 minutes end to end (12 of them making the two videos side by side). Aim to message Michael within 30 minutes of starting.
 
