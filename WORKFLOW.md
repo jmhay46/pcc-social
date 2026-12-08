@@ -11,7 +11,7 @@ Organic posting for Pixel Cricket Club: **two posts a day**, each going to TikTo
                                    -> make 2 videos -> reviewer QA -> captions -> commit
 08:00  Ask Michael (1st)           "2 posts ready for review", both videos attached, push notification
                                    (a run that's ready early waits with send_later until 08:00)
-13:00  Ask again (2nd) if no reply
+13:00  Ask again (2nd) only if no reply (cancelled as soon as he replies)
        Michael's "yes" before 12:00 -> posts at 12:00
                        12:00-16:00 -> posts at 16:00
                        after 16:00 -> posts at 20:00
@@ -40,11 +40,13 @@ Everything the run needs is in this repo; it starts with no memory of earlier da
    - Record both videos side by side (two processes) to save time. Save the day's record/edit scripts in `rig/days/YYYY-MM-DD/`.
 7. **Reviewer, stage 2 (QA).** Run `python3 -m pcc_rig.qa` on each (it fails any text that is off-centre, too wide or outside the safe area, from the render's `-layout.json`); the reviewer first does a **cold read**: a fresh agent given only the contact sheet and caption (not the pitch or notes) says what a first-time viewer would understand beat by beat; it must match the intent. Then it checks the rest of the QA list, including centring, hanging words and the end card. Fix and re-check at most twice. A video that still fails goes to Michael marked "did not pass QA".
 8. **Write it up** in `logs/YYYY-MM-DD.md`, starting with a `Status:` line (`waiting for Michael`, then `scheduled 12:00` / `16:00` / `20:00`, or `changes asked` once he replies): findings, the five pitches, the scores, the two picks, captions, music used, QA results, and anything staged or not verified. Commit and push (videos too).
-9. **Message Michael at 08:00** (not before: if the pair is ready early, `send_later` back into the conversation at 08:00), then push-notify him: both videos attached with `SendUserFile`, their captions, one line each on why they were picked, and the QA result. Ask him to reply "yes", "yes A", "yes B" or what to change. Then schedule the 13:00 follow-up in this same conversation with `send_later`: "If Michael hasn't replied yet, ask him again." That's the second and last ask of the day.
+9. **Message Michael at 08:00** (not before: if the pair is ready early, `send_later` back into the conversation at 08:00), then push-notify him: both videos attached with `SendUserFile`, their captions, one line each on why they were picked, and the QA result. Ask him to reply "yes", "yes A", "yes B" or what to change. Then schedule the 13:00 follow-up in this same conversation with `send_later`: "If Michael hasn't replied yet, ask him again." Write its trigger id in the log (`13:00 ask: trig_...`). That's the second and last ask of the day, and it's only for when he hasn't replied.
 
 **How long it takes:** the timed test run on 8 Dec took about 20 minutes end to end (12 of them making the two videos side by side). Aim to message Michael within 30 minutes of starting.
 
 ## When Michael replies
+
+- **First, whatever he says, cancel the 13:00 ask** (`delete_trigger` with the id in the day's log; Michael, 9 Dec: once he has replied there is no second ask). If the 13:00 reminder ever fires after he has replied, it does nothing: no message, no notification.
 
 - **"yes" / "yes A" / "yes B" / "yes both":** create the Buffer posts for the chosen videos (TikTok, and Instagram as a reel with share to feed, automatic publishing, video link `https://raw.githubusercontent.com/jmhay46/pcc-social/main/videos/<file>`) at the next slot after his reply: **12:00** if before noon, **16:00** if between 12 and 4, **20:00** if between 4 and 8, otherwise **tomorrow 12:00**. Two posts at the same slot go 10 minutes apart. Buffer org "My Organization", channels: TikTok `6b17cc315ead0a865d564f4c`, Instagram `6b17cb955ead0a865d564868`; times with the +11:00 offset (+10:00 from April to October). Update the log's `Status:` line and record the Buffer post ids, commit, and confirm to Michael with the times.
 - **"No" / he doesn't like one or both:** ask what he'd change or whether to make something new, then do that and show him again. Turn anything he says about style into a line in `learnings.md` and, if it's checkable, a QA item in `reviewer-criteria.md`.
