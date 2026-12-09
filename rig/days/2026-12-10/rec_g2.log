@@ -1,0 +1,10 @@
+batting first after 1 boot(s)
+/tmp/rig/clips/g2_t0/ 420 frames
+try 0 swungAt 0.11146002953618916 msg ['result', 'NO RUN', 'Hook, in the air', 0, 0, 1] after ['runup', None, None, 0, 0, 1] errs []
+batting first after 2 boot(s)
+/tmp/rig/clips/g2_t1/ 321 frames
+try 1 swungAt 0.11850259847702019 msg ['result', 'NO RUN', 'Hook, in the air', 0, 0, 1] after ['runup', None, None, 0, 0, 1] errs []
+batting first after 2 boot(s)
+/tmp/rig/clips/g2_t2/ 343 frames
+try 2 swungAt 0.10744976413213453 msg ['result', 'FOUR!', 'Lofted straight drive · 76 m', 4, 0, 1] after ['runup', None, None, 4, 0, 1] errs []
+BOUNDARY g2_t2

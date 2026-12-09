@@ -1,0 +1,7 @@
+batting first after 1 boot(s)
+/tmp/rig/clips/f2_t0/ 302 frames
+try 0 swungAt 0.14422724867502074 msg ['result', 'NO RUN', 'Flick', 0, 0, 1] after ['runup', None, None, 0, 0, 1] errs []
+batting first after 2 boot(s)
+/tmp/rig/clips/f2_t1/ 212 frames
+try 1 swungAt 0.14774197621571697 msg ['result', 'BEATEN', 'Swing and a miss', 0, 0, 1] after ['result', 'BEATEN', 'Swing and a miss', 0, 0, 1] errs []
+batting first after 1 boot(s)
