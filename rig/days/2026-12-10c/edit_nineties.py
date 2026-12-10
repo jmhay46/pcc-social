@@ -28,15 +28,18 @@ for k, (frames, r) in enumerate(parts):
     for j, x in enumerate(frames): fl.append(("v", x, k, j, r))
 for j in range(end.n): fl.append(("e", None, j))
 n_v = sum(1 for f in fl if f[0] != "e")
-ton = E.pill("DEBUT TON YESTERDAY.", 72, minw=640)
-me = E.pill("ME ON 89:", 72, minw=640, bg=(250, 246, 232))
+ton = E.pill("PERTH DEBUTANT: A TON.", 64, minw=680)
+nin = E.pill("41 BALLS IN THE 90s.", 64, minw=680, bg=(250, 246, 232))
+me = E.pill("ME ON 89:", 64, minw=680, bg=(250, 246, 232))
 cnt = [None, E.pill("BALL 2. STILL 89.", 72, minw=640, bg=(250, 246, 232)), E.pill("BALL 3. STILL 89.", 72, minw=640, bg=(250, 246, 232)),
        E.pill("BALL 4. STILL 89.", 72, minw=640, bg=(250, 246, 232))]
 dot = E.pill("DOT.", 80); gone = E.pill("CAUGHT ON 89.", 84)
 Y = 1290
 def ov(im, k, j, src, r, final=False):
     if k == 0:
-        E.paste(im, ton, CX, Y - 60, 1.0 if j == 0 else E.pop(j)); E.paste(im, me, CX, Y + 60, 1.0 if j == 0 else E.pop(max(0, j - 6)))
+        E.paste(im, ton, CX, Y - 60, 1.0 if j == 0 else E.pop(j))
+        if j < 48: E.paste(im, nin, CX, Y + 50, 1.0 if j == 0 else E.pop(j))
+        else: E.paste(im, me, CX, Y + 50, E.pop(j - 48))
     elif k < 3: E.paste(im, cnt[k], CX, Y, E.pop(j))
     if k == 3 and src < r: E.paste(im, cnt[3], CX, Y, E.pop(j))
     if k == 3 and src >= r: E.paste(im, gone, CX, Y, 1.0 if final else E.pop(int(src - r)))

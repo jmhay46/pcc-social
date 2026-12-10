@@ -25,6 +25,8 @@ Read before pitching. Update after each 7-day result. Keep it short: replace old
 - Text boxes that aren't centred, words left hanging on their own line, uneven stacked boxes, plain black end cards (Michael rejected both 8 Dec test videos for this).
 - TikTok ads optimised for likes: high like rate, very low watch-through. Judge by visits and plays, not likes.
 
+- Topical posts must state the news on screen in the first 2 s (what happened, where), not just allude to it (Michael, 10 Dec: the Clayton-debut videos didn't actually say he was doing well).
+
 ## Rules
 - Real, unaltered gameplay from the dev build. Only the tap timing may be automated.
 - Spoof cricketer names. Never show Michael's real name: replace it, don't blur it.
