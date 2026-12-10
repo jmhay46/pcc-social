@@ -32,7 +32,7 @@ A fresh reviewer gets only the scripts, this file and `learnings.md`. Pass or re
 - **Slow:** any second where nothing new happens (no new action, text or result) for more than 1.5 s; any wait for a bowler's run-up or a ball in flight that isn't sped up or cut to; a total over 18 s without a reason.
 - **Weak hook:** the first second (not two) doesn't show the payoff, a clear tension, or the news in plain words.
 - **Not cohesive:** beats that don't follow from each other, mixed premises (two jokes in one video), on-screen text that explains what the picture should show, or text a viewer can't read in the time it's up.
-- **Can't be made honestly:** a beat needs a result the game may not produce, with no fallback in the script.
+- **Can't be made honestly:** a beat needs something the game can't do at all (a shot or result that doesn't exist in it, a real player's name on screen without Michael's OK, a faked scoreboard). Results that are merely unlikely are fine: the seed search finds them. Every sequence must be real consecutive balls if the text says "next ball".
 
 Write a one-line reason for every reject and what would fix it.
 
