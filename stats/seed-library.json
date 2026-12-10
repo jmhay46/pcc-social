@@ -101,5 +101,105 @@
   ],
   "found": "2026-12-11",
   "search": "days/2026-12-11/nw_search.py"
+ },
+ {
+  "id": "jc-debut-ton-m64",
+  "found": "2026-12-11",
+  "build": 388,
+  "base": 100,
+  "burn": 2,
+  "runner": "rig/days/2026-12-11-jc/jc.py (run with acts; burn = Math.random calls before exgo, for the toss)",
+  "acts": [
+   [
+    "sim",
+    14,
+    0
+   ],
+   [
+    "jc",
+    "loft",
+    0.14,
+    9,
+    2
+   ],
+   [
+    "sim",
+    38,
+    0
+   ],
+   [
+    "jc",
+    "loft",
+    0.12,
+    0,
+    0
+   ],
+   [
+    "sim",
+    60,
+    0
+   ],
+   [
+    "jc",
+    "loft",
+    0.14,
+    1,
+    0
+   ],
+   [
+    "sim",
+    78,
+    1
+   ],
+   [
+    "jc",
+    "loft",
+    0.14,
+    0,
+    0
+   ],
+   [
+    "sim",
+    96,
+    0
+   ],
+   [
+    "jc",
+    "drive",
+    null,
+    0
+   ],
+   [
+    "jc",
+    "drive",
+    null,
+    0
+   ],
+   [
+    "jc",
+    "drive",
+    null,
+    0
+   ],
+   [
+    "jc",
+    "loft",
+    0.14,
+    3,
+    1
+   ]
+  ],
+  "produces": "Exhibition Test AUS v NZ, AUS bat, No.3 renamed Jack Clayson: six 14->20, four 39->43, four 60->64, six 89->95, three forward defences on 96, slash over point four 96->100 (game's hundred celebration)",
+  "clips": [
+   "jc_0",
+   "jc_1",
+   "jc_2",
+   "jc_3",
+   "jc_4",
+   "jc_5",
+   "jc_6",
+   "jc_7"
+  ],
+  "note": "record each ball in its own run (rec2.py): recording a ball's after-result frames changes what follows"
  }
 ]

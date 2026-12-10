@@ -1,0 +1,31 @@
+BASE 300 27
+   br0 ['sim', ['Jack Clayson', 16, 19, None], 64, 1, 84] 45s
+   br0 ['jc', 16, 'NO RUN', 'Cover drive', 16, None, 65, 1] 74s
+   br1 ['jc', 16, 'NO RUN', 'Lofted straight drive', 16, None, 64, 1] 103s
+   br2 ['jc', 16, 'WIDE', '+1 extra, bowl again', 16, None, 65, 1] 132s
+   br3 ['jc', 16, 'NO RUN', 'Slash over point', 16, None, 65, 1] 162s
+   br4 ['jc', 16, 'NO RUN', 'Outside edge', 16, None, 64, 1] 190s
+   br5 ['jc', 16, 'NO RUN', 'Lofted straight drive', 16, None, 64, 1] 223s
+   br6 ['jc', 16, 'NO RUN', 'Outside edge', 16, None, 64, 1] 252s
+   br7 ['jc', 16, 'NO RUN', 'Slash over point', 16, None, 64, 1] 283s
+   br8 ['jc', 16, 'NO RUN', 'Flick', 16, None, 64, 1] 312s
+   br9 ['jc', 16, 'BEATEN', 'Swing and a miss', 16, None, 64, 1] 342s
+BASE 301 368
+   br0 ['sim', ['Jack Clayson', 15, 25, None], 199, 1, 330] 404s
+   br0 ['jc', 15, 'NO RUN', 'Cover drive', 15, None, 199, 1] 440s
+   br1 ['jc', 15, 'FOUR!', 'Lofted cover drive · 71 m', 19, None, 203, 1] 478s
+   br0 ['sim', ['Jack Clayson', 47, 49, None], 233, 1, 366] 520s
+   br0 ['jc', 47, 'CAUGHT!', 'Taken at Mid-off', -1, True, 234, 2] 579s
+   br1 ['jc', 47, 'BEATEN', 'Swing and a miss', 47, None, 233, 1] 636s
+   br2 ['jc', 47, 'SIX!', 'Slash over point · 92 m', 53, None, 240, 1] 695s
+   br0 fail jc out in sim 892s
+   br1 fail jc out in sim 1099s
+   br2 ['sim', ['Jack Clayson', 67, 62, None], 256, 1, 390] 1156s
+   br0 ['jc', 67, 'NO RUN', 'Pull shot', 67, None, 256, 1] 1238s
+   br1 ['jc', 67, 'SIX!', 'Lofted cover drive · 79 m', 73, None, 262, 1] 1316s
+   br0 ['sim', ['Jack Clayson', 87, 73, None], 282, 1, 414] 1396s
+   br0 ['jc', 87, 'SIX!', 'Lofted cover drive · 97 m', 93, None, 288, 1] 1490s
+   br0 ['sim', ['Jack Clayson', 101, 79, None], 296, 1, 426] 1584s
+   br1 ['sim', ['Jack Clayson', 98, 83, None], 298, 1, 444] 1677s
+   br0 ['jc', 98, 'NO RUN', 'Forward defence', 98, None, 298, 1] 1779s
+   br0 ['jc', 98, 'NO RUN', 'Forward defence', 98, None, 298, 1] 1878s
