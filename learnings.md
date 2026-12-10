@@ -27,6 +27,9 @@ Read before pitching. Update after each 7-day result. Keep it short: replace old
 
 - Topical posts must state the news on screen in the first 2 s (what happened, where), not just allude to it (Michael, 10 Dec: the Clayton-debut videos didn't actually say he was doing well).
 
+- Real-name exceptions (Michael, 10 Dec: Jack Clayton) cover only the person he names; every other real person stays out.
+- `style.pick` never chooses `cut`; forcing it right after another `cut` breaks variety.
+
 ## Rules
 - Real, unaltered gameplay from the dev build. Only the tap timing may be automated.
 - Spoof cricketer names. Never show Michael's real name: replace it, don't blur it.
