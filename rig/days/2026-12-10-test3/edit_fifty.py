@@ -16,21 +16,22 @@ def deliv(c, pre, hold, n_fl):
         f = p.index("field"); fr = E.seq(c, b - pre, f + 6) + S.ramp(c, f + 6, r, n_fl, hold_start=0.1, hold_end=0.15)
     else: fr = E.seq(c, b - pre, r)
     return fr + E.seq(c, r, min(len(p) - 1, r + hold)), r, b
-A, rA, bA = deliv(c1, 30, 42, 56)
+A, rA, bA = deliv(c1, 14, 58, 56)
 B, rB, bB = deliv(c2, 16, 45, 56)
 end = S.ENDINGS[st["ending"]](cta="Tag the mate who does this")
-fl = [("v", x, 0, j, rA, bA) for j, x in enumerate(A)] + [("v", x, 1, j, rB, bB) for j, x in enumerate(B)]
+WP = 0 if st["transition"] == "cut" else 8; T = S.TRANSITIONS[st["transition"]]
+fl = [("v", x, 0, j, rA, bA) for j, x in enumerate(A)] + [("w", A[-1], B[0], j) for j in range(WP)] + [("v", x, 1, j, rB, bB) for j, x in enumerate(B)]
 n_v = len(fl); fl += [("e", None, j) for j in range(end.n)]
 news = [P("PERTH TODAY: FIFTY,"), P("THEN OUT NEXT BALL.", bg=CREAM)]
-me = [P(f"ME ON {before}:")]; fifty = [P("FIFTY.")]; nxt = [P("NEXT BALL.")]; gone = [P("GONE.", 96)]
+me = [P(f"MY TURN, ON {before}:")]; fifty = [P("FIFTY.")]; nxt = [P("NEXT BALL.")]; gone = [P("GONE.", 96)]
 def stack(im, pills, j, y=1260):
     h = sum(p.height for p in pills) + 14 * (len(pills) - 1); yy = y - h / 2
     for p in pills: E.paste(im, p, CX, yy + p.height / 2, 1.0 if j == 0 else E.pop(j)); yy += p.height + 14
 def ov(im, k, j, src, r, b, final=False):
     if k == 0:
-        if j < 60: stack(im, news, j)
-        elif src < r: stack(im, me, j - 60)
-        elif src >= r + 6: stack(im, fifty, int(src - r - 6), 1450)
+        if src < b + 10: stack(im, news, j)
+        elif src < r: stack(im, me, int(src - b - 10))
+        elif src < r + 22: stack(im, fifty, int(src - r), 1420)   # over the FOUR!, gone before the celebration
     else:
         if src < r: stack(im, nxt, j)
         else: stack(im, gone, 1 if final else int(src - r))
@@ -43,6 +44,7 @@ def draw(i):
     f = fl[i]
     if f[0] == "v":
         im = E.fr(*f[1]); ov(im, f[2], f[3], f[1][1], f[4], f[5]); return im
+    if f[0] == "w": return T(E.fr(*f[1]), E.fr(*f[2]), (f[3] + 1) / WP)
     return end.frame(f[2], last())
 n = len(fl)
 os.makedirs("/tmp/run", exist_ok=True)

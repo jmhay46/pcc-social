@@ -1,0 +1,33 @@
+[
+ {
+  "id": "fifty-then-out-next-ball",
+  "code": "m65.b168-2.b169-5.b170-5",
+  "build": 342,
+  "setup": {
+   "mode": "exhibition",
+   "fmt": "TEST",
+   "my": "AUS",
+   "opp": "NZ",
+   "sim": "Sim over until a not-out batter on strike is 44-49"
+  },
+  "timing": [
+   {
+    "ball": "b169-170",
+    "kind": "loft",
+    "lead": 0.12
+   },
+   {
+    "ball": "next",
+    "kind": "drive",
+    "lead": 0.3
+   }
+  ],
+  "produces": "O. Kawara 47* at 21.0 ov: lofted cover drive FOUR to 51 (fifty celebration), next ball BOWLED (b Mark Henley)",
+  "clips": [
+   "sd_fifty_four",
+   "sd_fifty_next"
+  ],
+  "found": "2026-12-10",
+  "search": "days/seedtest/fifty_search.py"
+ }
+]

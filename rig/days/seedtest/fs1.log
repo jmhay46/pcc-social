@@ -1,0 +1,30 @@
+base 101 target Osman Kawara ['Osman Kawara', 47, 67, None] ball# 168 balls 126 17
+  k br 0 ['BEATEN', 'Swing and a miss'] ['Osman Kawara', 47, 68, None] 127 40
+  k br 1 ['NO RUN', 'Lofted cover drive'] ['Osman Kawara', 47, 68, None] 127 65
+  k br 2 ['FOUR!', 'Lofted cover drive · 72 m'] ['Osman Kawara', 51, 68, None] 127 89
+  next ball reseeds at 169 [[166, 'sim', 0], [167, 'next', 0], [168, 'live', 2]]
+  k+1 br 0 ['BEATEN', 'Swing and a miss'] 154
+  k+1 br 1 ['DOT BALL', 'Left alone'] 186
+  k+1 br 2 ['BEATEN', 'Swing and a miss'] 219
+  k+1 br 3 ['BEATEN', 'Swing and a miss'] 251
+  k+1 br 4 ['BEATEN', 'Swing and a miss'] 284
+  k+1 br 5 ['BOWLED!', 'b Mark Henley'] 317
+FOUND m65.b168-2.b169-5.b170-5
+neric (node:net:1262:11)
+    at Socket._write (node:net:1274:8)
+    at writeOrBuffer (node:internal/streams/writable:574:12)
+    at _write (node:internal/streams/writable:503:10)
+    at Writable.write (node:internal/streams/writable:512:10)
+    at PipeTransport.send (/usr/local/lib/python3.13/dist-packages/playwright/driver/package/lib/coreBundle.js:34787:25)
+    at dispatcherConnection.onmessage (/usr/local/lib/python3.13/dist-packages/playwright/driver/package/lib/coreBundle.js:70003:59)
+    at DispatcherConnection.dispatch (/usr/local/lib/python3.13/dist-packages/playwright/driver/package/lib/coreBundle.js:19169:14)
+Emitted 'error' event on Socket instance at:
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  errno: -32,
+  code: 'EPIPE',
+  syscall: 'write'
+}
+
+Node.js v24.21.0
