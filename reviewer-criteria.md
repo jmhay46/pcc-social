@@ -6,7 +6,7 @@ The reviewer is a separate agent that has not seen the brainstorm. It reviews tw
 
 ## Stage 1: ideas (pick 2 of 5)
 
-Score each 1 to 5, with one line of reasoning per score.
+Score each 1 to 5, with one line of reasoning per score. **Reject by default** (Michael, 10 Dec: the reviewer let through slow, unfocused videos): a pitch has to earn a pick.
 
 | # | Criterion | What a 5 looks like |
 |---|---|---|
@@ -17,11 +17,24 @@ Score each 1 to 5, with one line of reasoning per score.
 | 5 | **Timely** | Tied to today's cricket: a match today or just played, a moment going round, a fixture coming up. |
 | 6 | **Shows the game honestly** | Real gameplay from the current build, features a new player would care about, nothing faked. |
 | 7 | **Makeable today** | Can be recorded and edited this morning with the rig, without anything the game can't do. |
+| 9 | **One story, told fast** | It has a narrative a viewer could retell in one sentence (setup, turn, payoff), every beat moves it forward, and something new happens at least every 1.5 s. Not a list of clips with labels on them. |
 | 8 | **Makes sense to a cold viewer** | Someone who has never seen the game understands, beat by beat, what they are looking at and why. The premise is honest: a question post asks something that is genuinely open at the moment it's asked; a "fail" really looks like a fail; the text matches what's on screen. Nothing reads as filler, a stretch or made up. |
 
-Total out of 40. **A 1 or 2 on criterion 8 is a reject**, whatever the total: a post that confuses people or feels contrived comes across as slop. For every pitch, write one sentence: "A viewer would read this as ..."; if that isn't what the pitch intends, score 8 low.
+Total out of 45. **Reject rules:** anything under 4 on criterion 1 (stops the scroll), 8 (makes sense) or 9 (one story, told fast) is a reject, whatever the total; so is a total under 33. Do not pick a pitch just because it's the best of a weak five: if fewer than two pass, say so and ask for new pitches. a post that confuses people or feels contrived comes across as slop. For every pitch, write one sentence: "A viewer would read this as ..."; if that isn't what the pitch intends, score 8 low.
 
 Pick the top two, but **not two of the same kind**, and not the same format as either of the last two videos (`stats/style-used.csv`, `format` column) (for example not two "question" posts) unless the gap is big. Flag anything that breaks a rule below as **reject**, whatever its score.
+
+## Stage 1b: second-by-second scripts (before anything is recorded)
+
+A fresh reviewer gets only the scripts, this file and `learnings.md`. Pass or reject each script; **any** of these is a reject:
+
+- **No narrative:** you can't say the story in one sentence with a setup, a turn and a payoff, or the payoff isn't the last beat.
+- **Slow:** any second where nothing new happens (no new action, text or result) for more than 1.5 s; any wait for a bowler's run-up or a ball in flight that isn't sped up or cut to; a total over 18 s without a reason.
+- **Weak hook:** the first second (not two) doesn't show the payoff, a clear tension, or the news in plain words.
+- **Not cohesive:** beats that don't follow from each other, mixed premises (two jokes in one video), on-screen text that explains what the picture should show, or text a viewer can't read in the time it's up.
+- **Can't be made honestly:** a beat needs a result the game may not produce, with no fallback in the script.
+
+Write a one-line reason for every reject and what would fix it.
 
 ## Stage 2: finished videos (QA, pass or fail)
 
@@ -44,7 +57,10 @@ Then the reviewer looks at a contact sheet of frames (every second, plus the fir
 - **Caption:** follows the format below.
 - **Makes sense (cold read):** the viewer's read matches the intent. Each beat follows from the last; the text agrees with what's on screen; a reason to keep watching is clear. For a question or prediction post, the answer is **genuinely uncertain at the moment the question is asked** (both answers plausible from what's on screen); if the picture already gives it away, it fails. A "fail" or "near miss" must look like one without the caption. Any moment a viewer could fairly think "that's obviously staged", "what am I looking at?" or "so what?" is a fail.
 - **Intentional, not slop:** every shot and line earns its place; no padding, no repeated footage without a reason, no generic text that could go on any video. If you can't say in one sentence why each beat is there, fail it.
-- **Gut check:** would the target audience watch to the end? One sentence on why or why not.
+- **Matches the script:** the finished video tells the reviewed script's story, beat for beat; anything that changed in the edit is a fail unless the change is explained and better.
+- **Narrative and pace:** the same checks as the script review, judged on the real frames: one cohesive story, the payoff at the end, nothing static for over 1.5 s (the QA tool's "still picture" notes over 1.5 s are fails unless the picture is the point), and the first second grabs.
+- **Gut check:** would the target audience watch to the end **and** feel something (laugh, tension, wow)? If the honest answer is "probably not" or "maybe", it fails.
+- **Reject by default:** if you're unsure, fail it. A pass needs every item to pass, not most.
 
 ## Rules (reject if broken)
 

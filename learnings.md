@@ -30,6 +30,8 @@ Read before pitching. Update after each 7-day result. Keep it short: replace old
 - Real-name exceptions (Michael, 10 Dec: Jack Clayton) cover only the person he names; every other real person stays out.
 - `style.pick` never chooses `cut`; forcing it right after another `cut` breaks variety.
 
+- 10 Dec, Michael on the Clayton videos ("POV: you're Jack Clayton", "Me on 89", "The green cap"): rejected: "slow, not attention grabbing, no narrative, not a cohesive video". Captions stacked over long overhead ball flights and a cutscene, with labels doing the storytelling, don't work. A video needs one story told fast, and the reviewer should have rejected these. Now: second-by-second scripts reviewed before recording, a stricter reviewer, and QA again on the finished video.
+
 ## Rules
 - Real, unaltered gameplay from the dev build. Only the tap timing may be automated.
 - Spoof cricketer names. Never show Michael's real name: replace it, don't blur it.
