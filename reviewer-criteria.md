@@ -76,4 +76,4 @@ Then the reviewer looks at a contact sheet of frames (every second, plus the fir
 
 - **5 to 7 words**, then **one emoji**, then **5 hashtags**.
 - Hashtags: cricket first, then a mix of video games and pixel, plus one topical tag when there is one (for example the match or player). Example: `Rain on 99 again 😭 #cricket #videogames #pixelart #cricketlover #ashes`
-- Same caption on TikTok and Instagram (Instagram allows 5 hashtags at most).
+- Same caption on TikTok, Instagram and YouTube Shorts (Instagram allows 5 hashtags at most). YouTube also needs a title: the caption's words and emoji without the hashtags (100 characters at most).

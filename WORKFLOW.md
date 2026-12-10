@@ -1,6 +1,6 @@
 # Daily workflow
 
-Organic posting for Pixel Cricket Club: **two posts a day**, each going to TikTok and Instagram. Times are Melbourne/Sydney.
+Organic posting for Pixel Cricket Club: **two posts a day**, each going to TikTok, Instagram and YouTube Shorts (YouTube added 10 Dec). Times are Melbourne/Sydney.
 
 **Nothing is ever posted until Michael says yes.** The reviewer decides which two ideas get made and whether a video passes QA; only Michael's "yes" schedules anything.
 
@@ -51,7 +51,7 @@ Everything the run needs is in this repo; it starts with no memory of earlier da
 
 - **First, whatever he says, cancel the 13:00 ask** (`delete_trigger` with the id in the day's log; Michael, 9 Dec: once he has replied there is no second ask). If the 13:00 reminder ever fires after he has replied, it does nothing: no message, no notification.
 
-- **"yes" / "yes A" / "yes B" / "yes both":** create the Buffer posts for the chosen videos (TikTok, and Instagram as a reel with share to feed, automatic publishing, video link `https://raw.githubusercontent.com/jmhay46/pcc-social/main/videos/<file>`) at the next slot after his reply: **12:00** if before noon, **16:00** if between 12 and 4, **20:00** if between 4 and 8, otherwise **tomorrow 12:00**. Two posts at the same slot go 10 minutes apart. Buffer org "My Organization", channels: TikTok `6b17cc315ead0a865d564f4c`, Instagram `6b17cb955ead0a865d564868`; times with the +11:00 offset (+10:00 from April to October). Update the log's `Status:` line and record the Buffer post ids, commit, and confirm to Michael with the times.
+- **"yes" / "yes A" / "yes B" / "yes both":** create the Buffer posts for the chosen videos (TikTok; Instagram as a reel with share to feed; and YouTube as a Short: `metadata.youtube` type `short`, `title` = the caption's words and emoji with no hashtags, `categoryId` `20` (Gaming), `madeForKids` false, the full caption with hashtags as the text. Automatic publishing on all three, video link `https://raw.githubusercontent.com/jmhay46/pcc-social/main/videos/<file>`) at the next slot after his reply: **12:00** if before noon, **16:00** if between 12 and 4, **20:00** if between 4 and 8, otherwise **tomorrow 12:00**. Each video goes to all three channels at the same time; two videos at the same slot go 10 minutes apart. Buffer org "My Organization", channels: TikTok `6b17cc315ead0a865d564f4c`, Instagram `6b17cb955ead0a865d564868`, YouTube `6b1a82965ead0a865d7f7b2a` (the free plan allows 10 scheduled posts, so a pair uses 6); times with the +11:00 offset (+10:00 from April to October). Update the log's `Status:` line and record the Buffer post ids, commit, and confirm to Michael with the times.
 - **"No" / he doesn't like one or both:** ask what he'd change or whether to make something new, then do that and show him again. Turn anything he says about style into a line in `learnings.md` and, if it's checkable, a QA item in `reviewer-criteria.md`.
 - **Changes asked for:** make them, re-run QA, show him again.
 - **No reply all day:** nothing posts, and the log stays `Status: waiting for Michael`. Tomorrow's run brings the same two back instead of making new ones (step 0).
