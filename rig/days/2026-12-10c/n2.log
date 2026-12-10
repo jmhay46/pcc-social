@@ -1,0 +1,117 @@
+batting first after 4 boot(s)
+over 0 {'si': 0, 'phase': 'guard', 'runs': 0, 'wkts': 0, 'balls': 0, 'bats': [['Trent Heald', 0, 0, None], ['Osman Kawara', 0, 0, None]]} 0
+over 1 {'si': 1, 'phase': 'wait', 'runs': 6, 'wkts': 0, 'balls': 6, 'bats': [['Trent Heald', 1, 3, None], ['Osman Kawara', 5, 3, None]]} 1
+over 2 {'si': 0, 'phase': 'wait', 'runs': 8, 'wkts': 1, 'balls': 12, 'bats': [['Trent Heald', 2, 6, None], ['Magnus Labouchard', 0, 1, None]]} 2
+over 3 {'si': 0, 'phase': 'wait', 'runs': 13, 'wkts': 1, 'balls': 18, 'bats': [['Trent Heald', 3, 8, None], ['Magnus Labouchard', 4, 5, None]]} 2
+over 4 {'si': 1, 'phase': 'wait', 'runs': 13, 'wkts': 1, 'balls': 24, 'bats': [['Trent Heald', 3, 14, None], ['Magnus Labouchard', 4, 5, None]]} 3
+over 5 {'si': 1, 'phase': 'wait', 'runs': 24, 'wkts': 1, 'balls': 30, 'bats': [['Trent Heald', 7, 17, None], ['Magnus Labouchard', 11, 8, None]]} 4
+over 6 {'si': 0, 'phase': 'wait', 'runs': 28, 'wkts': 1, 'balls': 36, 'bats': [['Trent Heald', 7, 17, None], ['Magnus Labouchard', 15, 14, None]]} 4
+over 7 {'si': 1, 'phase': 'wait', 'runs': 30, 'wkts': 1, 'balls': 42, 'bats': [['Trent Heald', 8, 19, None], ['Magnus Labouchard', 16, 18, None]]} 5
+over 8 {'si': 1, 'phase': 'wait', 'runs': 31, 'wkts': 1, 'balls': 48, 'bats': [['Trent Heald', 8, 24, None], ['Magnus Labouchard', 17, 19, None]]} 6
+over 9 {'si': 1, 'phase': 'wait', 'runs': 36, 'wkts': 1, 'balls': 54, 'bats': [['Trent Heald', 10, 28, None], ['Magnus Labouchard', 20, 21, None]]} 6
+over 10 {'si': 0, 'phase': 'wait', 'runs': 38, 'wkts': 1, 'balls': 60, 'bats': [['Trent Heald', 11, 31, None], ['Magnus Labouchard', 21, 24, None]]} 7
+over 11 {'si': 1, 'phase': 'wait', 'runs': 48, 'wkts': 1, 'balls': 66, 'bats': [['Trent Heald', 21, 37, None], ['Magnus Labouchard', 21, 24, None]]} 8
+over 12 {'si': 0, 'phase': 'wait', 'runs': 52, 'wkts': 1, 'balls': 72, 'bats': [['Trent Heald', 21, 37, None], ['Magnus Labouchard', 25, 30, None]]} 9
+over 13 {'si': 0, 'phase': 'wait', 'runs': 57, 'wkts': 1, 'balls': 78, 'bats': [['Trent Heald', 22, 38, None], ['Magnus Labouchard', 29, 35, None]]} 9
+over 14 {'si': 1, 'phase': 'wait', 'runs': 61, 'wkts': 1, 'balls': 84, 'bats': [['Trent Heald', 26, 44, None], ['Magnus Labouchard', 29, 35, None]]} 10
+over 15 {'si': 1, 'phase': 'wait', 'runs': 70, 'wkts': 1, 'balls': 90, 'bats': [['Trent Heald', 26, 45, None], ['Magnus Labouchard', 38, 40, None]]} 11
+over 16 {'si': 0, 'phase': 'wait', 'runs': 74, 'wkts': 1, 'balls': 96, 'bats': [['Trent Heald', 26, 45, None], ['Magnus Labouchard', 42, 46, None]]} 11
+over 17 {'si': 0, 'phase': 'wait', 'runs': 75, 'wkts': 1, 'balls': 102, 'bats': [['Trent Heald', 27, 50, None], ['Magnus Labouchard', 42, 47, None]]} 12
+over 18 {'si': 0, 'phase': 'wait', 'runs': 76, 'wkts': 1, 'balls': 108, 'bats': [['Trent Heald', 28, 51, None], ['Magnus Labouchard', 42, 52, None]]} 13
+over 19 {'si': 0, 'phase': 'wait', 'runs': 77, 'wkts': 1, 'balls': 114, 'bats': [['Trent Heald', 29, 56, None], ['Magnus Labouchard', 42, 53, None]]} 13
+over 20 {'si': 1, 'phase': 'wait', 'runs': 77, 'wkts': 1, 'balls': 120, 'bats': [['Trent Heald', 29, 62, None], ['Magnus Labouchard', 42, 53, None]]} 14
+over 21 {'si': 0, 'phase': 'wait', 'runs': 92, 'wkts': 1, 'balls': 126, 'bats': [['Trent Heald', 29, 62, None], ['Magnus Labouchard', 56, 59, None]]} 15
+over 22 {'si': 1, 'phase': 'wait', 'runs': 103, 'wkts': 1, 'balls': 132, 'bats': [['Trent Heald', 39, 69, None], ['Magnus Labouchard', 56, 59, None]]} 15
+over 23 {'si': 1, 'phase': 'wait', 'runs': 110, 'wkts': 1, 'balls': 138, 'bats': [['Trent Heald', 45, 72, None], ['Magnus Labouchard', 57, 62, None]]} 16
+over 24 {'si': 0, 'phase': 'wait', 'runs': 118, 'wkts': 1, 'balls': 144, 'bats': [['Trent Heald', 45, 72, None], ['Magnus Labouchard', 65, 68, None]]} 17
+over 25 {'si': 0, 'phase': 'wait', 'runs': 123, 'wkts': 1, 'balls': 150, 'bats': [['Trent Heald', 46, 73, None], ['Magnus Labouchard', 69, 73, None]]} 17
+over 26 {'si': 1, 'phase': 'wait', 'runs': 127, 'wkts': 1, 'balls': 156, 'bats': [['Trent Heald', 50, 79, None], ['Magnus Labouchard', 69, 73, None]]} 18
+over 27 {'si': 0, 'phase': 'wait', 'runs': 135, 'wkts': 2, 'balls': 162, 'bats': [['Trent Heald', 50, 79, None], ['Steven Smitherson', 0, 0, None]]} 19
+over 28 {'si': 0, 'phase': 'wait', 'runs': 140, 'wkts': 2, 'balls': 168, 'bats': [['Trent Heald', 51, 83, None], ['Steven Smitherson', 4, 2, None]]} 19
+over 29 {'si': 0, 'phase': 'wait', 'runs': 141, 'wkts': 2, 'balls': 174, 'bats': [['Trent Heald', 52, 88, None], ['Steven Smitherson', 4, 3, None]]} 20
+over 30 {'si': 0, 'phase': 'wait', 'runs': 144, 'wkts': 2, 'balls': 180, 'bats': [['Trent Heald', 53, 89, None], ['Steven Smitherson', 6, 8, None]]} 21
+over 31 {'si': 1, 'phase': 'wait', 'runs': 148, 'wkts': 2, 'balls': 186, 'bats': [['Trent Heald', 54, 94, None], ['Steven Smitherson', 9, 9, None]]} 21
+over 32 {'si': 0, 'phase': 'wait', 'runs': 150, 'wkts': 2, 'balls': 192, 'bats': [['Trent Heald', 55, 98, None], ['Steven Smitherson', 10, 11, None]]} 22
+over 33 {'si': 0, 'phase': 'wait', 'runs': 151, 'wkts': 2, 'balls': 198, 'bats': [['Trent Heald', 56, 102, None], ['Steven Smitherson', 10, 13, None]]} 23
+over 34 {'si': 1, 'phase': 'wait', 'runs': 155, 'wkts': 2, 'balls': 204, 'bats': [['Trent Heald', 60, 108, None], ['Steven Smitherson', 10, 13, None]]} 23
+over 35 {'si': 0, 'phase': 'wait', 'runs': 157, 'wkts': 2, 'balls': 210, 'bats': [['Trent Heald', 60, 108, None], ['Steven Smitherson', 12, 19, None]]} 24
+over 36 {'si': 1, 'phase': 'wait', 'runs': 159, 'wkts': 2, 'balls': 216, 'bats': [['Trent Heald', 61, 111, None], ['Steven Smitherson', 13, 22, None]]} 25
+over 37 {'si': 0, 'phase': 'wait', 'runs': 165, 'wkts': 2, 'balls': 222, 'bats': [['Trent Heald', 64, 114, None], ['Steven Smitherson', 16, 25, None]]} 26
+over 38 {'si': 1, 'phase': 'wait', 'runs': 171, 'wkts': 3, 'balls': 228, 'bats': [['Callum Greenway', 1, 2, None], ['Steven Smitherson', 21, 28, None]]} 26
+over 39 {'si': 0, 'phase': 'wait', 'runs': 177, 'wkts': 3, 'balls': 234, 'bats': [['Callum Greenway', 2, 3, None], ['Steven Smitherson', 26, 33, None]]} 27
+over 40 {'si': 0, 'phase': 'wait', 'runs': 180, 'wkts': 3, 'balls': 240, 'bats': [['Callum Greenway', 3, 4, None], ['Steven Smitherson', 28, 38, None]]} 27
+over 41 {'si': 0, 'phase': 'wait', 'runs': 181, 'wkts': 3, 'balls': 246, 'bats': [['Callum Greenway', 4, 6, None], ['Steven Smitherson', 28, 42, None]]} 28
+over 42 {'si': 0, 'phase': 'wait', 'runs': 182, 'wkts': 3, 'balls': 252, 'bats': [['Callum Greenway', 5, 9, None], ['Steven Smitherson', 28, 45, None]]} 29
+over 43 {'si': 1, 'phase': 'wait', 'runs': 190, 'wkts': 3, 'balls': 258, 'bats': [['Callum Greenway', 13, 15, None], ['Steven Smitherson', 28, 45, None]]} 30
+over 44 {'si': 1, 'phase': 'wait', 'runs': 193, 'wkts': 3, 'balls': 264, 'bats': [['Callum Greenway', 14, 17, None], ['Steven Smitherson', 30, 49, None]]} 30
+over 45 {'si': 0, 'phase': 'wait', 'runs': 197, 'wkts': 3, 'balls': 270, 'bats': [['Callum Greenway', 14, 17, None], ['Steven Smitherson', 34, 55, None]]} 31
+over 46 {'si': 0, 'phase': 'wait', 'runs': 202, 'wkts': 3, 'balls': 276, 'bats': [['Callum Greenway', 15, 22, None], ['Steven Smitherson', 38, 56, None]]} 31
+over 47 {'si': 0, 'phase': 'wait', 'runs': 203, 'wkts': 3, 'balls': 282, 'bats': [['Callum Greenway', 16, 23, None], ['Steven Smitherson', 38, 61, None]]} 32
+over 48 {'si': 0, 'phase': 'wait', 'runs': 206, 'wkts': 3, 'balls': 288, 'bats': [['Callum Greenway', 19, 26, None], ['Steven Smitherson', 38, 64, None]]} 33
+over 49 {'si': 1, 'phase': 'wait', 'runs': 210, 'wkts': 3, 'balls': 294, 'bats': [['Callum Greenway', 23, 32, None], ['Steven Smitherson', 38, 64, None]]} 33
+over 50 {'si': 0, 'phase': 'wait', 'runs': 212, 'wkts': 3, 'balls': 300, 'bats': [['Callum Greenway', 24, 36, None], ['Steven Smitherson', 39, 66, None]]} 34
+over 51 {'si': 0, 'phase': 'wait', 'runs': 217, 'wkts': 3, 'balls': 306, 'bats': [['Callum Greenway', 29, 41, None], ['Steven Smitherson', 39, 67, None]]} 35
+over 52 {'si': 1, 'phase': 'wait', 'runs': 218, 'wkts': 3, 'balls': 312, 'bats': [['Callum Greenway', 29, 48, None], ['Steven Smitherson', 39, 67, None]]} 36
+over 53 {'si': 0, 'phase': 'wait', 'runs': 227, 'wkts': 3, 'balls': 318, 'bats': [['Callum Greenway', 29, 48, None], ['Steven Smitherson', 47, 73, None]]} 36
+over 54 {'si': 0, 'phase': 'wait', 'runs': 232, 'wkts': 3, 'balls': 324, 'bats': [['Callum Greenway', 34, 52, None], ['Steven Smitherson', 47, 75, None]]} 37
+over 55 {'si': 1, 'phase': 'wait', 'runs': 242, 'wkts': 3, 'balls': 330, 'bats': [['Callum Greenway', 44, 58, None], ['Steven Smitherson', 47, 75, None]]} 38
+over 56 {'si': 0, 'phase': 'wait', 'runs': 242, 'wkts': 3, 'balls': 336, 'bats': [['Callum Greenway', 44, 58, None], ['Steven Smitherson', 47, 81, None]]} 38
+over 57 {'si': 1, 'phase': 'wait', 'runs': 244, 'wkts': 3, 'balls': 342, 'bats': [['Callum Greenway', 45, 60, None], ['Steven Smitherson', 48, 85, None]]} 39
+over 58 {'si': 0, 'phase': 'wait', 'runs': 246, 'wkts': 3, 'balls': 348, 'bats': [['Callum Greenway', 45, 60, None], ['Steven Smitherson', 50, 91, None]]} 40
+over 59 {'si': 0, 'phase': 'wait', 'runs': 249, 'wkts': 3, 'balls': 354, 'bats': [['Callum Greenway', 46, 61, None], ['Steven Smitherson', 52, 96, None]]} 41
+over 60 {'si': 1, 'phase': 'wait', 'runs': 251, 'wkts': 3, 'balls': 360, 'bats': [['Callum Greenway', 47, 66, None], ['Steven Smitherson', 53, 97, None]]} 41
+over 61 {'si': 1, 'phase': 'wait', 'runs': 252, 'wkts': 3, 'balls': 366, 'bats': [['Callum Greenway', 47, 70, None], ['Steven Smitherson', 54, 99, None]]} 42
+over 62 {'si': 0, 'phase': 'wait', 'runs': 254, 'wkts': 3, 'balls': 372, 'bats': [['Callum Greenway', 48, 71, None], ['Steven Smitherson', 55, 104, None]]} 43
+over 63 {'si': 1, 'phase': 'wait', 'runs': 258, 'wkts': 3, 'balls': 378, 'bats': [['Callum Greenway', 52, 77, None], ['Steven Smitherson', 55, 104, None]]} 43
+over 64 {'si': 0, 'phase': 'wait', 'runs': 260, 'wkts': 3, 'balls': 384, 'bats': [['Callum Greenway', 53, 82, None], ['Steven Smitherson', 56, 105, None]]} 44
+over 65 {'si': 1, 'phase': 'wait', 'runs': 270, 'wkts': 3, 'balls': 390, 'bats': [['Callum Greenway', 62, 87, None], ['Steven Smitherson', 57, 106, None]]} 45
+over 66 {'si': 1, 'phase': 'wait', 'runs': 277, 'wkts': 3, 'balls': 396, 'bats': [['Callum Greenway', 62, 87, None], ['Steven Smitherson', 64, 112, None]]} 45
+over 67 {'si': 0, 'phase': 'wait', 'runs': 277, 'wkts': 3, 'balls': 402, 'bats': [['Callum Greenway', 62, 87, None], ['Steven Smitherson', 64, 118, None]]} 46
+over 68 {'si': 0, 'phase': 'wait', 'runs': 278, 'wkts': 3, 'balls': 408, 'bats': [['Callum Greenway', 63, 90, None], ['Steven Smitherson', 64, 121, None]]} 47
+over 69 {'si': 0, 'phase': 'wait', 'runs': 281, 'wkts': 3, 'balls': 414, 'bats': [['Callum Greenway', 66, 96, None], ['Steven Smitherson', 64, 121, None]]} 47
+over 70 {'si': 0, 'phase': 'wait', 'runs': 284, 'wkts': 3, 'balls': 420, 'bats': [['Callum Greenway', 69, 101, None], ['Steven Smitherson', 64, 122, None]]} 48
+over 71 {'si': 1, 'phase': 'wait', 'runs': 292, 'wkts': 3, 'balls': 426, 'bats': [['Callum Greenway', 72, 105, None], ['Steven Smitherson', 69, 124, None]]} 49
+over 72 {'si': 0, 'phase': 'wait', 'runs': 298, 'wkts': 3, 'balls': 432, 'bats': [['Callum Greenway', 73, 108, None], ['Steven Smitherson', 74, 127, None]]} 49
+over 73 {'si': 1, 'phase': 'wait', 'runs': 306, 'wkts': 3, 'balls': 438, 'bats': [['Callum Greenway', 74, 111, None], ['Steven Smitherson', 81, 130, None]]} 50
+over 74 {'si': 1, 'phase': 'wait', 'runs': 309, 'wkts': 3, 'balls': 444, 'bats': [['Callum Greenway', 75, 113, None], ['Steven Smitherson', 83, 134, None]]} 51
+over 75 {'si': 1, 'phase': 'wait', 'runs': 312, 'wkts': 3, 'balls': 450, 'bats': [['Callum Greenway', 75, 114, None], ['Steven Smitherson', 86, 139, None]]} 51
+/tmp/rig/clips/n2_n0/ 303 frames
+live 0 before [['Callum Greenway', 75, 114, None], ['Steven Smitherson', 86, 139, None]] msg ['result', 'NO RUN', 'Straight drive', 312, 3, 451] after [['Callum Greenway', 75, 114, None], ['Steven Smitherson', 86, 140, None]]
+/tmp/rig/clips/n2_n1/ 139 frames
+live 1 before [['Callum Greenway', 75, 114, None], ['Steven Smitherson', 86, 140, None]] msg ['result', 'WIDE', '+1 extra, bowl again', 313, 3, 451] after [['Callum Greenway', 75, 114, None], ['Steven Smitherson', 86, 140, None]]
+/tmp/rig/clips/n2_n2/ 244 frames
+live 2 before [['Callum Greenway', 75, 114, None], ['Steven Smitherson', 86, 140, None]] msg ['result', 'NO RUN', 'Flick', 313, 3, 452] after [['Callum Greenway', 75, 114, None], ['Steven Smitherson', 86, 141, None]]
+/tmp/rig/clips/n2_n3/ 142 frames
+live 3 before [['Callum Greenway', 75, 114, None], ['Steven Smitherson', 86, 141, None]] msg ['result', 'BEATEN', 'Swing and a miss', 313, 3, 453] after [['Callum Greenway', 75, 114, None], ['Steven Smitherson', 86, 142, None]]
+/tmp/rig/clips/n2_n4/ 238 frames
+live 4 before [['Callum Greenway', 75, 114, None], ['Steven Smitherson', 86, 142, None]] msg ['result', 'NO RUN', 'Flick', 313, 3, 454] after [['Callum Greenway', 75, 114, None], ['Steven Smitherson', 86, 143, None]]
+/tmp/rig/clips/n2_n5/ 143 frames
+live 5 before [['Callum Greenway', 75, 114, None], ['Steven Smitherson', 86, 143, None]] msg ['result', 'WIDE', '+1 extra, bowl again', 314, 3, 454] after [['Callum Greenway', 75, 114, None], ['Steven Smitherson', 86, 143, None]]
+/tmp/rig/clips/n2_n6/ 318 frames
+live 6 before [['Callum Greenway', 75, 114, None], ['Steven Smitherson', 86, 143, None]] msg ['result', 'NO RUN', 'Square cut', 314, 3, 455] after [['Callum Greenway', 75, 114, None], ['Steven Smitherson', 86, 144, None]]
+/tmp/rig/clips/n2_n7/ 230 frames
+live 7 before [['Callum Greenway', 75, 114, None], ['Steven Smitherson', 86, 144, None]] msg ['result', 'NO RUN', 'Square cut', 314, 3, 456] after [['Callum Greenway', 75, 114, None], ['Steven Smitherson', 86, 145, None]]
+fast (other batter) 0 [['Callum Greenway', 75, 114, None], ['Steven Smitherson', 86, 145, None]] ['result', 'NO RUN', 'Square cut', 314, 3, 457]
+fast (other batter) 0 [['Callum Greenway', 75, 115, None], ['Steven Smitherson', 86, 145, None]] ['result', 'BEATEN', 'Swing and a miss', 314, 3, 458]
+fast (other batter) 0 [['Callum Greenway', 75, 116, None], ['Steven Smitherson', 86, 145, None]] ['result', 'NO RUN', 'Square cut', 314, 3, 459]
+fast (other batter) 0 [['Callum Greenway', 75, 117, None], ['Steven Smitherson', 86, 145, None]] ['result', 'NO RUN', 'Square cut', 314, 3, 460]
+fast (other batter) 0 [['Callum Greenway', 75, 118, None], ['Steven Smitherson', 86, 145, None]] ['result', 'NO RUN', 'Late cut', 314, 3, 461]
+fast (other batter) 0 [['Callum Greenway', 75, 119, None], ['Steven Smitherson', 86, 145, None]] ['result', 'NO RUN', 'Square cut', 314, 3, 462]
+/tmp/rig/clips/n2_n8/ 152 frames
+live 8 before [['Callum Greenway', 75, 120, None], ['Steven Smitherson', 86, 145, None]] msg ['result', 'BEATEN', 'Swing and a miss', 314, 3, 463] after [['Callum Greenway', 75, 120, None], ['Steven Smitherson', 86, 146, None]]
+/tmp/rig/clips/n2_n9/ 152 frames
+live 9 before [['Callum Greenway', 75, 120, None], ['Steven Smitherson', 86, 146, None]] msg ['result', 'BEATEN', 'Swing and a miss', 314, 3, 464] after [['Callum Greenway', 75, 120, None], ['Steven Smitherson', 86, 147, None]]
+/tmp/rig/clips/n2_n10/ 153 frames
+live 10 before [['Callum Greenway', 75, 120, None], ['Steven Smitherson', 86, 147, None]] msg ['result', 'BEATEN', 'Swing and a miss', 314, 3, 465] after [['Callum Greenway', 75, 120, None], ['Steven Smitherson', 86, 148, None]]
+/tmp/rig/clips/n2_n11/ 159 frames
+live 11 before [['Callum Greenway', 75, 120, None], ['Steven Smitherson', 86, 148, None]] msg ['result', 'BEATEN', 'Swing and a miss', 314, 3, 466] after [['Callum Greenway', 75, 120, None], ['Steven Smitherson', 86, 149, None]]
+/tmp/rig/clips/n2_n12/ 153 frames
+live 12 before [['Callum Greenway', 75, 120, None], ['Steven Smitherson', 86, 149, None]] msg ['result', 'BEATEN', 'Swing and a miss', 314, 3, 467] after [['Callum Greenway', 75, 120, None], ['Steven Smitherson', 86, 150, None]]
+/tmp/rig/clips/n2_n13/ 153 frames
+live 13 before [['Callum Greenway', 75, 120, None], ['Steven Smitherson', 86, 150, None]] msg ['result', 'WIDE', '+1 extra, bowl again', 315, 3, 467] after [['Callum Greenway', 75, 120, None], ['Steven Smitherson', 86, 150, None]]
+/tmp/rig/clips/n2_n14/ 152 frames
+live 14 before [['Callum Greenway', 75, 120, None], ['Steven Smitherson', 86, 150, None]] msg ['result', 'WIDE', '+1 extra, bowl again', 316, 3, 467] after [['Callum Greenway', 75, 120, None], ['Steven Smitherson', 86, 150, None]]
+/tmp/rig/clips/n2_n15/ 153 frames
+live 15 before [['Callum Greenway', 75, 120, None], ['Steven Smitherson', 86, 150, None]] msg ['result', 'BEATEN', 'Swing and a miss', 316, 3, 468] after [['Callum Greenway', 75, 120, None], ['Steven Smitherson', 86, 151, None]]
+fast (other batter) 0 [['Callum Greenway', 75, 120, None], ['Steven Smitherson', 86, 151, None]] ['result', 'NO RUN', 'Flick', 316, 3, 469]
+fast (other batter) 0 [['Callum Greenway', 75, 121, None], ['Steven Smitherson', 86, 151, None]] ['result', 'NO RUN', 'Flick', 316, 3, 470]
