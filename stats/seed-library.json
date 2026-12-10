@@ -29,5 +29,77 @@
   ],
   "found": "2026-12-10",
   "search": "days/seedtest/fifty_search.py"
+ },
+ {
+  "id": "same-ball-early-bowled-vs-perfect-six",
+  "code": "m1392",
+  "build": 388,
+  "setup": {
+   "mode": "exhibition",
+   "fmt": "T20",
+   "my": "AUS",
+   "opp": "NZ",
+   "first": "a",
+   "sim": "none: first ball of the match"
+  },
+  "timing": [
+   {
+    "ball": "first",
+    "kind": "loft",
+    "lead": 0.12,
+    "result": "SIX lofted cover drive 94 m (Timing: Perfect)"
+   },
+   {
+    "ball": "first (same programme, separate run)",
+    "kind": "drive",
+    "lead": 0.3,
+    "result": "BOWLED b Brent Bolte (early swing)"
+   }
+  ],
+  "produces": "T. Heald, first ball of a T20: on-time loft = SIX, early drive = BOWLED; identical delivery up to the swing",
+  "clips": [
+   "sp_six",
+   "sp_early"
+  ],
+  "found": "2026-12-11",
+  "search": "days/2026-12-11/split_search.py"
+ },
+ {
+  "id": "tailender-block-block-bowled",
+  "code": "m12d.b863-2.b864-2",
+  "build": 388,
+  "setup": {
+   "mode": "exhibition",
+   "fmt": "TEST",
+   "my": "AUS",
+   "opp": "NZ",
+   "sim": "Sim over until 7+ down and a fresh batter (0 off 0) on strike: 347/8 after 107.0 ov, N. Lyall (No.10)"
+  },
+  "timing": [
+   {
+    "ball": 1,
+    "kind": "none (no swing)",
+    "result": "Forward defence, NO RUN"
+   },
+   {
+    "ball": 2,
+    "kind": "none (no swing)",
+    "result": "Forward defence, NO RUN"
+   },
+   {
+    "ball": 3,
+    "kind": "loft",
+    "lead": 0.3,
+    "result": "BOWLED b Kieran Jamison (very early swing)"
+   }
+  ],
+  "produces": "No.10 blocks two then is bowled third ball swinging, 347/8 -> 347/9",
+  "clips": [
+   "nw_b1",
+   "nw_b2",
+   "nw_b3"
+  ],
+  "found": "2026-12-11",
+  "search": "days/2026-12-11/nw_search.py"
  }
 ]

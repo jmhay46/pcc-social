@@ -1,0 +1,13 @@
+5000 ontime ['FOUR!', 'Slash over point · 66 m'] 12
+5001 ontime ['FOUR!', 'Late cut · 60 m'] 22
+5002 ontime ['BEATEN', 'Swing and a miss'] 32
+5003 ontime ['BEATEN', 'Swing and a miss'] 42
+5004 ontime ['FOUR!', 'Lofted on-drive · 75 m'] 52
+5005 ontime ['FOUR!', 'Slash over point · 68 m'] 63
+5006 ontime ['BEATEN', 'Swing and a miss'] 74
+5007 ontime ['FOUR!', 'Lofted straight drive · 76 m'] 85
+5008 ontime ['NO RUN', 'Outside edge'] 96
+5009 ontime ['BEATEN', 'Swing and a miss'] 106
+5010 ontime ['SIX!', 'Lofted cover drive · 94 m'] 116
+   early ['BOWLED!', 'b Brent Bolte']
+FOUND m1392 ['SIX!', 'Lofted cover drive · 94 m'] ['BOWLED!', 'b Brent Bolte']
