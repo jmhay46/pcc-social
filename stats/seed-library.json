@@ -249,5 +249,24 @@
   "found": "2026-12-11",
   "build": 390,
   "note": "live build (pcc-main); set PCC_PUBLIC=/home/claude/pcc-main/public/"
+ },
+ {
+  "id": "wi-eng-last-ball-six",
+  "found": "2026-12-11",
+  "build": 390,
+  "base": 8004,
+  "br": {
+   "128": 11,
+   "129": 11
+  },
+  "code": "m1f44.b128-11.b129-11",
+  "runner": "rig/days/2026-12-11-trailer/chase.py (setup: ENG innings simmed, WI chase simmed 19 overs; last over live by policy) + chaserec.py / chaserec6.py",
+  "produces": "T20 exhibition WI chasing ENG 183: need 18 off the last over: FOUR, no run, FOUR, FOUR, no run (need 6 off 1), SIX lofted straight drive 81 m; Full time 'West Indies won by 8 wickets'",
+  "clips": [
+   "ch_b4",
+   "ch_b5",
+   "ch_b6"
+  ],
+  "note": "live build (pcc-main). Record each ball in its own run."
  }
 ]
