@@ -1,0 +1,8 @@
+  W 940 1 CAUGHT! Taken at Mid-on
+  W 940 16 CAUGHT! Taken at Cover
+  W 940 19 CAUGHT! Taken at Silly point
+  W 940 42 CAUGHT! Taken at Mid-off
+/tmp/rig/clips/cb_catch/ 208 frames
+  W 940 44 CAUGHT! Diving catch at Mid-wicket
+HIT {'base': 940, 'k': 44, 'bw': 'Jock Hazelwick', 'head': 'CAUGHT!', 'sub': 'Diving catch at Mid-wicket', 'bat': ['Darrell Mitcham', 26, 11, None], 'score': [66, 4, 42]}
+REC 44 CAUGHT! Diving catch at Mid-wicket ['Darrell Mitcham', 26, 11, None] Jock Hazelwick

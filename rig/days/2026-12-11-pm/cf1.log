@@ -1,0 +1,13 @@
+HIT {'base': 900, 'k': 5, 'bw': 'Paddy Cummerford', 'head': 'BOWLED!', 'sub': 'b Paddy Cummerford', 'bat': ['Devlin Conroy', 0, 5, None], 'score': [0, 0, 5]}
+HIT {'base': 900, 'k': 33, 'bw': 'Paddy Cummerford', 'head': 'BOWLED!', 'sub': 'b Paddy Cummerford', 'bat': ['Darrell Mitcham', 6, 3, None], 'score': [49, 3, 32]}
+HIT {'base': 900, 'k': 64, 'bw': 'Paddy Cummerford', 'head': 'BOWLED!', 'sub': 'b Paddy Cummerford', 'bat': ['Todd Blundon', 40, 11, None], 'score': [111, 8, 61]}
+HIT {'base': 900, 'k': 65, 'bw': 'Paddy Cummerford', 'head': 'BOWLED!', 'sub': 'b Paddy Cummerford', 'bat': ['Brent Bolte', 0, 0, None], 'score': [111, 9, 62]}
+base 900 hits 4 157
+HIT {'base': 901, 'k': 35, 'bw': 'Paddy Cummerford', 'head': 'BOWLED!', 'sub': 'b Paddy Cummerford', 'bat': ['Kyle Willamore', 14, 9, None], 'score': [41, 1, 34]}
+HIT {'base': 901, 'k': 36, 'bw': 'Paddy Cummerford', 'head': 'BOWLED!', 'sub': 'b Paddy Cummerford', 'bat': ['Rohin Ravindar', 0, 0, None], 'score': [41, 2, 35]}
+HIT {'base': 901, 'k': 63, 'bw': 'Paddy Cummerford', 'head': 'BOWLED!', 'sub': 'b Paddy Cummerford', 'bat': ['Devlin Conroy', 52, 30, None], 'score': [97, 5, 60]}
+HIT {'base': 901, 'k': 93, 'bw': 'Paddy Cummerford', 'head': 'BOWLED!', 'sub': 'b Paddy Cummerford', 'bat': ['Todd Blundon', 46, 21, None], 'score': [119, 8, 90]}
+HIT {'base': 901, 'k': 94, 'bw': 'Paddy Cummerford', 'head': 'BOWLED!', 'sub': 'b Paddy Cummerford', 'bat': ['Brent Bolte', 0, 0, None], 'score': [119, 9, 91]}
+base 901 hits 5 384
+HIT {'base': 902, 'k': 2, 'bw': 'Paddy Cummerford', 'head': 'BOWLED!', 'sub': 'b Paddy Cummerford', 'bat': ['Kyle Willamore', 0, 1, None], 'score': [0, 1, 2]}
+base 902 hits 1 520
