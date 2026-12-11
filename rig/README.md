@@ -44,6 +44,9 @@ python3 -m pcc_rig.qa videos/<file>.mp4 # QA report + contact sheet (<file>-qa.p
 
 - Real gameplay from the **dev** build, recorded here. No faked results; the batter really tries to hit the ball; the scoreboard must add up.
 - Music from the game or new chiptune from `music.py`, through `pick()`. Never copyrighted audio. Music from the first frame to the last.
+- Audio is never piercing (Michael, 12 Dec): `render()` always softens the highs (`edit.SOFT`: low-pass plus a cut at 3 to 8 kHz). Keep sfx like `six` at 0.35 or under.
+- Text overlays use the real player's name ("MITCH MARSH: 50"); only the in-game names are spoofed (Michael, 12 Dec).
+- Scenes can dress a nation's players as a club side: `batTeam`/`bowlTeam` `{name, col}`, `country` for the ground's look, `tod: "night"`.
 - Spoofed cricketer names; never Michael's real name (replace, don't blur).
 - Payoff or question in the first 2 seconds. Pixel wipes, no flashes, zoom-blur or zoom pulses, no slow-mo unless it's the point.
 - Big, readable text inside `SAFE`, centred, no hanging words. Never call fielders "riders".
