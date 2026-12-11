@@ -32,6 +32,7 @@ Read before pitching. Update after each 7-day result. Keep it short: replace old
 
 - 10 Dec, Michael on the Clayton videos ("POV: you're Jack Clayton", "Me on 89", "The green cap"): rejected: "slow, not attention grabbing, no narrative, not a cohesive video". Captions stacked over long overhead ball flights and a cutscene, with labels doing the storytelling, don't work. A video needs one story told fast, and the reviewer should have rejected these. Now: second-by-second scripts reviewed before recording, a stricter reviewer, and QA again on the finished video.
 
+- Moments (11 Dec, Michael: video making took too long; jump straight to the moment): `rig/pcc_rig/scene.py` sets the match situation directly and finds the ball in 15-70 s (tailender bowled 44 s, was 6 min; split-screen six/bowled 67 s). Write each match beat as a scene spec; don't sim innings to get there.
 - Seed search (10 Dec): the fifty-then-out-next-ball moment took 25 minutes of filmed innings without success, then 6 minutes by seed search. Record to the script with seeds; judge scripts on story, not on how lucky the take needs to be.
 
 ## Rules

@@ -65,44 +65,6 @@
   "search": "days/2026-12-11/split_search.py"
  },
  {
-  "id": "tailender-block-block-bowled",
-  "code": "m12d.b863-2.b864-2",
-  "build": 388,
-  "setup": {
-   "mode": "exhibition",
-   "fmt": "TEST",
-   "my": "AUS",
-   "opp": "NZ",
-   "sim": "Sim over until 7+ down and a fresh batter (0 off 0) on strike: 347/8 after 107.0 ov, N. Lyall (No.10)"
-  },
-  "timing": [
-   {
-    "ball": 1,
-    "kind": "none (no swing)",
-    "result": "Forward defence, NO RUN"
-   },
-   {
-    "ball": 2,
-    "kind": "none (no swing)",
-    "result": "Forward defence, NO RUN"
-   },
-   {
-    "ball": 3,
-    "kind": "loft",
-    "lead": 0.3,
-    "result": "BOWLED b Kieran Jamison (very early swing)"
-   }
-  ],
-  "produces": "No.10 blocks two then is bowled third ball swinging, 347/8 -> 347/9",
-  "clips": [
-   "nw_b1",
-   "nw_b2",
-   "nw_b3"
-  ],
-  "found": "2026-12-11",
-  "search": "days/2026-12-11/nw_search.py"
- },
- {
   "id": "jc-debut-ton-m64",
   "found": "2026-12-11",
   "build": 388,
@@ -268,5 +230,460 @@
    "ch_b6"
   ],
   "note": "live build (pcc-main). Record each ball in its own run."
+ },
+ {
+  "id": "six-to-100",
+  "kind": "scene",
+  "code": "m1.L0-1",
+  "build": 414,
+  "found": "2026-12-11",
+  "spec": {
+   "id": "six-to-100",
+   "fmt": "ODI",
+   "bat": "IND",
+   "bowl": "AUS",
+   "score": "247/4",
+   "overs": "44.2",
+   "target": 0,
+   "you": {
+    "pos": 4,
+    "runs": 99,
+    "balls": 104
+   },
+   "partner": {
+    "runs": 23,
+    "balls": 30
+   },
+   "bowler": "spin",
+   "play": [
+    {
+     "swing": "loft",
+     "leads": [
+      0.12,
+      0.14
+     ],
+     "want": "six reach:100"
+    }
+   ]
+  },
+  "leads": [
+   0.14
+  ],
+  "produces": [
+   "Vikram Kohlar: 6 runs (boundary), you 105* -> 253/4"
+  ],
+  "results": [
+   {
+    "runs": 6,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 99,
+    "name": "Vikram Kohlar",
+    "sim": false,
+    "team": [
+     253,
+     4,
+     267
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 22,
+  "clips": [
+   "six-to-100-b1"
+  ]
+ },
+ {
+  "id": "last-ball-six-to-win",
+  "kind": "scene",
+  "code": "m1.L0-2",
+  "build": 414,
+  "found": "2026-12-11",
+  "spec": {
+   "id": "last-ball-six-to-win",
+   "fmt": "T20",
+   "bat": "ENG",
+   "bowl": "SA",
+   "score": "171/7",
+   "overs": "19.5",
+   "target": 177,
+   "you": {
+    "pos": 7,
+    "runs": 31,
+    "balls": 17
+   },
+   "partner": {
+    "runs": 4,
+    "balls": 5
+   },
+   "bowler": "pace",
+   "thisOver": [
+    "1",
+    "4",
+    "\u2022",
+    "2",
+    "1"
+   ],
+   "play": [
+    {
+     "swing": "loft",
+     "leads": [
+      0.12,
+      0.14
+     ],
+     "want": "six win"
+    }
+   ]
+  },
+  "leads": [
+   0.14
+  ],
+  "produces": [
+   "Kris Woakley: 6 runs (boundary), you 37* -> 177/7"
+  ],
+  "results": [
+   {
+    "runs": 6,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 31,
+    "name": "Kris Woakley",
+    "sim": false,
+    "team": [
+     177,
+     7,
+     120
+    ],
+    "target": 177
+   }
+  ],
+  "secs": 17,
+  "clips": [
+   "last-ball-six-to-win-b1"
+  ]
+ },
+ {
+  "id": "golden-duck",
+  "kind": "scene",
+  "code": "m1.L0-9",
+  "build": 414,
+  "found": "2026-12-11",
+  "spec": {
+   "id": "golden-duck",
+   "fmt": "ODI",
+   "bat": "AUS",
+   "bowl": "IND",
+   "score": "0/0",
+   "overs": "0.0",
+   "you": {
+    "pos": 1,
+    "runs": 0,
+    "balls": 0
+   },
+   "partner": {
+    "runs": 0,
+    "balls": 0
+   },
+   "bowler": "pace",
+   "thisOver": [],
+   "play": [
+    {
+     "swing": "drive",
+     "leads": [
+      0.3,
+      0.26,
+      0.22
+     ],
+     "want": "out"
+    }
+   ]
+  },
+  "leads": [
+   0.3
+  ],
+  "produces": [
+   "Trent Heald: OUT b Jaspal Bumrao, you 0* -> 0/1"
+  ],
+  "results": [
+   {
+    "runs": 0,
+    "wkt": true,
+    "kind": "bowled",
+    "how": "b Jaspal Bumrao",
+    "runout": false,
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 0,
+    "name": "Trent Heald",
+    "sim": false,
+    "team": [
+     0,
+     1,
+     1
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 42,
+  "clips": [
+   "golden-duck-b1"
+  ]
+ },
+ {
+  "id": "tailender-block-block-bowled",
+  "kind": "scene",
+  "code": "m1.L0-0.L1-1.L2-5",
+  "build": 414,
+  "found": "2026-12-11",
+  "spec": {
+   "id": "tailender-block-block-bowled",
+   "fmt": "TEST",
+   "bat": "PAK",
+   "bowl": "ENG",
+   "score": "283/8",
+   "overs": "96.3",
+   "inn": 1,
+   "day": 2,
+   "you": {
+    "pos": 10,
+    "runs": 0,
+    "balls": 0,
+    "skill": 3
+   },
+   "partner": {
+    "runs": 41,
+    "balls": 88
+   },
+   "bowler": "pace",
+   "play": [
+    {
+     "swing": "drive",
+     "lead": null,
+     "want": "dot notout"
+    },
+    {
+     "swing": "drive",
+     "lead": null,
+     "want": "dot notout"
+    },
+    {
+     "swing": "loft",
+     "leads": [
+      0.3,
+      0.26
+     ],
+     "want": "bowled"
+    }
+   ]
+  },
+  "leads": [
+   null,
+   null,
+   0.3
+  ],
+  "produces": [
+   "Ibrar Ahmadi: 0 runs, you 0* -> 283/8",
+   "Ibrar Ahmadi: 0 runs, you 0* -> 283/8",
+   "Ibrar Ahmadi: OUT b Mike Woodall, you 0* -> 283/9"
+  ],
+  "results": [
+   {
+    "runs": 0,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 0,
+    "name": "Ibrar Ahmadi",
+    "sim": false,
+    "team": [
+     283,
+     8,
+     580
+    ],
+    "target": 0
+   },
+   {
+    "runs": 0,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 0,
+    "name": "Ibrar Ahmadi",
+    "sim": false,
+    "team": [
+     283,
+     8,
+     581
+    ],
+    "target": 0
+   },
+   {
+    "runs": 0,
+    "wkt": true,
+    "kind": "bowled",
+    "how": "b Mike Woodall",
+    "runout": false,
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 0,
+    "name": "Ibrar Ahmadi",
+    "sim": false,
+    "team": [
+     283,
+     9,
+     582
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 44,
+  "clips": [
+   "tailender-block-block-bowled-b1",
+   "tailender-block-block-bowled-b2",
+   "tailender-block-block-bowled-b3"
+  ]
+ },
+ {
+  "id": "same-ball-early-vs-perfect",
+  "kind": "scene",
+  "code": "m1.L0-14",
+  "build": 414,
+  "found": "2026-12-11",
+  "spec": {
+   "id": "same-ball-early-vs-perfect",
+   "fmt": "T20",
+   "bat": "IND",
+   "bowl": "SL",
+   "score": "0/0",
+   "overs": "0.0",
+   "you": {
+    "pos": 1,
+    "runs": 0,
+    "balls": 0
+   },
+   "partner": {
+    "runs": 0,
+    "balls": 0
+   },
+   "bowler": "pace",
+   "thisOver": [],
+   "play": [
+    {
+     "swing": "loft",
+     "leads": [
+      0.12,
+      0.14
+     ],
+     "want": "six",
+     "also": [
+      {
+       "swing": "drive",
+       "lead": 0.3,
+       "want": "bowled"
+      }
+     ]
+    }
+   ]
+  },
+  "leads": [
+   0.12
+  ],
+  "produces": [
+   "Yash Jaiswar: 6 runs (boundary), you 6* -> 6/0",
+   "ball 1 also: Yash Jaiswar: OUT b Mathisha Pathiraja, you 0* -> 0/1"
+  ],
+  "results": [
+   {
+    "runs": 6,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 0,
+    "name": "Yash Jaiswar",
+    "sim": false,
+    "team": [
+     6,
+     0,
+     1
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 67,
+  "also": {
+   "0": [
+    {
+     "runs": 0,
+     "wkt": true,
+     "kind": "bowled",
+     "how": "b Mathisha Pathiraja",
+     "runout": false,
+     "boundary": false,
+     "wide": false,
+     "noball": false,
+     "edge": false,
+     "free": false,
+     "you": true,
+     "r0": 0,
+     "name": "Yash Jaiswar",
+     "sim": false,
+     "team": [
+      0,
+      1,
+      1
+     ],
+     "target": 0
+    }
+   ]
+  },
+  "clips": [
+   "same-ball-early-vs-perfect-b1",
+   "same-ball-early-vs-perfect-b1-also1"
+  ]
  }
 ]
