@@ -51,8 +51,10 @@ function clear(){
   try { BGS = null } catch(_){}
   window.__jriOn = 0; window.__balls = [];
 }
-function team(k, ren){
+function team(k, ren, ov){
   const t = engTeam(__exTeam(k));
+  // 12 Dec: a club side (e.g. a BBL team) dressed on a nation's players: {name, col}
+  if (ov) { if (ov.name) t.name = ov.name; if (ov.col) t.col = ov.col; t.key = 'sc|' + (ov.name || k) }
   for (const s in (ren || {})) { const i = +s - 1; if (t.players[i]) t.players[i] = Object.assign({}, t.players[i], {name: ren[s]}) }
   return t;
 }
@@ -73,7 +75,7 @@ window.__scene = (sc) => __rng.run('scene', () => {
   window.__pwMul = 1;
   store.settings.diff = sc.diff || 'pro';
   const fc = sc.fmt === 'TEST', fmt = fc ? 'FC' : sc.fmt;
-  const our = team(sc.bat, sc.batNames), opp = team(sc.bowl, sc.bowlNames);
+  const our = team(sc.bat, sc.batNames, sc.batTeam), opp = team(sc.bowl, sc.bowlNames, sc.bowlTeam);
   const Y = sc.you || {}, P = sc.partner || {};
   const pos = Y.pos || 3;
   const me = our.players[pos - 1];
@@ -84,13 +86,15 @@ window.__scene = (sc) => __rng.run('scene', () => {
   const sk = Y.skill || 7;
   pl.attrs = Object.assign({}, pl.attrs, {timing: sk, power: sk, defence: sk, running: sk});
   pl.lk = {coins: 0, own: {}, eq: {}, hist: [], opened: 0, ce: {}, cs: {}, ceNew: []};
+  if (sc.batTeam && sc.batTeam.col) { pl.kit = sc.batTeam.col; pl.helmet = sc.batTeam.col; pl.club = our.name }
+  if (sc.country) pl.country = sc.country;  // the ground looks like this country (layer 015)
   store.profile = pl; player = pl;
   try { leaveTitle() } catch(_){}
   try { hide() } catch(_){}
   try { tutStage = null } catch(_){}
   MD.ret = null; MD.abort = () => {};
   const lineup = our.players.map(x => x.name).slice(0, 11); lineup.splice(pos - 1, 1, 'YOU');
-  startMatch(fmt, {ourTeam: our, opp, tier: 2, cond: {pitch: sc.pitch || 'flat', weather: sc.weather || 'clear'},
+  startMatch(fmt, {ourTeam: our, opp, tier: 2, cond: {pitch: sc.pitch || 'flat', weather: sc.weather || 'clear', tod: sc.tod || 'day'},
                    batFirst: true, target: sc.target || 0, lineup});
   if (!game) return {err: 'startMatch made no game'};
   if (fc) { try { hide(); pendingCb = null } catch(_){} }
@@ -250,6 +254,11 @@ class Page:
         await s.b.close()
 
     async def scene(s, spec, base, br):
+        if not getattr(s, "warm", False):
+            # 12 Dec: the first build on a fresh page can play differently from later ones (first-time caches use
+            # the seeded stream), so every page builds the scene once before its first real build.
+            s.warm = True
+            await s.scene(spec, base, br)
         await s.pg.evaluate("(a)=>{const P=__rng.prog;P.base=a[0];P.br={};P.live=a[1];__rng.ball=-1;__rng.live=-1;__rng.log=[]}",
                             [base, {str(k): v for k, v in br.items()}])
         info = await s.pg.evaluate("(sc)=>__scene(sc)", spec)
