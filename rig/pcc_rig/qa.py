@@ -47,6 +47,15 @@ def check(p, sheet_path=None):
         r["lufs"] = float(li[-1]) if li else None
     b = _filter(p, vf="blackdetect=d=0.1:pix_th=0.06")
     bl = re.findall(r"black_start:([\d.]+) black_end:([\d.]+)", b)
+    # 12 Dec (Michael: pixel audio sounded "piercing/squealing and annoying"; never again in any post). Share of the
+    # audio's energy above 1.5 kHz (of 150 Hz-10 kHz). Soft new chiptune is under 1%; old pulse-wave mixes were 4-5%.
+    if r.get("audio"):
+        import numpy as np, subprocess
+        raw = subprocess.check_output(["ffmpeg", "-loglevel", "error", "-i", p, "-ac", "1", "-ar", "48000", "-f", "f32le", "-"])
+        x = np.frombuffer(raw, np.float32); X = np.abs(np.fft.rfft(x)) ** 2; f = np.fft.rfftfreq(len(x), 1 / 48000)
+        hi = 100 * X[(f > 1500) & (f < 10000)].sum() / max(1e-9, X[(f > 150) & (f < 10000)].sum())
+        r["bright"] = round(float(hi), 2)
+        if hi > 3.0: fails.append(f"audio too bright/piercing ({hi:.1f}% above 1.5 kHz, max 3): pick softer music, lower the sfx")
     if bl: fails.append("black frames at " + ", ".join(f"{float(a):.1f}-{float(c):.1f}s" for a, c in bl))
     fz = _filter(p, vf="freezedetect=n=0.002:d=1.5")
     fs = re.findall(r"freeze_start: ([\d.]+)", fz); fe = re.findall(r"freeze_end: ([\d.]+)", fz)

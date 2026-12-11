@@ -91,9 +91,11 @@ def chiptune(seed, seconds=30):
     mode = r.choice(list(SCALES))
     sc = SCALES[mode]
     root = r.randint(45, 56)
-    bpm = r.choice([118, 124, 128, 132, 136, 140, 145, 150, 155, 160, 165, 170])
+    bpm = r.choice([124, 128, 132, 136, 140, 145, 150, 155])
     prog = r.choice(PROGS)
-    duty_lead, duty_arp = r.choice([0.125, 0.25, 0.5]), r.choice([0.125, 0.25])
+    # 12 Dec (Michael: pixel music was "piercing/squealing"): no thin pulse waves any more. Lead and arp are soft
+    # triangle/sine tones an octave lower, hats are quieter, no tanh drive, and the mix is low-passed at the end.
+    lead_mix = r.choice([0.35, 0.5, 0.65])   # sine vs triangle in the lead: still varies by seed
     arp_pat = r.choice([[0, 1, 2, 1], [0, 1, 2, 3], [0, 2, 1, 2], [2, 1, 0, 1], [0, 0, 1, 2]])
     swing = r.choice([0, 0, 0.08])
     B = 60 / bpm; S = B / 4
@@ -104,6 +106,7 @@ def chiptune(seed, seconds=30):
     def hz(m): return 440 * 2 ** ((m - 69) / 12)
     def sq(f, t, d=0.5): return np.where((f * t) % 1 < d, 1.0, -1.0)
     def tri(f, t): return 2 * np.abs(2 * ((f * t) % 1) - 1) - 1
+    def soft(f, t, w): return w * np.sin(2 * np.pi * f * t) + (1 - w) * tri(f, t)
     def env(n, a=0.002, rel=0.08, sus=0.6):
         t = np.arange(n) / SR
         e = (np.minimum(1, t / a) * (np.exp(-t / rel) * (1 - sus) + sus)).astype(np.float32)
@@ -133,8 +136,8 @@ def chiptune(seed, seconds=30):
         for k in range(16):
             sw = swing * S if k % 2 else 0
             n = int(S * SR * 0.92); t = np.arange(n) / SR
-            m = chord[arp_pat[k % 4] % 3] + 12 * (1 + (k // 8) % 2)
-            put(arp, 0.13 * sq(hz(m), t, duty_arp) * env(n, rel=0.04, sus=0.15), t0 + k * S + sw)
+            m = chord[arp_pat[k % 4] % 3] + 12 * ((k // 8) % 2)
+            put(arp, 0.16 * soft(hz(m), t, 0.7) * env(n, a=0.004, rel=0.05, sus=0.12), t0 + k * S + sw)
         for k in range(8):
             n = int(2 * S * SR * 0.9); t = np.arange(n) / SR
             m = chord[0] - 12 + (12 if k % 2 else 0)
@@ -147,7 +150,7 @@ def chiptune(seed, seconds=30):
                     continue
                 n = int(ln * S * SR * 0.95); t = np.arange(n) / SR
                 vib = 1 + 0.006 * np.sin(2 * np.pi * 6 * t)
-                put(lead, 0.2 * sq(hz(deg(dd + shift, 1)) * vib, t, duty_lead) * env(n, rel=0.25, sus=0.5), t0 + (k - half) * S)
+                put(lead, 0.26 * soft(hz(deg(dd + shift, 0)) * vib, t, lead_mix) * env(n, a=0.008, rel=0.25, sus=0.5), t0 + (k - half) * S)
         full = bar >= intro
         for k in range(16):
             tt = t0 + k * S
@@ -155,10 +158,12 @@ def chiptune(seed, seconds=30):
                 n = int(0.18 * SR); t = np.arange(n) / SR; f = 150 * np.exp(-t * 30) + 45
                 put(drm, 0.85 * np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 14), tt)
             if full and k in (4, 12):
-                n = int(0.14 * SR); put(drm, 0.42 * rng.uniform(-1, 1, n) * np.exp(-np.arange(n) / SR * 22), tt)
+                n = int(0.14 * SR); put(drm, 0.3 * rng.uniform(-1, 1, n) * np.exp(-np.arange(n) / SR * 22), tt)
             if k % 2 == 0:
-                n = int(0.03 * SR); put(drm, (0.11 if k % 4 == 2 else 0.06) * rng.uniform(-1, 1, n) * np.exp(-np.arange(n) / SR * 90), tt)
-    mix = np.tanh((lead + bass + arp + drm) * 1.2) * 0.8
+                n = int(0.03 * SR); put(drm, (0.05 if k % 4 == 2 else 0.03) * rng.uniform(-1, 1, n) * np.exp(-np.arange(n) / SR * 90), tt)
+    from scipy.signal import butter, sosfilt
+    mix = sosfilt(butter(2, 4200, fs=SR, output='sos'), lead + bass + arp + drm).astype(np.float32)
+    mix = mix / max(1e-6, np.abs(mix).max()) * 0.8
     mix = mix[: int(seconds * SR)]
     mix[-int(0.5 * SR):] *= np.linspace(1, 0, int(0.5 * SR))
     path = os.path.join(OUT, f"chip-{seed}.wav")
@@ -174,6 +179,13 @@ def recent(n=NO_REPEAT):
     return [r["track"] for r in rows[-n:]]
 
 
+def bright(path):
+    """% of a track's energy above 1.5 kHz (of 150 Hz-10 kHz): how piercing it sounds. Soft chiptune is under 1."""
+    w = wave.open(path); x = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32); sr = w.getframerate()
+    X = np.abs(np.fft.rfft(x)) ** 2; f = np.fft.rfftfreq(len(x), 1 / sr)
+    return 100 * X[(f > 1500) & (f < 10000)].sum() / max(1e-9, X[(f > 150) & (f < 10000)].sum())
+
+
 def pick(video, mood=None, prefer="any"):
     """Choose music for a video and log it. prefer: 'game', 'chip' or 'any'.
     Game tracks not used in the last 14 videos come first half the time; otherwise a brand-new chiptune.
@@ -184,6 +196,8 @@ def pick(video, mood=None, prefer="any"):
         tracks = game_tracks()
     except Exception as e:
         print("game music unavailable:", str(e)[:120])
+    # 12 Dec: only the game's softer tracks (brightness <= 4, see bright()); the rest squeal on phone speakers
+    tracks = {k: v for k, v in tracks.items() if bright(v["path"]) <= 4.0}
     free = {k: v for k, v in tracks.items() if k not in used}
     if mood == "fast":
         free = {k: v for k, v in free.items() if (v.get("bpm") or 0) >= 140} or free
