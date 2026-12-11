@@ -246,6 +246,10 @@ def music_bed(mix, track_path, nframes_, vol=0.6, start_sec=0.0, fade_out=0.6):
 
 
 # ---------------------------------------------------------------- render
+# Michael (12 Dec): "audio for social media posting should never be piercing". Every render takes the edge off
+# square-wave chiptune and sfx: a gentle low-pass and a cut to the 3-8 kHz "ear-piercing" band, before loudness.
+SOFT = "lowpass=f=7000:p=2,highshelf=f=3200:g=-6,equalizer=f=4500:t=q:w=1.2:g=-4,"
+
 def render(path, n, draw, mix, loudness=-14.0):
     """draw(i) -> PIL image for frame i. Writes an H.264/AAC mp4 at `path`, loudness-normalised."""
     os.makedirs(os.path.dirname(os.path.abspath(path)), exist_ok=True)
@@ -265,10 +269,10 @@ def render(path, n, draw, mix, loudness=-14.0):
     w = wave.open(tmpa, "wb")
     w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
     w.writeframes((x * 32767).astype("<i2").tobytes()); w.close()
-    st = subprocess.run(["ffmpeg", "-hide_banner", "-i", tmpa, "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
+    st = subprocess.run(["ffmpeg", "-hide_banner", "-i", tmpa, "-af", SOFT + "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
     li = float([l for l in st.splitlines() if l.strip().startswith("I:")][-1].split()[1])
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmpv, "-i", tmpa, "-map", "0:v", "-map", "1:a", "-c:v", "copy",
-                    "-af", f"volume={loudness - li:.2f}dB,alimiter=limit=0.84:level=false,aresample=48000",
+                    "-af", f"volume={loudness - li:.2f}dB,{SOFT}alimiter=limit=0.84:level=false,aresample=48000",
                     "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", path], check=True)
     os.remove(tmpv); os.remove(tmpa)
     rep = dict(ok=not LAYOUT and not JUMPS, problems=[dict(w=a, h=b, cx=c, cy=d, why=e) for a, b, c, d, e in LAYOUT],

@@ -40,12 +40,12 @@ if which == "A":
     w = max(p.width for p in hook) - 24
     hook = [E.pill("BIG BASH PREDICTION", 84, minw=w), E.pill("RENEGADES v SCORCHERS", 60, bg=CREAM, minw=w), E.pill("FIRST BBL GAME IN INDIA", 54, bg=ORANGE, minw=w)]
     f1, k1 = ball("bbl-marsh-50-b1", runup=14, field=40, hold=48)
-    segs.append((f1, [(0, k1 - 12, hook, 1180), (k1 + 2, len(f1), [E.pill("MARSHE: 50", 96, bg=ORANGE)], 1260)], [(k1, "cheer", 0.5)]))
+    segs.append((f1, [(0, k1 - 12, hook, 1180), (k1 + 2, len(f1), [E.pill("MITCH MARSH: 50", 90, bg=ORANGE)], 1260)], [(k1, "cheer", 0.5)]))
     f2, k2 = ball("bbl-rahmon-3-b1", runup=24, hold=42)
-    segs.append((f2, [(0, k2, [E.pill("RAHMON ON 2 WICKETS", 66, bg=CREAM)], 1240), (k2 + 2, len(f2), [E.pill("RAHMON: 3 WICKETS", 80, fg=WHITE, bg=RED)], 1260)], [(k2, "stumps", 0.6)]))
+    segs.append((f2, [(0, k2, [E.pill("MUSTAFIZUR ON 2 WICKETS", 60, bg=CREAM)], 1240), (k2 + 2, len(f2), [E.pill("MUSTAFIZUR: 3 WICKETS", 70, fg=WHITE, bg=RED)], 1260)], [(k2, "stumps", 0.6)]))
     f3, k3 = ball("bbl-sutherlund-last-ball-b1", runup=30, field=30, hold=48)
     segs.append((f3, [(0, k3, [E.pill("LAST BALL. NEED 6.", 72, bg=CREAM)], 1240),
-                     (k3 + 2, len(f3), [E.pill("SUTHERLUND SIX!", 84, fg=WHITE, bg=RED), E.pill("RENEGADES WIN", 72)], 1240)], [(k3, "six", 0.6), (k3 + 4, "cheer", 0.5)]))
+                     (k3 + 2, len(f3), [E.pill("SUTHERLAND SIX!", 84, fg=WHITE, bg=RED), E.pill("RENEGADES WIN", 72)], 1240)], [(k3, "six", 0.6), (k3 + 4, "cheer", 0.5)]))
     music_mood = "fast"
 elif which == "B":
     name, fmt, cta = "2026-12-12-b-nz-drought", "POV text over one play", "NZ fans, is this the series?"
@@ -72,7 +72,7 @@ else:
         if i == 0: ov.append((0, k, hook, 1180))
         elif i < 3: ov.append((0, k, [E.pill(f"{i}/6", 100)], 1300))
         if i < 3:
-            ov.append((k + 2, len(fr_), [E.pill(f"{i + 1}/6", 130)], 1260)); sfx = [(k, "six", 0.6)]
+            ov.append((k + 2, len(fr_), [E.pill(f"{i + 1}/6", 130)], 1260)); sfx = [(k, "six", 0.35)]
         else:
             ov.append((0, k, [E.pill("3/6", 100)], 1300))
             ov.append((k + 2, k + 30, [E.pill("CAUGHT AT LONG-OFF", 70, fg=WHITE, bg=RED)], 1260))
@@ -107,7 +107,7 @@ os.makedirs("/tmp/run", exist_ok=True)
 E.sheet(n, draw, list(range(0, n, max(1, n // 23)))[:23] + [n - 1], f"/tmp/run/{name}-preview.png")
 print("frames", n, round(n / 30, 1), st)
 if PREV: sys.exit()
-track, info = M.pick(name, music_mood)
+track, info = M.pick(name, music_mood, prefer="game" if which == "C" else "any")
 mix = E.Mix(n); E.music_bed(mix, track, n, vol=0.6)
 for k, s_, v in sounds: mix.put(E.load_wav(M.sfx(s_)), k, v)
 E.render(OUT + name + ".mp4", n, draw, mix)
