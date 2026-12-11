@@ -201,5 +201,53 @@
    "jc_7"
   ],
   "note": "record each ball in its own run (rec2.py): recording a ball's after-result frames changes what follows"
+ },
+ {
+  "id": "ind-eng-first-ball-six",
+  "base": 5010,
+  "runner": "moments.ex_ball(clip,'IND','ENG',5010)",
+  "produces": "T20 exhibition, India bat first, first ball: loft lead 0.12 = SIX, lofted cover drive 82 m",
+  "clips": [
+   "six_ind"
+  ],
+  "found": "2026-12-11",
+  "build": 390,
+  "note": "live build (pcc-main); set PCC_PUBLIC=/home/claude/pcc-main/public/"
+ },
+ {
+  "id": "wi-sa-first-ball-four",
+  "base": 5039,
+  "runner": "moments.ex_ball(clip,'WI','SA',5039)",
+  "produces": "T20 exhibition, West Indies bat first, first ball: loft lead 0.12 = FOUR, lofted straight drive 76 m",
+  "clips": [
+   "wi4"
+  ],
+  "found": "2026-12-11",
+  "build": 390,
+  "note": "live build (pcc-main); set PCC_PUBLIC=/home/claude/pcc-main/public/"
+ },
+ {
+  "id": "career-space-four",
+  "base": 1001,
+  "runner": "moments.career_ball(clip, moments.KIT['space'], 1001)",
+  "produces": "New career, first fixture (ODI v Harbour Hill), Outer Space stadium + Rainbow trail + Galaxy board: first live ball FOUR, lofted straight drive 76 m",
+  "clips": [
+   "space4"
+  ],
+  "found": "2026-12-11",
+  "build": 390,
+  "note": "live build (pcc-main); set PCC_PUBLIC=/home/claude/pcc-main/public/"
+ },
+ {
+  "id": "sa-bowl-eng-caught-behind",
+  "base": 405,
+  "runner": "rig/days/2026-12-11-trailer/bowl.py 405 3 <clip> (drawn mode, not __fast: bowling bars are timed per frame)",
+  "produces": "T20 exhibition, SA bowl at ENG, 4th ball: caught behind (small in the bowling view; not used)",
+  "clips": [
+   "bowl_cb"
+  ],
+  "found": "2026-12-11",
+  "build": 390,
+  "note": "live build (pcc-main); set PCC_PUBLIC=/home/claude/pcc-main/public/"
  }
 ]
