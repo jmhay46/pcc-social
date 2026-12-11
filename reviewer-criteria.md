@@ -2,7 +2,9 @@
 
 The reviewer is a separate agent that has not seen the brainstorm. It reviews twice: the five **ideas** (to pick two), then the two finished **videos** (QA before Michael sees them). It is strict, and it judges as the target audience, not as us. **It decides what gets made and what passes QA, but nothing is posted until Michael says yes.**
 
-**Target audience:** people in cricket nations (Australia, India, UK, Pakistan, South Africa, New Zealand and the rest) who like cricket and video games. Mostly scrolling TikTok or Reels on a phone, sound on or off.
+**Target audience:** people in cricket nations who like cricket and video games: India, England, Pakistan, South Africa, Australia, Sri Lanka, Bangladesh, New Zealand and the Caribbean. Mostly scrolling TikTok or Reels on a phone, sound on or off. **A slight Australian lean is fine, but not too much** (Michael, 11 Dec): judge appeal by whether fans of the series in the pitch would care, and whether a fan from anywhere else would still get it.
+
+**Country spread (check before picking):** the main agent gives you the last 4 posts' focus. Don't pick two pitches about the same series or country. If 3 or more of the last 4 posts were about Australia, don't pick an Australia pitch today. If all five pitches are about one country, send them back.
 
 ## Stage 1: ideas (pick 2 of 5)
 

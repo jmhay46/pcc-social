@@ -35,6 +35,7 @@ Read before pitching. Update after each 7-day result. Keep it short: replace old
 - Seed search (10 Dec): the fifty-then-out-next-ball moment took 25 minutes of filmed innings without success, then 6 minutes by seed search. Record to the script with seeds; judge scripts on story, not on how lucky the take needs to be.
 
 ## Rules
+- Country spread (Michael, 11 Dec): posts had leaned too far to Australia (all AUS v NZ). A slight Australian lean is fine, but spread the rest over England, India, South Africa and the other nations, and use universal moments. Rules in WORKFLOW step 3-4 and `calendar.md`.
 - Real, unaltered gameplay from the dev build. Only the tap timing may be automated.
 - Spoof cricketer names. Never show Michael's real name: replace it, don't blur it.
 - Never call fielders "riders".
