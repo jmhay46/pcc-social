@@ -86,6 +86,7 @@ window.__scene = (sc) => __rng.run('scene', () => {
   const sk = Y.skill || 7;
   pl.attrs = Object.assign({}, pl.attrs, {timing: sk, power: sk, defence: sk, running: sk});
   pl.lk = {coins: 0, own: {}, eq: {}, hist: [], opened: 0, ce: {}, cs: {}, ceNew: []};
+  if (sc.kit) for (const c in sc.kit) { pl.lk.own[sc.kit[c]] = 1; pl.lk.eq[c] = sc.kit[c] }  // cosmetics, e.g. {trail: 't_comet', decal: 'd_tour1_aus'}
   if (sc.batTeam && sc.batTeam.col) { pl.kit = sc.batTeam.col; pl.helmet = sc.batTeam.col; pl.club = our.name }
   if (sc.country) pl.country = sc.country;  // the ground looks like this country (layer 015)
   store.profile = pl; player = pl;
