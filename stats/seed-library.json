@@ -1485,5 +1485,146 @@
    "nz-drought-last-wicket-b1",
    "nz-drought-last-wicket-b2"
   ]
+ },
+ {
+  "id": "nz-third-new-ball",
+  "kind": "scene",
+  "code": "m1.L0-5.L1-2",
+  "build": 470,
+  "found": "2026-12-12",
+  "spec": {
+   "id": "nz-third-new-ball",
+   "fmt": "TEST",
+   "bat": "NZ",
+   "bowl": "AUS",
+   "inn": 2,
+   "day": 4,
+   "batNames": {
+    "1": "Tom Lathum",
+    "2": "Devon Conwey",
+    "3": "Henry Nickolls",
+    "4": "Rachin Ravindraa",
+    "5": "Daryl Mitchel",
+    "6": "Glenn Philips",
+    "7": "Tom Blundel",
+    "8": "Nathan Smyth",
+    "9": "Matt Henree",
+    "10": "Kyle Jamiesun",
+    "11": "Will O'Rourk"
+   },
+   "bowlNames": {
+    "1": "Travis Heed",
+    "2": "Matt Renshore",
+    "3": "Jack Claytun",
+    "4": "Steve Smyth",
+    "5": "Cam Grean",
+    "6": "Josh Ingliss",
+    "7": "Alex Carree",
+    "8": "Pat Cumminz",
+    "9": "Mitch Starke",
+    "10": "Scott Boulund",
+    "11": "Corey Rocchioli"
+   },
+   "score": "437/7",
+   "overs": "160.0",
+   "target": 0,
+   "you": {
+    "pos": 8,
+    "runs": 26,
+    "balls": 50
+   },
+   "partner": {
+    "pos": 7,
+    "runs": 86,
+    "balls": 176
+   },
+   "bowler": "Mitch Starke",
+   "bowlerFig": {
+    "b": 186,
+    "r": 92,
+    "w": 2
+   },
+   "play": [
+    {
+     "swing": "loft",
+     "leads": [
+      0.12,
+      0.14
+     ],
+     "want": "six",
+     "hold": 70
+    },
+    {
+     "swing": "loft",
+     "leads": [
+      0.12,
+      0.14,
+      0.16
+     ],
+     "want": "boundary",
+     "hold": 80
+    }
+   ]
+  },
+  "leads": [
+   0.14,
+   0.14
+  ],
+  "produces": [
+   "Nathan Smyth: 6 runs (boundary), you 32* -> 443/7",
+   "Nathan Smyth: 6 runs (boundary), you 38* -> 449/7"
+  ],
+  "results": [
+   {
+    "runs": 6,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 26,
+    "name": "Nathan Smyth",
+    "sim": false,
+    "team": [
+     443,
+     7,
+     961
+    ],
+    "target": 0
+   },
+   {
+    "runs": 6,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 32,
+    "name": "Nathan Smyth",
+    "sim": false,
+    "team": [
+     449,
+     7,
+     962
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 49,
+  "also": {},
+  "clips": [
+   "nz-third-new-ball-b1",
+   "nz-third-new-ball-b2"
+  ]
  }
 ]
