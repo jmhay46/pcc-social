@@ -1,0 +1,14 @@
+batting first after 3 boot(s)
+/tmp/rig/clips/t2a_b0/ 276 frames
+ball 0 ['result', 'NO RUN', 'Square cut', 0, 0, 1] after: ['wait', None, None, 0, 0, 1]
+/tmp/rig/clips/t2a_b1/ 240 frames
+ball 1 ['result', 'NO RUN', 'Straight drive', 0, 0, 2] after: ['wait', None, None, 0, 0, 2]
+/tmp/rig/clips/t2a_b2/ 302 frames
+ball 2 ['result', 'NO RUN', 'Pull shot', 0, 0, 3] after: ['wait', None, None, 0, 0, 3]
+/tmp/rig/clips/t2a_b3/ 286 frames
+ball 3 ['result', 'NO RUN', 'Glance', 0, 0, 4] after: ['wait', None, None, 0, 0, 4]
+/tmp/rig/clips/t2a_b4/ 279 frames
+ball 4 ['result', 'NO RUN', 'Straight drive', 0, 0, 5] after: ['wait', None, None, 0, 0, 5]
+/tmp/rig/clips/t2a_b5/ 228 frames
+ball 5 ['result', 'NO RUN', 'Cover drive', 0, 0, 6] after: ['wait', None, None, 0, 0, 6]
+errors: []

@@ -1,0 +1,40 @@
+{
+ "id": "wanderers-438-gibbs",
+ "fmt": "ODI",
+ "bat": "SA",
+ "bowl": "AUS",
+ "country": "SA",
+ "score": "281/2",
+ "overs": "30.1",
+ "target": 435,
+ "batNames": {
+  "2": "Herschelle Gibbz",
+  "3": "AB de Villyers"
+ },
+ "bowlNames": {},
+ "you": {
+  "pos": 2,
+  "runs": 169,
+  "balls": 110,
+  "name": "Herschelle Gibbz"
+ },
+ "partner": {
+  "pos": 3,
+  "runs": 14,
+  "balls": 20
+ },
+ "bowler": "pace",
+ "play": [
+  {
+   "swing": "loft",
+   "leads": [
+    0.12,
+    0.14,
+    0.13,
+    0.11
+   ],
+   "want": "six",
+   "hold": 45
+  }
+ ]
+}

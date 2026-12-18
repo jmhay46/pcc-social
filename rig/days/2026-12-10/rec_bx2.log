@@ -1,0 +1,14 @@
+screen Your turn to bowl Bowl the over
+/tmp/rig/clips/bx2_0/ 166 frames
+0 ['runup', 'gather', 'release', 'flight', 'after', 'result', 'aim'] ['result', 1.472000000000001, None, None, None, 0.9952499089497653, 0.9913634708177548]
+/tmp/rig/clips/bx2_1/ 144 frames
+1 ['runup', 'gather', 'release', 'flight', 'after', 'result', 'aim'] ['result', 1.488000000000001, None, None, None, 0.9945050050662447, 0.990009100120445]
+/tmp/rig/clips/bx2_2/ 175 frames
+2 ['runup', 'gather', 'release', 'flight', 'after', 'result', 'aim'] ['result', 1.472000000000001, None, None, None, 0.9838421793350907, 0.9706221442456194]
+/tmp/rig/clips/bx2_3/ 150 frames
+3 ['runup', 'gather', 'release', 'flight', 'after', 'result', 'aim'] ['result', 1.472000000000001, None, None, None, 0.9962182620204862, 0.9931241127645204]
+/tmp/rig/clips/bx2_4/ 155 frames
+4 ['runup', 'gather', 'release', 'flight', 'after', 'result', 'aim'] ['result', 1.488000000000001, None, None, None, 0.903428621352354, 0.8244156751860982]
+/tmp/rig/clips/bx2_5/ 378 frames
+5 ['runup', 'gather', 'release', 'flight', 'after', 'result'] None
+screen Your turn to bowl Bowl the over

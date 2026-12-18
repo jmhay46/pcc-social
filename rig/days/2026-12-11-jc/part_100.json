@@ -1,0 +1,1 @@
+{"base": 100, "burn": 2, "acts": [["sim", 14, 0], ["jc", "loft", 0.14, 9, 2], ["sim", 38, 0], ["jc", "loft", 0.12, 0, 0], ["sim", 60, 0], ["jc", "loft", 0.14, 1, 0], ["sim", 78, 1], ["jc", "loft", 0.14, 0, 0], ["sim", 96, 0], ["jc", "drive", null, 0], ["jc", "drive", null, 0], ["jc", "drive", null, 0]]}

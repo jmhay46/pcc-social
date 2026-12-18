@@ -1,0 +1,48 @@
+{
+ "id": "wanderers-438-long",
+ "fmt": "ODI",
+ "bat": "SA",
+ "bowl": "AUS",
+ "country": "SA",
+ "score": "434/9",
+ "overs": "49.4",
+ "target": 435,
+ "batNames": {
+  "7": "Mark Bowcher",
+  "11": "Makhaya Ntiny"
+ },
+ "bowlNames": {
+  "10": "Bret Leigh"
+ },
+ "you": {
+  "pos": 7,
+  "runs": 46,
+  "balls": 42,
+  "name": "Mark Bowcher"
+ },
+ "partner": {
+  "pos": 11,
+  "runs": 1,
+  "balls": 1,
+  "name": "Makhaya Ntiny"
+ },
+ "bowler": "Bret Leigh",
+ "bowlerFig": {
+  "b": 58,
+  "r": 74,
+  "w": 1
+ },
+ "play": [
+  {
+   "swing": "drive",
+   "leads": [
+    0.14,
+    0.12,
+    0.16,
+    0.13
+   ],
+   "want": "four win",
+   "hold": 150
+  }
+ ]
+}

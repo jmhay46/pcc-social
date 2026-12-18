@@ -1,0 +1,68 @@
+{
+ "fmt": "ODI",
+ "bat": "IND",
+ "bowl": "SL",
+ "batNames": {
+  "1": "Virender Sewagg",
+  "2": "Sachin Tendulker",
+  "3": "Gautam Gambheer",
+  "4": "Virat Kohly",
+  "5": "MS Dhonee",
+  "6": "Yuvraj Singhh",
+  "7": "Suresh Rayna",
+  "8": "Harbhajan Singhh",
+  "9": "Zaheer Kahn",
+  "10": "Munaf Patell",
+  "11": "Sreesanthh"
+ },
+ "bowlNames": {
+  "1": "Upul Tharangah",
+  "2": "Tillakaratne Dilshen",
+  "3": "Kumar Sangakkarra",
+  "4": "Mahela Jayawardenah",
+  "5": "Thilan Samaraweerah",
+  "6": "Chamara Kapugederah",
+  "7": "Suraj Randeev",
+  "8": "Thisara Pereira",
+  "9": "Lasith Malingah",
+  "10": "Nuwan Kulasekra",
+  "11": "Muttiah Muralitharun"
+ },
+ "target": 275,
+ "tod": "night",
+ "country": "IND",
+ "id": "wc11-dhoni-six",
+ "score": "271/4",
+ "overs": "48.1",
+ "you": {
+  "pos": 5,
+  "runs": 85,
+  "balls": 78
+ },
+ "partner": {
+  "pos": 6,
+  "runs": 21,
+  "balls": 24
+ },
+ "bowler": "Suraj Randeev",
+ "bowlerFig": {
+  "b": 49,
+  "r": 58,
+  "w": 0
+ },
+ "thisOver": [
+  "1"
+ ],
+ "play": [
+  {
+   "swing": "loft",
+   "leads": [
+    0.12,
+    0.14,
+    0.13
+   ],
+   "want": "six win",
+   "hold": 110
+  }
+ ]
+}

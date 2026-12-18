@@ -1,0 +1,11 @@
+screen Your turn to bowl Bowl the over
+/tmp/rig/clips/bw1_0/ 158 frames
+0 ['runup', 'gather', 'release', 'flight', 'after', 'result', 'aim'] ['result', 1.488000000000001, None, None, None, 0.9935051654342679, 0.988191209880487]
+/tmp/rig/clips/bw1_1/ 135 frames
+1 ['runup', 'gather', 'release', 'flight', 'after', 'result', 'aim'] ['result', 1.456000000000001, None, None, None, 0.9862699613179866, 0.9750362933054302]
+/tmp/rig/clips/bw1_2/ 164 frames
+2 ['runup', 'gather', 'release', 'flight', 'after', 'result', 'aim'] ['result', 1.488000000000001, None, None, None, 0.9853233350320281, 0.9733151546036872]
+/tmp/rig/clips/bw1_3/ 163 frames
+3 ['runup', 'gather', 'release', 'flight', 'after', 'result', 'aim'] ['result', 1.488000000000001, None, None, None, 0.9955538175864949, 0.991916031975445]
+/tmp/rig/clips/bw1_4/ 173 frames
+4 ['runup', 'gather', 'release', 'flight', 'after', 'result', 'aim'] ['result', 1.488000000000001, None, None, None, 0.9012910162998016, 0.8205291205450937]

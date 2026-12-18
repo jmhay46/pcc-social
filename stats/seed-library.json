@@ -1,0 +1,5681 @@
+[
+ {
+  "id": "fifty-then-out-next-ball",
+  "code": "m65.b168-2.b169-5.b170-5",
+  "build": 342,
+  "setup": {
+   "mode": "exhibition",
+   "fmt": "TEST",
+   "my": "AUS",
+   "opp": "NZ",
+   "sim": "Sim over until a not-out batter on strike is 44-49"
+  },
+  "timing": [
+   {
+    "ball": "b169-170",
+    "kind": "loft",
+    "lead": 0.12
+   },
+   {
+    "ball": "next",
+    "kind": "drive",
+    "lead": 0.3
+   }
+  ],
+  "produces": "O. Kawara 47* at 21.0 ov: lofted cover drive FOUR to 51 (fifty celebration), next ball BOWLED (b Mark Henley)",
+  "clips": [
+   "sd_fifty_four",
+   "sd_fifty_next"
+  ],
+  "found": "2026-12-10",
+  "search": "days/seedtest/fifty_search.py"
+ },
+ {
+  "id": "same-ball-early-bowled-vs-perfect-six",
+  "code": "m1392",
+  "build": 388,
+  "setup": {
+   "mode": "exhibition",
+   "fmt": "T20",
+   "my": "AUS",
+   "opp": "NZ",
+   "first": "a",
+   "sim": "none: first ball of the match"
+  },
+  "timing": [
+   {
+    "ball": "first",
+    "kind": "loft",
+    "lead": 0.12,
+    "result": "SIX lofted cover drive 94 m (Timing: Perfect)"
+   },
+   {
+    "ball": "first (same programme, separate run)",
+    "kind": "drive",
+    "lead": 0.3,
+    "result": "BOWLED b Brent Bolte (early swing)"
+   }
+  ],
+  "produces": "T. Heald, first ball of a T20: on-time loft = SIX, early drive = BOWLED; identical delivery up to the swing",
+  "clips": [
+   "sp_six",
+   "sp_early"
+  ],
+  "found": "2026-12-11",
+  "search": "days/2026-12-11/split_search.py"
+ },
+ {
+  "id": "jc-debut-ton-m64",
+  "found": "2026-12-11",
+  "build": 388,
+  "base": 100,
+  "burn": 2,
+  "runner": "rig/days/2026-12-11-jc/jc.py (run with acts; burn = Math.random calls before exgo, for the toss)",
+  "acts": [
+   [
+    "sim",
+    14,
+    0
+   ],
+   [
+    "jc",
+    "loft",
+    0.14,
+    9,
+    2
+   ],
+   [
+    "sim",
+    38,
+    0
+   ],
+   [
+    "jc",
+    "loft",
+    0.12,
+    0,
+    0
+   ],
+   [
+    "sim",
+    60,
+    0
+   ],
+   [
+    "jc",
+    "loft",
+    0.14,
+    1,
+    0
+   ],
+   [
+    "sim",
+    78,
+    1
+   ],
+   [
+    "jc",
+    "loft",
+    0.14,
+    0,
+    0
+   ],
+   [
+    "sim",
+    96,
+    0
+   ],
+   [
+    "jc",
+    "drive",
+    null,
+    0
+   ],
+   [
+    "jc",
+    "drive",
+    null,
+    0
+   ],
+   [
+    "jc",
+    "drive",
+    null,
+    0
+   ],
+   [
+    "jc",
+    "loft",
+    0.14,
+    3,
+    1
+   ]
+  ],
+  "produces": "Exhibition Test AUS v NZ, AUS bat, No.3 renamed Jack Clayson: six 14->20, four 39->43, four 60->64, six 89->95, three forward defences on 96, slash over point four 96->100 (game's hundred celebration)",
+  "clips": [
+   "jc_0",
+   "jc_1",
+   "jc_2",
+   "jc_3",
+   "jc_4",
+   "jc_5",
+   "jc_6",
+   "jc_7"
+  ],
+  "note": "record each ball in its own run (rec2.py): recording a ball's after-result frames changes what follows"
+ },
+ {
+  "id": "ind-eng-first-ball-six",
+  "base": 5010,
+  "runner": "moments.ex_ball(clip,'IND','ENG',5010)",
+  "produces": "T20 exhibition, India bat first, first ball: loft lead 0.12 = SIX, lofted cover drive 82 m",
+  "clips": [
+   "six_ind"
+  ],
+  "found": "2026-12-11",
+  "build": 390,
+  "note": "live build (pcc-main); set PCC_PUBLIC=/home/claude/pcc-main/public/"
+ },
+ {
+  "id": "wi-sa-first-ball-four",
+  "base": 5039,
+  "runner": "moments.ex_ball(clip,'WI','SA',5039)",
+  "produces": "T20 exhibition, West Indies bat first, first ball: loft lead 0.12 = FOUR, lofted straight drive 76 m",
+  "clips": [
+   "wi4"
+  ],
+  "found": "2026-12-11",
+  "build": 390,
+  "note": "live build (pcc-main); set PCC_PUBLIC=/home/claude/pcc-main/public/"
+ },
+ {
+  "id": "career-space-four",
+  "base": 1001,
+  "runner": "moments.career_ball(clip, moments.KIT['space'], 1001)",
+  "produces": "New career, first fixture (ODI v Harbour Hill), Outer Space stadium + Rainbow trail + Galaxy board: first live ball FOUR, lofted straight drive 76 m",
+  "clips": [
+   "space4"
+  ],
+  "found": "2026-12-11",
+  "build": 390,
+  "note": "live build (pcc-main); set PCC_PUBLIC=/home/claude/pcc-main/public/"
+ },
+ {
+  "id": "sa-bowl-eng-caught-behind",
+  "base": 405,
+  "runner": "rig/days/2026-12-11-trailer/bowl.py 405 3 <clip> (drawn mode, not __fast: bowling bars are timed per frame)",
+  "produces": "T20 exhibition, SA bowl at ENG, 4th ball: caught behind (small in the bowling view; not used)",
+  "clips": [
+   "bowl_cb"
+  ],
+  "found": "2026-12-11",
+  "build": 390,
+  "note": "live build (pcc-main); set PCC_PUBLIC=/home/claude/pcc-main/public/"
+ },
+ {
+  "id": "wi-eng-last-ball-six",
+  "found": "2026-12-11",
+  "build": 390,
+  "base": 8004,
+  "br": {
+   "128": 11,
+   "129": 11
+  },
+  "code": "m1f44.b128-11.b129-11",
+  "runner": "rig/days/2026-12-11-trailer/chase.py (setup: ENG innings simmed, WI chase simmed 19 overs; last over live by policy) + chaserec.py / chaserec6.py",
+  "produces": "T20 exhibition WI chasing ENG 183: need 18 off the last over: FOUR, no run, FOUR, FOUR, no run (need 6 off 1), SIX lofted straight drive 81 m; Full time 'West Indies won by 8 wickets'",
+  "clips": [
+   "ch_b4",
+   "ch_b5",
+   "ch_b6"
+  ],
+  "note": "live build (pcc-main). Record each ball in its own run."
+ },
+ {
+  "id": "last-ball-six-to-win",
+  "kind": "scene",
+  "code": "m1.L0-2",
+  "build": 414,
+  "found": "2026-12-11",
+  "spec": {
+   "id": "last-ball-six-to-win",
+   "fmt": "T20",
+   "bat": "ENG",
+   "bowl": "SA",
+   "score": "171/7",
+   "overs": "19.5",
+   "target": 177,
+   "you": {
+    "pos": 7,
+    "runs": 31,
+    "balls": 17
+   },
+   "partner": {
+    "runs": 4,
+    "balls": 5
+   },
+   "bowler": "pace",
+   "thisOver": [
+    "1",
+    "4",
+    "\u2022",
+    "2",
+    "1"
+   ],
+   "play": [
+    {
+     "swing": "loft",
+     "leads": [
+      0.12,
+      0.14
+     ],
+     "want": "six win"
+    }
+   ]
+  },
+  "leads": [
+   0.14
+  ],
+  "produces": [
+   "Kris Woakley: 6 runs (boundary), you 37* -> 177/7"
+  ],
+  "results": [
+   {
+    "runs": 6,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 31,
+    "name": "Kris Woakley",
+    "sim": false,
+    "team": [
+     177,
+     7,
+     120
+    ],
+    "target": 177
+   }
+  ],
+  "secs": 17,
+  "clips": [
+   "last-ball-six-to-win-b1"
+  ]
+ },
+ {
+  "id": "golden-duck",
+  "kind": "scene",
+  "code": "m1.L0-9",
+  "build": 414,
+  "found": "2026-12-11",
+  "spec": {
+   "id": "golden-duck",
+   "fmt": "ODI",
+   "bat": "AUS",
+   "bowl": "IND",
+   "score": "0/0",
+   "overs": "0.0",
+   "you": {
+    "pos": 1,
+    "runs": 0,
+    "balls": 0
+   },
+   "partner": {
+    "runs": 0,
+    "balls": 0
+   },
+   "bowler": "pace",
+   "thisOver": [],
+   "play": [
+    {
+     "swing": "drive",
+     "leads": [
+      0.3,
+      0.26,
+      0.22
+     ],
+     "want": "out"
+    }
+   ]
+  },
+  "leads": [
+   0.3
+  ],
+  "produces": [
+   "Trent Heald: OUT b Jaspal Bumrao, you 0* -> 0/1"
+  ],
+  "results": [
+   {
+    "runs": 0,
+    "wkt": true,
+    "kind": "bowled",
+    "how": "b Jaspal Bumrao",
+    "runout": false,
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 0,
+    "name": "Trent Heald",
+    "sim": false,
+    "team": [
+     0,
+     1,
+     1
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 42,
+  "clips": [
+   "golden-duck-b1"
+  ]
+ },
+ {
+  "id": "tailender-block-block-bowled",
+  "kind": "scene",
+  "code": "m1.L0-0.L1-1.L2-5",
+  "build": 414,
+  "found": "2026-12-11",
+  "spec": {
+   "id": "tailender-block-block-bowled",
+   "fmt": "TEST",
+   "bat": "PAK",
+   "bowl": "ENG",
+   "score": "283/8",
+   "overs": "96.3",
+   "inn": 1,
+   "day": 2,
+   "you": {
+    "pos": 10,
+    "runs": 0,
+    "balls": 0,
+    "skill": 3
+   },
+   "partner": {
+    "runs": 41,
+    "balls": 88
+   },
+   "bowler": "pace",
+   "play": [
+    {
+     "swing": "drive",
+     "lead": null,
+     "want": "dot notout"
+    },
+    {
+     "swing": "drive",
+     "lead": null,
+     "want": "dot notout"
+    },
+    {
+     "swing": "loft",
+     "leads": [
+      0.3,
+      0.26
+     ],
+     "want": "bowled"
+    }
+   ]
+  },
+  "leads": [
+   null,
+   null,
+   0.3
+  ],
+  "produces": [
+   "Ibrar Ahmadi: 0 runs, you 0* -> 283/8",
+   "Ibrar Ahmadi: 0 runs, you 0* -> 283/8",
+   "Ibrar Ahmadi: OUT b Mike Woodall, you 0* -> 283/9"
+  ],
+  "results": [
+   {
+    "runs": 0,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 0,
+    "name": "Ibrar Ahmadi",
+    "sim": false,
+    "team": [
+     283,
+     8,
+     580
+    ],
+    "target": 0
+   },
+   {
+    "runs": 0,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 0,
+    "name": "Ibrar Ahmadi",
+    "sim": false,
+    "team": [
+     283,
+     8,
+     581
+    ],
+    "target": 0
+   },
+   {
+    "runs": 0,
+    "wkt": true,
+    "kind": "bowled",
+    "how": "b Mike Woodall",
+    "runout": false,
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 0,
+    "name": "Ibrar Ahmadi",
+    "sim": false,
+    "team": [
+     283,
+     9,
+     582
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 44,
+  "clips": [
+   "tailender-block-block-bowled-b1",
+   "tailender-block-block-bowled-b2",
+   "tailender-block-block-bowled-b3"
+  ]
+ },
+ {
+  "id": "same-ball-early-vs-perfect",
+  "kind": "scene",
+  "code": "m1.L0-14",
+  "build": 414,
+  "found": "2026-12-11",
+  "spec": {
+   "id": "same-ball-early-vs-perfect",
+   "fmt": "T20",
+   "bat": "IND",
+   "bowl": "SL",
+   "score": "0/0",
+   "overs": "0.0",
+   "you": {
+    "pos": 1,
+    "runs": 0,
+    "balls": 0
+   },
+   "partner": {
+    "runs": 0,
+    "balls": 0
+   },
+   "bowler": "pace",
+   "thisOver": [],
+   "play": [
+    {
+     "swing": "loft",
+     "leads": [
+      0.12,
+      0.14
+     ],
+     "want": "six",
+     "also": [
+      {
+       "swing": "drive",
+       "lead": 0.3,
+       "want": "bowled"
+      }
+     ]
+    }
+   ]
+  },
+  "leads": [
+   0.12
+  ],
+  "produces": [
+   "Yash Jaiswar: 6 runs (boundary), you 6* -> 6/0",
+   "ball 1 also: Yash Jaiswar: OUT b Mathisha Pathiraja, you 0* -> 0/1"
+  ],
+  "results": [
+   {
+    "runs": 6,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 0,
+    "name": "Yash Jaiswar",
+    "sim": false,
+    "team": [
+     6,
+     0,
+     1
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 67,
+  "also": {
+   "0": [
+    {
+     "runs": 0,
+     "wkt": true,
+     "kind": "bowled",
+     "how": "b Mathisha Pathiraja",
+     "runout": false,
+     "boundary": false,
+     "wide": false,
+     "noball": false,
+     "edge": false,
+     "free": false,
+     "you": true,
+     "r0": 0,
+     "name": "Yash Jaiswar",
+     "sim": false,
+     "team": [
+      0,
+      1,
+      1
+     ],
+     "target": 0
+    }
+   ]
+  },
+  "clips": [
+   "same-ball-early-vs-perfect-b1",
+   "same-ball-early-vs-perfect-b1-also1"
+  ]
+ },
+ {
+  "id": "t-nocountry",
+  "kind": "scene",
+  "code": "m1.L0-0",
+  "build": 435,
+  "found": "2026-12-12",
+  "spec": {
+   "fmt": "T20",
+   "bat": "AUS",
+   "bowl": "AUS",
+   "pitch": "dusty",
+   "id": "t-nocountry",
+   "batTeam": {
+    "name": "Perth Scorchers",
+    "col": "#f37021"
+   },
+   "bowlTeam": {
+    "name": "Melbourne Renegades",
+    "col": "#c8102e"
+   },
+   "batNames": {
+    "1": "Mitch Marshe",
+    "2": "Zak Crawly",
+    "3": "Cooper Conolly",
+    "4": "Ashton Turna",
+    "5": "Aaron Hardy",
+    "6": "Ashton Agga",
+    "7": "Joel Curtiss",
+    "8": "Jhye Richards",
+    "9": "Lance Maurice",
+    "10": "Mahli Bearman",
+    "11": "Brody Kouch"
+   },
+   "bowlNames": {
+    "1": "Jonny Bearstow",
+    "2": "Jake Fraser-McGirk",
+    "3": "Ollie Peek",
+    "4": "Harry Dickson",
+    "5": "Will Sutherlund",
+    "6": "Michael Bracewel",
+    "7": "Tom Rodgers",
+    "8": "Josh Brownn",
+    "9": "Jason Berendorf",
+    "10": "Brendan Doget",
+    "11": "Mustafiz Rahmon"
+   },
+   "score": "88/1",
+   "overs": "9.4",
+   "target": 0,
+   "you": {
+    "pos": 1,
+    "runs": 46,
+    "balls": 29
+   },
+   "partner": {
+    "pos": 3,
+    "runs": 14,
+    "balls": 11
+   },
+   "bowler": "spin",
+   "play": [
+    {
+     "swing": "loft",
+     "leads": [
+      0.12,
+      0.14,
+      0.11
+     ],
+     "want": "boundary reach:50"
+    }
+   ]
+  },
+  "leads": [
+   0.12
+  ],
+  "produces": [
+   "Mitch Marshe: 4 runs (boundary), you 50* -> 92/1"
+  ],
+  "results": [
+   {
+    "runs": 4,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 46,
+    "name": "Mitch Marshe",
+    "sim": false,
+    "team": [
+     92,
+     1,
+     59
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 12,
+  "also": {},
+  "clips": [
+   "t-nocountry-b1"
+  ]
+ },
+ {
+  "id": "six-to-100",
+  "kind": "scene",
+  "code": "m1.L0-1",
+  "build": 435,
+  "found": "2026-12-11",
+  "spec": {
+   "id": "six-to-100",
+   "fmt": "ODI",
+   "bat": "IND",
+   "bowl": "AUS",
+   "score": "247/4",
+   "overs": "44.2",
+   "target": 0,
+   "you": {
+    "pos": 4,
+    "runs": 99,
+    "balls": 104
+   },
+   "partner": {
+    "runs": 23,
+    "balls": 30
+   },
+   "bowler": "spin",
+   "play": [
+    {
+     "swing": "loft",
+     "leads": [
+      0.12,
+      0.14
+     ],
+     "want": "six reach:100"
+    }
+   ]
+  },
+  "leads": [
+   0.14
+  ],
+  "produces": [
+   "Vikram Kohlar: 6 runs (boundary), you 105* -> 253/4"
+  ],
+  "results": [
+   {
+    "runs": 6,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 99,
+    "name": "Vikram Kohlar",
+    "sim": false,
+    "team": [
+     253,
+     4,
+     267
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 22,
+  "clips": [
+   "six-to-100-b1"
+  ]
+ },
+ {
+  "id": "bbl-marsh-50",
+  "kind": "scene",
+  "code": "m1.L0-0",
+  "build": 435,
+  "found": "2026-12-12",
+  "spec": {
+   "fmt": "T20",
+   "bat": "AUS",
+   "bowl": "AUS",
+   "country": "India",
+   "pitch": "dusty",
+   "id": "bbl-marsh-50",
+   "batTeam": {
+    "name": "Perth Scorchers",
+    "col": "#f37021"
+   },
+   "bowlTeam": {
+    "name": "Melbourne Renegades",
+    "col": "#c8102e"
+   },
+   "batNames": {
+    "1": "Mitch Marshe",
+    "2": "Zak Crawly",
+    "3": "Cooper Conolly",
+    "4": "Ashton Turna",
+    "5": "Aaron Hardy",
+    "6": "Ashton Agga",
+    "7": "Joel Curtiss",
+    "8": "Jhye Richards",
+    "9": "Lance Maurice",
+    "10": "Mahli Bearman",
+    "11": "Brody Kouch"
+   },
+   "bowlNames": {
+    "1": "Jonny Bearstow",
+    "2": "Jake Fraser-McGirk",
+    "3": "Ollie Peek",
+    "4": "Harry Dickson",
+    "5": "Will Sutherlund",
+    "6": "Michael Bracewel",
+    "7": "Tom Rodgers",
+    "8": "Josh Brownn",
+    "9": "Jason Berendorf",
+    "10": "Brendan Doget",
+    "11": "Mustafiz Rahmon"
+   },
+   "score": "88/1",
+   "overs": "9.4",
+   "target": 0,
+   "you": {
+    "pos": 1,
+    "runs": 46,
+    "balls": 29
+   },
+   "partner": {
+    "pos": 3,
+    "runs": 14,
+    "balls": 11
+   },
+   "bowler": "spin",
+   "play": [
+    {
+     "swing": "loft",
+     "leads": [
+      0.12,
+      0.14,
+      0.11
+     ],
+     "want": "boundary reach:50"
+    }
+   ]
+  },
+  "leads": [
+   0.12
+  ],
+  "produces": [
+   "Mitch Marshe: 4 runs (boundary), you 50* -> 92/1"
+  ],
+  "results": [
+   {
+    "runs": 4,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 46,
+    "name": "Mitch Marshe",
+    "sim": false,
+    "team": [
+     92,
+     1,
+     59
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 13,
+  "also": {},
+  "clips": [
+   "bbl-marsh-50-b1"
+  ]
+ },
+ {
+  "id": "bbl-rahmon-3",
+  "kind": "scene",
+  "code": "m1.L0-2",
+  "build": 435,
+  "found": "2026-12-12",
+  "spec": {
+   "fmt": "T20",
+   "bat": "AUS",
+   "bowl": "AUS",
+   "country": "India",
+   "pitch": "dusty",
+   "id": "bbl-rahmon-3",
+   "batTeam": {
+    "name": "Perth Scorchers",
+    "col": "#f37021"
+   },
+   "bowlTeam": {
+    "name": "Melbourne Renegades",
+    "col": "#c8102e"
+   },
+   "batNames": {
+    "1": "Mitch Marshe",
+    "2": "Zak Crawly",
+    "3": "Cooper Conolly",
+    "4": "Ashton Turna",
+    "5": "Aaron Hardy",
+    "6": "Ashton Agga",
+    "7": "Joel Curtiss",
+    "8": "Jhye Richards",
+    "9": "Lance Maurice",
+    "10": "Mahli Bearman",
+    "11": "Brody Kouch"
+   },
+   "bowlNames": {
+    "1": "Jonny Bearstow",
+    "2": "Jake Fraser-McGirk",
+    "3": "Ollie Peek",
+    "4": "Harry Dickson",
+    "5": "Will Sutherlund",
+    "6": "Michael Bracewel",
+    "7": "Tom Rodgers",
+    "8": "Josh Brownn",
+    "9": "Jason Berendorf",
+    "10": "Brendan Doget",
+    "11": "Mustafiz Rahmon"
+   },
+   "score": "141/5",
+   "overs": "16.2",
+   "target": 0,
+   "you": {
+    "pos": 6,
+    "runs": 9,
+    "balls": 7
+   },
+   "partner": {
+    "pos": 5,
+    "runs": 18,
+    "balls": 13
+   },
+   "bowler": "Mustafiz Rahmon",
+   "bowlerFig": {
+    "b": 20,
+    "r": 22,
+    "w": 2
+   },
+   "play": [
+    {
+     "swing": "loft",
+     "leads": [
+      0.3,
+      0.24,
+      0.2
+     ],
+     "want": "bowled"
+    }
+   ]
+  },
+  "leads": [
+   0.3
+  ],
+  "produces": [
+   "Ashton Agga: OUT b Mustafiz Rahmon, you 9* -> 141/6"
+  ],
+  "results": [
+   {
+    "runs": 0,
+    "wkt": true,
+    "kind": "bowled",
+    "how": "b Mustafiz Rahmon",
+    "runout": false,
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 9,
+    "name": "Ashton Agga",
+    "sim": false,
+    "team": [
+     141,
+     6,
+     99
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 19,
+  "also": {},
+  "clips": [
+   "bbl-rahmon-3-b1"
+  ]
+ },
+ {
+  "id": "bbl-sutherlund-last-ball",
+  "kind": "scene",
+  "code": "m1.L0-2",
+  "build": 435,
+  "found": "2026-12-12",
+  "spec": {
+   "fmt": "T20",
+   "bat": "AUS",
+   "bowl": "AUS",
+   "country": "India",
+   "pitch": "dusty",
+   "id": "bbl-sutherlund-last-ball",
+   "batTeam": {
+    "name": "Melbourne Renegades",
+    "col": "#c8102e"
+   },
+   "bowlTeam": {
+    "name": "Perth Scorchers",
+    "col": "#f37021"
+   },
+   "batNames": {
+    "1": "Jonny Bearstow",
+    "2": "Jake Fraser-McGirk",
+    "3": "Ollie Peek",
+    "4": "Harry Dickson",
+    "5": "Will Sutherlund",
+    "6": "Michael Bracewel",
+    "7": "Tom Rodgers",
+    "8": "Josh Brownn",
+    "9": "Jason Berendorf",
+    "10": "Brendan Doget",
+    "11": "Mustafiz Rahmon"
+   },
+   "bowlNames": {
+    "1": "Mitch Marshe",
+    "2": "Zak Crawly",
+    "3": "Cooper Conolly",
+    "4": "Ashton Turna",
+    "5": "Aaron Hardy",
+    "6": "Ashton Agga",
+    "7": "Joel Curtiss",
+    "8": "Jhye Richards",
+    "9": "Lance Maurice",
+    "10": "Mahli Bearman",
+    "11": "Brody Kouch"
+   },
+   "tod": "night",
+   "score": "176/7",
+   "overs": "19.5",
+   "target": 182,
+   "you": {
+    "pos": 5,
+    "runs": 38,
+    "balls": 21
+   },
+   "partner": {
+    "pos": 8,
+    "runs": 3,
+    "balls": 4
+   },
+   "bowler": "Jhye Richards",
+   "thisOver": [
+    "1",
+    "4",
+    "\u2022",
+    "1",
+    "2"
+   ],
+   "play": [
+    {
+     "swing": "loft",
+     "leads": [
+      0.12,
+      0.14,
+      0.13
+     ],
+     "want": "six win"
+    }
+   ]
+  },
+  "leads": [
+   0.14
+  ],
+  "produces": [
+   "Will Sutherlund: 6 runs (boundary), you 44* -> 182/7"
+  ],
+  "results": [
+   {
+    "runs": 6,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 38,
+    "name": "Will Sutherlund",
+    "sim": false,
+    "team": [
+     182,
+     7,
+     120
+    ],
+    "target": 182
+   }
+  ],
+  "secs": 23,
+  "also": {},
+  "clips": [
+   "bbl-sutherlund-last-ball-b1"
+  ]
+ },
+ {
+  "id": "six-sixes-day1",
+  "kind": "scene",
+  "code": "m1.L0-2.L1-2.L2-5.L3-1",
+  "build": 435,
+  "found": "2026-12-12",
+  "spec": {
+   "id": "six-sixes-day1",
+   "fmt": "T20",
+   "bat": "IND",
+   "bowl": "ENG",
+   "batNames": {
+    "1": "Abhishek Sharmah",
+    "2": "Shubman Gil",
+    "3": "Suryakumar Yadev",
+    "4": "Tilak Varmah",
+    "5": "Rinku Sinh",
+    "6": "Hardik Pandiya",
+    "7": "Axel Patel",
+    "8": "Kuldeep Yadev",
+    "9": "Arshdeep Sinh",
+    "10": "Jasprit Bumra",
+    "11": "Varun Chakravarthi"
+   },
+   "bowlNames": {
+    "1": "Phil Salte",
+    "2": "Jos Butler",
+    "3": "Harry Brooke",
+    "4": "Jacob Bethel",
+    "5": "Liam Livingstun",
+    "6": "Sam Curren",
+    "7": "Will Jaques",
+    "8": "Adil Rasheed",
+    "9": "Jofra Archur",
+    "10": "Mark Wode",
+    "11": "Stewie Brode"
+   },
+   "score": "158/4",
+   "overs": "18.0",
+   "target": 0,
+   "you": {
+    "pos": 5,
+    "runs": 21,
+    "balls": 11
+   },
+   "partner": {
+    "pos": 6,
+    "runs": 9,
+    "balls": 6
+   },
+   "bowler": "Stewie Brode",
+   "bowlerFig": {
+    "b": 18,
+    "r": 31,
+    "w": 1
+   },
+   "thisOver": [],
+   "play": [
+    {
+     "swing": "loft",
+     "leads": [
+      0.12,
+      0.14,
+      0.13
+     ],
+     "want": "six",
+     "hold": 45
+    },
+    {
+     "swing": "loft",
+     "leads": [
+      0.12,
+      0.14,
+      0.13
+     ],
+     "want": "six",
+     "hold": 45
+    },
+    {
+     "swing": "loft",
+     "leads": [
+      0.12,
+      0.14,
+      0.13
+     ],
+     "want": "six",
+     "hold": 45
+    },
+    {
+     "swing": "loft",
+     "leads": [
+      0.12,
+      0.14,
+      0.11,
+      0.13
+     ],
+     "want": "caught",
+     "hold": 90
+    }
+   ]
+  },
+  "leads": [
+   0.14,
+   0.14,
+   0.14,
+   0.12
+  ],
+  "produces": [
+   "Rinku Sinh: 6 runs (boundary), you 27* -> 164/4",
+   "Rinku Sinh: 6 runs (boundary), you 33* -> 170/4",
+   "Rinku Sinh: 6 runs (boundary), you 39* -> 176/4",
+   "Rinku Sinh: OUT c Long-off b Jofra Archur, you 39* -> 176/5"
+  ],
+  "results": [
+   {
+    "runs": 6,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 21,
+    "name": "Rinku Sinh",
+    "sim": false,
+    "team": [
+     164,
+     4,
+     109
+    ],
+    "target": 0
+   },
+   {
+    "runs": 6,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 27,
+    "name": "Rinku Sinh",
+    "sim": false,
+    "team": [
+     170,
+     4,
+     110
+    ],
+    "target": 0
+   },
+   {
+    "runs": 6,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 33,
+    "name": "Rinku Sinh",
+    "sim": false,
+    "team": [
+     176,
+     4,
+     111
+    ],
+    "target": 0
+   },
+   {
+    "runs": 0,
+    "wkt": true,
+    "kind": "caught",
+    "how": "c Long-off b Jofra Archur",
+    "runout": false,
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 39,
+    "name": "Rinku Sinh",
+    "sim": false,
+    "team": [
+     176,
+     5,
+     112
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 148,
+  "also": {},
+  "clips": [
+   "six-sixes-day1-b1",
+   "six-sixes-day1-b2",
+   "six-sixes-day1-b3",
+   "six-sixes-day1-b4"
+  ]
+ },
+ {
+  "id": "nz-drought-last-wicket",
+  "kind": "scene",
+  "code": "m1.L0-0.L1-74",
+  "build": 435,
+  "found": "2026-12-12",
+  "spec": {
+   "id": "nz-drought-last-wicket",
+   "fmt": "TEST",
+   "bat": "AUS",
+   "bowl": "NZ",
+   "batNames": {
+    "1": "Usman Kwaja",
+    "2": "Jake Weatherall",
+    "3": "Jack Claytun",
+    "4": "Steve Smyth",
+    "5": "Travis Heed",
+    "6": "Cam Grean",
+    "7": "Alex Carree",
+    "8": "Pat Cumminz",
+    "9": "Mitch Starke",
+    "10": "Nathan Lyonne",
+    "11": "Scott Boulund"
+   },
+   "bowlNames": {
+    "1": "Tom Lathum",
+    "2": "Devon Conwey",
+    "3": "Will Yung",
+    "4": "Rachin Ravindraa",
+    "5": "Daryl Mitchel",
+    "6": "Glenn Philips",
+    "7": "Tom Blundel",
+    "8": "Mitch Santna",
+    "9": "Matt Henree",
+    "10": "Will O'Rourk",
+    "11": "Kyle Jamiesun"
+   },
+   "score": "231/9",
+   "overs": "78.3",
+   "target": 318,
+   "inn": 4,
+   "day": 5,
+   "you": {
+    "pos": 11,
+    "runs": 2,
+    "balls": 14,
+    "skill": 3
+   },
+   "partner": {
+    "pos": 9,
+    "runs": 34,
+    "balls": 71
+   },
+   "bowler": "Matt Henree",
+   "bowlerFig": {
+    "b": 102,
+    "r": 51,
+    "w": 3
+   },
+   "play": [
+    {
+     "swing": "drive",
+     "lead": null,
+     "want": "dot notout",
+     "hold": 20
+    },
+    {
+     "swing": "drive",
+     "leads": [
+      0.3,
+      0.36,
+      0.24,
+      0.2
+     ],
+     "want": "out",
+     "hold": 110
+    }
+   ]
+  },
+  "leads": [
+   null,
+   0.24
+  ],
+  "produces": [
+   "Scott Boulund: 0 runs, you 2* -> 231/9",
+   "Scott Boulund: OUT ct \u2020Keeper b Matt Henree edge, you 2* -> 231/10"
+  ],
+  "results": [
+   {
+    "runs": 0,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 2,
+    "name": "Scott Boulund",
+    "sim": false,
+    "team": [
+     231,
+     9,
+     472
+    ],
+    "target": 318
+   },
+   {
+    "runs": 0,
+    "wkt": true,
+    "kind": "caught",
+    "how": "ct \u2020Keeper b Matt Henree",
+    "runout": false,
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": true,
+    "free": false,
+    "you": true,
+    "r0": 2,
+    "name": "Scott Boulund",
+    "sim": false,
+    "team": [
+     231,
+     10,
+     473
+    ],
+    "target": 318
+   }
+  ],
+  "secs": 464,
+  "also": {},
+  "clips": [
+   "nz-drought-last-wicket-b1",
+   "nz-drought-last-wicket-b2"
+  ]
+ },
+ {
+  "id": "nz-third-new-ball",
+  "kind": "scene",
+  "code": "m1.L0-5.L1-2",
+  "build": 470,
+  "found": "2026-12-12",
+  "spec": {
+   "id": "nz-third-new-ball",
+   "fmt": "TEST",
+   "bat": "NZ",
+   "bowl": "AUS",
+   "inn": 2,
+   "day": 4,
+   "batNames": {
+    "1": "Tom Lathum",
+    "2": "Devon Conwey",
+    "3": "Henry Nickolls",
+    "4": "Rachin Ravindraa",
+    "5": "Daryl Mitchel",
+    "6": "Glenn Philips",
+    "7": "Tom Blundel",
+    "8": "Nathan Smyth",
+    "9": "Matt Henree",
+    "10": "Kyle Jamiesun",
+    "11": "Will O'Rourk"
+   },
+   "bowlNames": {
+    "1": "Travis Heed",
+    "2": "Matt Renshore",
+    "3": "Jack Claytun",
+    "4": "Steve Smyth",
+    "5": "Cam Grean",
+    "6": "Josh Ingliss",
+    "7": "Alex Carree",
+    "8": "Pat Cumminz",
+    "9": "Mitch Starke",
+    "10": "Scott Boulund",
+    "11": "Corey Rocchioli"
+   },
+   "score": "437/7",
+   "overs": "160.0",
+   "target": 0,
+   "you": {
+    "pos": 8,
+    "runs": 26,
+    "balls": 50
+   },
+   "partner": {
+    "pos": 7,
+    "runs": 86,
+    "balls": 176
+   },
+   "bowler": "Mitch Starke",
+   "bowlerFig": {
+    "b": 186,
+    "r": 92,
+    "w": 2
+   },
+   "play": [
+    {
+     "swing": "loft",
+     "leads": [
+      0.12,
+      0.14
+     ],
+     "want": "six",
+     "hold": 70
+    },
+    {
+     "swing": "loft",
+     "leads": [
+      0.12,
+      0.14,
+      0.16
+     ],
+     "want": "boundary",
+     "hold": 80
+    }
+   ]
+  },
+  "leads": [
+   0.14,
+   0.14
+  ],
+  "produces": [
+   "Nathan Smyth: 6 runs (boundary), you 32* -> 443/7",
+   "Nathan Smyth: 6 runs (boundary), you 38* -> 449/7"
+  ],
+  "results": [
+   {
+    "runs": 6,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 26,
+    "name": "Nathan Smyth",
+    "sim": false,
+    "team": [
+     443,
+     7,
+     961
+    ],
+    "target": 0
+   },
+   {
+    "runs": 6,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 32,
+    "name": "Nathan Smyth",
+    "sim": false,
+    "team": [
+     449,
+     7,
+     962
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 49,
+  "also": {},
+  "clips": [
+   "nz-third-new-ball-b1",
+   "nz-third-new-ball-b2"
+  ]
+ },
+ {
+  "id": "indsl-tie-b1",
+  "kind": "scene",
+  "code": "m1.L0-1",
+  "build": 486,
+  "found": "2026-12-13",
+  "spec": {
+   "fmt": "ODI",
+   "bat": "IND",
+   "bowl": "SL",
+   "batNames": {
+    "1": "Rohit Sharmah",
+    "2": "Shubman Gil",
+    "3": "Virat Kohly",
+    "4": "Washington Sundur",
+    "5": "Shreyas Iyar",
+    "6": "KL Rahull",
+    "7": "Axar Patell",
+    "8": "Shivam Doobe",
+    "9": "Kuldeep Yadev",
+    "10": "Mohammed Siraaj",
+    "11": "Arshdeep Singhh"
+   },
+   "bowlNames": {
+    "1": "Pathum Nisunka",
+    "2": "Avishka Fernandoh",
+    "3": "Kusal Mendiss",
+    "4": "Sadeera Samarawikram",
+    "5": "Charith Asalunka",
+    "6": "Janith Liyanaje",
+    "7": "Dunith Wellalaje",
+    "8": "Wanindu Hasarunga",
+    "9": "Akila Dananjayah",
+    "10": "Asitha Fernandoh",
+    "11": "Mohamed Shiraaz"
+   },
+   "target": 231,
+   "bowler": "spin",
+   "bowlerFig": {
+    "b": 21,
+    "r": 26,
+    "w": 1
+   },
+   "tod": "night",
+   "id": "indsl-tie-b1",
+   "score": "230/8",
+   "overs": "47.3",
+   "thisOver": [
+    "0",
+    "0",
+    "4"
+   ],
+   "you": {
+    "pos": 8,
+    "runs": 25,
+    "balls": 23
+   },
+   "partner": {
+    "pos": 10,
+    "runs": 5,
+    "balls": 9
+   },
+   "play": [
+    {
+     "swing": "loft",
+     "leads": [
+      0.3,
+      0.26,
+      0.34,
+      0.22
+     ],
+     "want": "bowled",
+     "hold": 90
+    }
+   ]
+  },
+  "leads": [
+   0.3
+  ],
+  "produces": [
+   "Shivam Doobe: OUT b Dunith Wellalaje, you 25* -> 230/9"
+  ],
+  "results": [
+   {
+    "runs": 0,
+    "wkt": true,
+    "kind": "bowled",
+    "how": "b Dunith Wellalaje",
+    "runout": false,
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 25,
+    "name": "Shivam Doobe",
+    "sim": false,
+    "team": [
+     230,
+     9,
+     286
+    ],
+    "target": 231
+   }
+  ],
+  "secs": 16,
+  "also": {},
+  "clips": [
+   "indsl-tie-b1-b1"
+  ]
+ },
+ {
+  "id": "indsl-tie-b2",
+  "kind": "scene",
+  "code": "m1.L0-1",
+  "build": 486,
+  "found": "2026-12-13",
+  "spec": {
+   "fmt": "ODI",
+   "bat": "IND",
+   "bowl": "SL",
+   "batNames": {
+    "1": "Rohit Sharmah",
+    "2": "Shubman Gil",
+    "3": "Virat Kohly",
+    "4": "Washington Sundur",
+    "5": "Shreyas Iyar",
+    "6": "KL Rahull",
+    "7": "Axar Patell",
+    "8": "Shivam Doobe",
+    "9": "Kuldeep Yadev",
+    "10": "Mohammed Siraaj",
+    "11": "Arshdeep Singhh"
+   },
+   "bowlNames": {
+    "1": "Pathum Nisunka",
+    "2": "Avishka Fernandoh",
+    "3": "Kusal Mendiss",
+    "4": "Sadeera Samarawikram",
+    "5": "Charith Asalunka",
+    "6": "Janith Liyanaje",
+    "7": "Dunith Wellalaje",
+    "8": "Wanindu Hasarunga",
+    "9": "Akila Dananjayah",
+    "10": "Asitha Fernandoh",
+    "11": "Mohamed Shiraaz"
+   },
+   "target": 231,
+   "bowler": "spin",
+   "bowlerFig": {
+    "b": 22,
+    "r": 26,
+    "w": 2
+   },
+   "tod": "night",
+   "id": "indsl-tie-b2",
+   "score": "230/9",
+   "overs": "47.4",
+   "thisOver": [
+    "0",
+    "0",
+    "4",
+    "W"
+   ],
+   "you": {
+    "pos": 11,
+    "runs": 0,
+    "balls": 0,
+    "skill": 2
+   },
+   "partner": {
+    "pos": 10,
+    "runs": 5,
+    "balls": 9
+   },
+   "play": [
+    {
+     "swing": "loft",
+     "leads": [
+      0.3,
+      0.26,
+      0.34,
+      0.22
+     ],
+     "want": "bowled",
+     "hold": 150
+    }
+   ]
+  },
+  "leads": [
+   0.3
+  ],
+  "produces": [
+   "Arshdeep Singhh: OUT b Dunith Wellalaje, you 0* -> 230/10"
+  ],
+  "results": [
+   {
+    "runs": 0,
+    "wkt": true,
+    "kind": "bowled",
+    "how": "b Dunith Wellalaje",
+    "runout": false,
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 0,
+    "name": "Arshdeep Singhh",
+    "sim": false,
+    "team": [
+     230,
+     10,
+     287
+    ],
+    "target": 231
+   }
+  ],
+  "secs": 16,
+  "also": {},
+  "clips": [
+   "indsl-tie-b2-b1"
+  ]
+ },
+ {
+  "id": "perth-d5-wicket",
+  "kind": "scene",
+  "code": "m1.L0-2",
+  "build": 486,
+  "found": "2026-12-13",
+  "spec": {
+   "id": "perth-d5-wicket",
+   "fmt": "TEST",
+   "bat": "AUS",
+   "bowl": "NZ",
+   "inn": 3,
+   "day": 5,
+   "batNames": {
+    "1": "Trent Heald",
+    "2": "Mitch Renfrew",
+    "3": "Jake Clayden",
+    "4": "Steven Smitherson",
+    "5": "Callum Greenway",
+    "6": "Jonah Ingleby",
+    "7": "Alec Carrow",
+    "8": "Paddy Cummerford",
+    "9": "Mason Starkey",
+    "10": "Cody Roccello",
+    "11": "Scotty Bowland"
+   },
+   "bowlNames": {
+    "1": "Tim Lathbury",
+    "2": "Devlin Conroy",
+    "3": "Harry Nickells",
+    "4": "Rohin Ravindar",
+    "5": "Darrell Mitcham",
+    "6": "Todd Blundon",
+    "7": "Glen Philby",
+    "8": "Nate Smythe",
+    "9": "Kieran Jamison",
+    "10": "Mark Henley",
+    "11": "Bill O'Roarke"
+   },
+   "score": "185/4",
+   "overs": "63.0",
+   "target": 0,
+   "you": {
+    "pos": 5,
+    "runs": 19,
+    "balls": 41,
+    "skill": 5
+   },
+   "partner": {
+    "pos": 6,
+    "runs": 6,
+    "balls": 36
+   },
+   "bowler": "Bill O'Roarke",
+   "bowlerFig": {
+    "b": 78,
+    "r": 32,
+    "w": 3
+   },
+   "play": [
+    {
+     "swing": "drive",
+     "leads": [
+      0.3,
+      0.34,
+      0.26,
+      0.38
+     ],
+     "want": "out",
+     "hold": 110
+    }
+   ],
+   "testSc": [
+    {
+     "team": "us",
+     "runs": 379,
+     "wkts": 10,
+     "balls": 540
+    },
+    {
+     "team": "opp",
+     "runs": 480,
+     "wkts": 10,
+     "balls": 900
+    }
+   ]
+  },
+  "leads": [
+   0.3
+  ],
+  "produces": [
+   "Callum Greenway: OUT b Bill O'Roarke, you 19* -> 185/5"
+  ],
+  "results": [
+   {
+    "runs": 0,
+    "wkt": true,
+    "kind": "bowled",
+    "how": "b Bill O'Roarke",
+    "runout": false,
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 19,
+    "name": "Callum Greenway",
+    "sim": false,
+    "team": [
+     185,
+     5,
+     379
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 21,
+  "also": {},
+  "clips": [
+   "perth-d5-wicket-b1"
+  ]
+ },
+ {
+  "id": "vizag-kohli-100",
+  "kind": "scene",
+  "code": "m1.L0-2",
+  "build": 526,
+  "found": "2026-12-14",
+  "spec": {
+   "id": "vizag-kohli-100",
+   "fmt": "ODI",
+   "bat": "IND",
+   "bowl": "SL",
+   "batNames": {
+    "1": "Rohit Sharmah",
+    "2": "Shubman Gil",
+    "3": "Virat Kohly",
+    "4": "Shreyas Iyar",
+    "5": "KL Rahull",
+    "6": "Hardik Pandiya",
+    "7": "Axar Patell",
+    "8": "Washington Sundur",
+    "9": "Kuldeep Yadev",
+    "10": "Jasprit Bumra",
+    "11": "Arshdeep Singhh"
+   },
+   "bowlNames": {
+    "1": "Pathum Nisunka",
+    "2": "Kusal Mendiss",
+    "3": "Pavan Rathnayak",
+    "4": "Kamindu Mendiss",
+    "5": "Charith Asalunka",
+    "6": "Dasun Shanakka",
+    "7": "Janith Liyanaje",
+    "8": "Dunith Wellalaje",
+    "9": "Wanindu Hasarunga",
+    "10": "Asitha Fernandoh",
+    "11": "Maheesh Theekshanna"
+   },
+   "country": "IND",
+   "tod": "night",
+   "score": "214/1",
+   "overs": "33.2",
+   "target": 0,
+   "you": {
+    "pos": 3,
+    "runs": 95,
+    "balls": 88
+   },
+   "partner": {
+    "pos": 1,
+    "runs": 104,
+    "balls": 99
+   },
+   "bowler": "pace",
+   "play": [
+    {
+     "swing": "loft",
+     "leads": [
+      0.12,
+      0.14,
+      0.13
+     ],
+     "want": "six reach:100",
+     "hold": 60
+    }
+   ]
+  },
+  "leads": [
+   0.12
+  ],
+  "produces": [
+   "Virat Kohly: 6 runs (boundary), you 101* -> 220/1"
+  ],
+  "results": [
+   {
+    "runs": 6,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 95,
+    "name": "Virat Kohly",
+    "sim": false,
+    "team": [
+     220,
+     1,
+     201
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 33,
+  "also": {},
+  "clips": [
+   "vizag-kohli-100-b1"
+  ]
+ },
+ {
+  "id": "vizag-sl-win",
+  "kind": "scene",
+  "code": "m1.L0-1",
+  "build": 526,
+  "found": "2026-12-14",
+  "spec": {
+   "id": "vizag-sl-win",
+   "fmt": "ODI",
+   "bat": "SL",
+   "bowl": "IND",
+   "batNames": {
+    "1": "Pathum Nisunka",
+    "2": "Kusal Mendiss",
+    "3": "Pavan Rathnayak",
+    "4": "Kamindu Mendiss",
+    "5": "Charith Asalunka",
+    "6": "Dasun Shanakka",
+    "7": "Janith Liyanaje",
+    "8": "Dunith Wellalaje",
+    "9": "Wanindu Hasarunga",
+    "10": "Asitha Fernandoh",
+    "11": "Maheesh Theekshanna"
+   },
+   "bowlNames": {
+    "1": "Rohit Sharmah",
+    "2": "Shubman Gil",
+    "3": "Virat Kohly",
+    "4": "Shreyas Iyar",
+    "5": "KL Rahull",
+    "6": "Hardik Pandiya",
+    "7": "Axar Patell",
+    "8": "Washington Sundur",
+    "9": "Kuldeep Yadev",
+    "10": "Jasprit Bumra",
+    "11": "Arshdeep Singhh"
+   },
+   "country": "IND",
+   "tod": "night",
+   "score": "339/4",
+   "overs": "42.0",
+   "target": 341,
+   "you": {
+    "pos": 6,
+    "runs": 18,
+    "balls": 9
+   },
+   "partner": {
+    "pos": 7,
+    "runs": 21,
+    "balls": 15
+   },
+   "bowler": "pace",
+   "play": [
+    {
+     "swing": "loft",
+     "leads": [
+      0.12,
+      0.14,
+      0.13
+     ],
+     "want": "six win",
+     "hold": 75
+    }
+   ]
+  },
+  "leads": [
+   0.14
+  ],
+  "produces": [
+   "Dasun Shanakka: 6 runs (boundary), you 24* -> 345/4"
+  ],
+  "results": [
+   {
+    "runs": 6,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 18,
+    "name": "Dasun Shanakka",
+    "sim": false,
+    "team": [
+     345,
+     4,
+     253
+    ],
+    "target": 341
+   }
+  ],
+  "secs": 46,
+  "also": {},
+  "clips": [
+   "vizag-sl-win-b1"
+  ]
+ },
+ {
+  "id": "brathwaite-19-b13",
+  "kind": "scene",
+  "code": "m1.L0-0.L1-2.L2-0",
+  "build": 526,
+  "found": "2026-12-14",
+  "spec": {
+   "id": "brathwaite-19-b13",
+   "fmt": "T20",
+   "bat": "WI",
+   "bowl": "ENG",
+   "batNames": {
+    "1": "Johnson Charlz",
+    "2": "Chris Gayle",
+    "3": "Andre Fletchur",
+    "4": "Marlon Samules",
+    "5": "Dwayne Braavo",
+    "6": "Andre Russel",
+    "7": "Darren Sammi",
+    "8": "Carlos Brathwait",
+    "9": "Denesh Ramdinn",
+    "10": "Sulieman Ben",
+    "11": "Samuel Badre"
+   },
+   "bowlNames": {
+    "1": "Jason Roye",
+    "2": "Alex Hailes",
+    "3": "Joe Root",
+    "4": "Eoin Morgun",
+    "5": "Jos Butler",
+    "6": "Adil Rasheed",
+    "7": "Moeen Ali",
+    "8": "Chris Jordon",
+    "9": "David Willy",
+    "10": "Ben Stoaks",
+    "11": "Liam Plunket"
+   },
+   "country": "IND",
+   "tod": "night",
+   "score": "137/6",
+   "overs": "19.0",
+   "target": 156,
+   "you": {
+    "pos": 8,
+    "runs": 10,
+    "balls": 4
+   },
+   "partner": {
+    "pos": 4,
+    "runs": 85,
+    "balls": 64
+   },
+   "bowler": "Ben Stoaks",
+   "bowlerFig": {
+    "b": 12,
+    "r": 17,
+    "w": 1
+   },
+   "thisOver": [],
+   "play": [
+    {
+     "swing": "loft",
+     "leads": [
+      0.12,
+      0.14,
+      0.13
+     ],
+     "want": "six",
+     "hold": 40
+    },
+    {
+     "swing": "loft",
+     "leads": [
+      0.12,
+      0.14,
+      0.13
+     ],
+     "want": "six",
+     "hold": 40
+    },
+    {
+     "swing": "loft",
+     "leads": [
+      0.12,
+      0.14,
+      0.13
+     ],
+     "want": "six",
+     "hold": 60
+    }
+   ]
+  },
+  "leads": [
+   0.14,
+   0.14,
+   0.14
+  ],
+  "produces": [
+   "Carlos Brathwait: 6 runs (boundary), you 16* -> 143/6",
+   "Carlos Brathwait: 6 runs (boundary), you 22* -> 149/6",
+   "Carlos Brathwait: 6 runs (boundary), you 28* -> 155/6"
+  ],
+  "results": [
+   {
+    "runs": 6,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 10,
+    "name": "Carlos Brathwait",
+    "sim": false,
+    "team": [
+     143,
+     6,
+     115
+    ],
+    "target": 156
+   },
+   {
+    "runs": 6,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 16,
+    "name": "Carlos Brathwait",
+    "sim": false,
+    "team": [
+     149,
+     6,
+     116
+    ],
+    "target": 156
+   },
+   {
+    "runs": 6,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 22,
+    "name": "Carlos Brathwait",
+    "sim": false,
+    "team": [
+     155,
+     6,
+     117
+    ],
+    "target": 156
+   }
+  ],
+  "secs": 64,
+  "also": {},
+  "clips": [
+   "brathwaite-19-b13-b1",
+   "brathwaite-19-b13-b2",
+   "brathwaite-19-b13-b3"
+  ]
+ },
+ {
+  "id": "brathwaite-19-b4",
+  "kind": "scene",
+  "code": "m1.L0-0",
+  "build": 526,
+  "found": "2026-12-14",
+  "spec": {
+   "id": "brathwaite-19-b4",
+   "fmt": "T20",
+   "bat": "WI",
+   "bowl": "ENG",
+   "batNames": {
+    "1": "Johnson Charlz",
+    "2": "Chris Gayle",
+    "3": "Andre Fletchur",
+    "4": "Marlon Samules",
+    "5": "Dwayne Braavo",
+    "6": "Andre Russel",
+    "7": "Darren Sammi",
+    "8": "Carlos Brathwait",
+    "9": "Denesh Ramdinn",
+    "10": "Sulieman Ben",
+    "11": "Samuel Badre"
+   },
+   "bowlNames": {
+    "1": "Jason Roye",
+    "2": "Alex Hailes",
+    "3": "Joe Root",
+    "4": "Eoin Morgun",
+    "5": "Jos Butler",
+    "6": "Adil Rasheed",
+    "7": "Moeen Ali",
+    "8": "Chris Jordon",
+    "9": "David Willy",
+    "10": "Ben Stoaks",
+    "11": "Liam Plunket"
+   },
+   "country": "IND",
+   "tod": "night",
+   "score": "155/6",
+   "overs": "19.3",
+   "target": 156,
+   "you": {
+    "pos": 8,
+    "runs": 28,
+    "balls": 7
+   },
+   "partner": {
+    "pos": 4,
+    "runs": 85,
+    "balls": 64
+   },
+   "bowler": "Ben Stoaks",
+   "bowlerFig": {
+    "b": 15,
+    "r": 35,
+    "w": 1
+   },
+   "thisOver": [
+    "6",
+    "6",
+    "6"
+   ],
+   "play": [
+    {
+     "swing": "loft",
+     "leads": [
+      0.12,
+      0.14,
+      0.13,
+      0.11,
+      0.15
+     ],
+     "want": "six win",
+     "hold": 90
+    }
+   ]
+  },
+  "leads": [
+   0.14
+  ],
+  "produces": [
+   "Carlos Brathwait: 6 runs (boundary), you 34* -> 161/6"
+  ],
+  "results": [
+   {
+    "runs": 6,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 28,
+    "name": "Carlos Brathwait",
+    "sim": false,
+    "team": [
+     161,
+     6,
+     118
+    ],
+    "target": 156
+   }
+  ],
+  "secs": 15,
+  "also": {},
+  "clips": [
+   "brathwaite-19-b4-b1"
+  ]
+ },
+ {
+  "id": "wanderers-438",
+  "kind": "scene",
+  "code": "m1.L0-2",
+  "build": 553,
+  "found": "2026-12-15",
+  "spec": {
+   "id": "wanderers-438",
+   "fmt": "ODI",
+   "bat": "SA",
+   "bowl": "AUS",
+   "country": "SA",
+   "score": "434/9",
+   "overs": "49.4",
+   "target": 435,
+   "batNames": {
+    "7": "Mark Bowcher",
+    "11": "Makhaya Ntiny"
+   },
+   "bowlNames": {
+    "10": "Bret Leigh"
+   },
+   "you": {
+    "pos": 7,
+    "runs": 46,
+    "balls": 42,
+    "name": "Mark Bowcher"
+   },
+   "partner": {
+    "pos": 11,
+    "runs": 1,
+    "balls": 1,
+    "name": "Makhaya Ntiny"
+   },
+   "bowler": "Bret Leigh",
+   "bowlerFig": {
+    "b": 58,
+    "r": 74,
+    "w": 1
+   },
+   "play": [
+    {
+     "swing": "drive",
+     "leads": [
+      0.14,
+      0.12,
+      0.16,
+      0.13
+     ],
+     "want": "four win",
+     "hold": 90
+    }
+   ]
+  },
+  "leads": [
+   0.14
+  ],
+  "produces": [
+   "Mark Bowcher: 4 runs (boundary), you 50* -> 438/9"
+  ],
+  "results": [
+   {
+    "runs": 4,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 46,
+    "name": "Mark Bowcher",
+    "sim": false,
+    "team": [
+     438,
+     9,
+     299
+    ],
+    "target": 435
+   }
+  ],
+  "secs": 26,
+  "also": {},
+  "clips": [
+   "wanderers-438-b1"
+  ]
+ },
+ {
+  "id": "nightwatchman-last-ball",
+  "kind": "scene",
+  "code": "m1.L0-0.L1-1.L2-13",
+  "build": 553,
+  "found": "2026-12-15",
+  "spec": {
+   "id": "nightwatchman-last-ball",
+   "fmt": "TEST",
+   "bat": "NZ",
+   "bowl": "AUS",
+   "country": "AUS",
+   "tod": "night",
+   "score": "212/3",
+   "overs": "89.3",
+   "inn": 1,
+   "day": 1,
+   "you": {
+    "pos": 4,
+    "runs": 0,
+    "balls": 0,
+    "skill": 3,
+    "name": "Matt Henree"
+   },
+   "partner": {
+    "runs": 61,
+    "balls": 143
+   },
+   "bowler": "pace",
+   "play": [
+    {
+     "swing": "drive",
+     "lead": null,
+     "want": "dot notout"
+    },
+    {
+     "swing": "drive",
+     "lead": null,
+     "want": "dot notout"
+    },
+    {
+     "swing": "drive",
+     "leads": [
+      0.3,
+      0.26,
+      0.22,
+      0.34
+     ],
+     "want": "bowled",
+     "hold": 80
+    }
+   ]
+  },
+  "leads": [
+   null,
+   null,
+   0.3
+  ],
+  "produces": [
+   "Matt Henree: 0 runs, you 0* -> 212/3",
+   "Matt Henree: 0 runs, you 0* -> 212/3",
+   "Matt Henree: OUT b Mason Starkey, you 0* -> 212/4"
+  ],
+  "results": [
+   {
+    "runs": 0,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 0,
+    "name": "Matt Henree",
+    "sim": false,
+    "team": [
+     212,
+     3,
+     538
+    ],
+    "target": 0
+   },
+   {
+    "runs": 0,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 0,
+    "name": "Matt Henree",
+    "sim": false,
+    "team": [
+     212,
+     3,
+     539
+    ],
+    "target": 0
+   },
+   {
+    "runs": 0,
+    "wkt": true,
+    "kind": "bowled",
+    "how": "b Mason Starkey",
+    "runout": false,
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 0,
+    "name": "Matt Henree",
+    "sim": false,
+    "team": [
+     212,
+     4,
+     540
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 167,
+  "also": {},
+  "clips": [
+   "nightwatchman-last-ball-b1",
+   "nightwatchman-last-ball-b2",
+   "nightwatchman-last-ball-b3"
+  ]
+ },
+ {
+  "id": "nightwatchman-last-ball-2",
+  "kind": "scene",
+  "code": "m1.L0-0.L1-1.L2-13",
+  "build": 553,
+  "found": "2026-12-15",
+  "spec": {
+   "id": "nightwatchman-last-ball-2",
+   "fmt": "TEST",
+   "bat": "NZ",
+   "bowl": "AUS",
+   "country": "AUS",
+   "tod": "night",
+   "score": "212/2",
+   "overs": "89.3",
+   "inn": 1,
+   "day": 1,
+   "you": {
+    "pos": 4,
+    "runs": 0,
+    "balls": 0,
+    "skill": 3,
+    "name": "Matt Henree"
+   },
+   "partner": {
+    "pos": 3,
+    "runs": 61,
+    "balls": 143
+   },
+   "bowler": "pace",
+   "play": [
+    {
+     "swing": "drive",
+     "lead": null,
+     "want": "dot notout"
+    },
+    {
+     "swing": "drive",
+     "lead": null,
+     "want": "dot notout"
+    },
+    {
+     "swing": "drive",
+     "leads": [
+      0.3,
+      0.26,
+      0.22,
+      0.34
+     ],
+     "want": "bowled",
+     "hold": 80
+    }
+   ]
+  },
+  "leads": [
+   null,
+   null,
+   0.34
+  ],
+  "produces": [
+   "Matt Henree: 0 runs, you 0* -> 212/2",
+   "Matt Henree: 0 runs, you 0* -> 212/2",
+   "Matt Henree: OUT b Paddy Cummerford, you 0* -> 212/3"
+  ],
+  "results": [
+   {
+    "runs": 0,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 0,
+    "name": "Matt Henree",
+    "sim": false,
+    "team": [
+     212,
+     2,
+     538
+    ],
+    "target": 0
+   },
+   {
+    "runs": 0,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 0,
+    "name": "Matt Henree",
+    "sim": false,
+    "team": [
+     212,
+     2,
+     539
+    ],
+    "target": 0
+   },
+   {
+    "runs": 0,
+    "wkt": true,
+    "kind": "bowled",
+    "how": "b Paddy Cummerford",
+    "runout": false,
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 0,
+    "name": "Matt Henree",
+    "sim": false,
+    "team": [
+     212,
+     3,
+     540
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 175,
+  "also": {},
+  "clips": [
+   "nightwatchman-last-ball-2-b1",
+   "nightwatchman-last-ball-2-b2",
+   "nightwatchman-last-ball-2-b3"
+  ]
+ },
+ {
+  "id": "nightwatchman-last-ball-3",
+  "kind": "scene",
+  "code": "m1.L0-0.L1-1.L2-13",
+  "build": 553,
+  "found": "2026-12-15",
+  "spec": {
+   "id": "nightwatchman-last-ball-3",
+   "fmt": "TEST",
+   "bat": "NZ",
+   "bowl": "AUS",
+   "country": "AUS",
+   "tod": "night",
+   "score": "212/2",
+   "overs": "89.0",
+   "inn": 1,
+   "day": 1,
+   "you": {
+    "pos": 4,
+    "runs": 0,
+    "balls": 0,
+    "skill": 3,
+    "name": "Matt Henree"
+   },
+   "partner": {
+    "pos": 3,
+    "runs": 61,
+    "balls": 143
+   },
+   "bowler": "pace",
+   "play": [
+    {
+     "swing": "drive",
+     "lead": null,
+     "want": "dot notout"
+    },
+    {
+     "swing": "drive",
+     "lead": null,
+     "want": "dot notout"
+    },
+    {
+     "swing": "drive",
+     "leads": [
+      0.3,
+      0.26,
+      0.22,
+      0.34
+     ],
+     "want": "bowled",
+     "hold": 80
+    }
+   ]
+  },
+  "leads": [
+   null,
+   null,
+   0.34
+  ],
+  "produces": [
+   "Matt Henree: 0 runs, you 0* -> 212/2",
+   "Matt Henree: 0 runs, you 0* -> 212/2",
+   "Matt Henree: OUT b Paddy Cummerford, you 0* -> 212/3"
+  ],
+  "results": [
+   {
+    "runs": 0,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 0,
+    "name": "Matt Henree",
+    "sim": false,
+    "team": [
+     212,
+     2,
+     535
+    ],
+    "target": 0
+   },
+   {
+    "runs": 0,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 0,
+    "name": "Matt Henree",
+    "sim": false,
+    "team": [
+     212,
+     2,
+     536
+    ],
+    "target": 0
+   },
+   {
+    "runs": 0,
+    "wkt": true,
+    "kind": "bowled",
+    "how": "b Paddy Cummerford",
+    "runout": false,
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 0,
+    "name": "Matt Henree",
+    "sim": false,
+    "team": [
+     212,
+     3,
+     537
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 148,
+  "also": {},
+  "clips": [
+   "nightwatchman-last-ball-3-b1",
+   "nightwatchman-last-ball-3-b2",
+   "nightwatchman-last-ball-3-b3"
+  ]
+ },
+ {
+  "id": "nightwatchman-ball3",
+  "kind": "scene",
+  "code": "m1.L0-37",
+  "build": 553,
+  "found": "2026-12-15",
+  "spec": {
+   "id": "nightwatchman-ball3",
+   "fmt": "TEST",
+   "bat": "NZ",
+   "bowl": "AUS",
+   "country": "AUS",
+   "tod": "night",
+   "score": "212/2",
+   "overs": "89.2",
+   "inn": 1,
+   "day": 1,
+   "you": {
+    "pos": 4,
+    "runs": 0,
+    "balls": 2,
+    "skill": 3,
+    "name": "Matt Henree"
+   },
+   "partner": {
+    "pos": 3,
+    "runs": 61,
+    "balls": 143
+   },
+   "bowler": "pace",
+   "play": [
+    {
+     "swing": "drive",
+     "leads": [
+      0.3,
+      0.26,
+      0.28,
+      0.32
+     ],
+     "want": "bowled",
+     "hold": 80
+    }
+   ],
+   "thisOver": [
+    "\u2022",
+    "\u2022"
+   ]
+  },
+  "leads": [
+   0.3
+  ],
+  "produces": [
+   "Matt Henree: OUT b Paddy Cummerford, you 0* -> 212/3"
+  ],
+  "results": [
+   {
+    "runs": 0,
+    "wkt": true,
+    "kind": "bowled",
+    "how": "b Paddy Cummerford",
+    "runout": false,
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 0,
+    "name": "Matt Henree",
+    "sim": false,
+    "team": [
+     212,
+     3,
+     537
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 230,
+  "also": {},
+  "clips": [
+   "nightwatchman-ball3-b1"
+  ]
+ },
+ {
+  "id": "nightwatchman-ball2",
+  "kind": "scene",
+  "code": "m1.L0-0",
+  "build": 553,
+  "found": "2026-12-15",
+  "spec": {
+   "id": "nightwatchman-ball2",
+   "fmt": "TEST",
+   "bat": "NZ",
+   "bowl": "AUS",
+   "country": "AUS",
+   "tod": "night",
+   "score": "212/2",
+   "overs": "89.1",
+   "inn": 1,
+   "day": 1,
+   "you": {
+    "pos": 4,
+    "runs": 0,
+    "balls": 1,
+    "skill": 3,
+    "name": "Matt Henree"
+   },
+   "partner": {
+    "pos": 3,
+    "runs": 61,
+    "balls": 143
+   },
+   "bowler": "Paddy Cummerford",
+   "play": [
+    {
+     "swing": "drive",
+     "lead": null,
+     "want": "dot notout",
+     "hold": 50
+    }
+   ],
+   "thisOver": [
+    "\u2022"
+   ]
+  },
+  "leads": [
+   null
+  ],
+  "produces": [
+   "Matt Henree: 0 runs, you 0* -> 212/2"
+  ],
+  "results": [
+   {
+    "runs": 0,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 0,
+    "name": "Matt Henree",
+    "sim": false,
+    "team": [
+     212,
+     2,
+     536
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 17,
+  "also": {},
+  "clips": [
+   "nightwatchman-ball2-b1"
+  ]
+ },
+ {
+  "id": "wanderers-438-long",
+  "kind": "scene",
+  "code": "m1.L0-2",
+  "build": 553,
+  "found": "2026-12-15",
+  "spec": {
+   "id": "wanderers-438-long",
+   "fmt": "ODI",
+   "bat": "SA",
+   "bowl": "AUS",
+   "country": "SA",
+   "score": "434/9",
+   "overs": "49.4",
+   "target": 435,
+   "batNames": {
+    "7": "Mark Bowcher",
+    "11": "Makhaya Ntiny"
+   },
+   "bowlNames": {
+    "10": "Bret Leigh"
+   },
+   "you": {
+    "pos": 7,
+    "runs": 46,
+    "balls": 42,
+    "name": "Mark Bowcher"
+   },
+   "partner": {
+    "pos": 11,
+    "runs": 1,
+    "balls": 1,
+    "name": "Makhaya Ntiny"
+   },
+   "bowler": "Bret Leigh",
+   "bowlerFig": {
+    "b": 58,
+    "r": 74,
+    "w": 1
+   },
+   "play": [
+    {
+     "swing": "drive",
+     "leads": [
+      0.14,
+      0.12,
+      0.16,
+      0.13
+     ],
+     "want": "four win",
+     "hold": 150
+    }
+   ]
+  },
+  "leads": [
+   0.14
+  ],
+  "produces": [
+   "Mark Bowcher: 4 runs (boundary), you 50* -> 438/9"
+  ],
+  "results": [
+   {
+    "runs": 4,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 46,
+    "name": "Mark Bowcher",
+    "sim": false,
+    "team": [
+     438,
+     9,
+     299
+    ],
+    "target": 435
+   }
+  ],
+  "secs": 24,
+  "also": {},
+  "clips": [
+   "wanderers-438-long-b1"
+  ]
+ },
+ {
+  "id": "wanderers-438-gibbs",
+  "kind": "scene",
+  "code": "m1.L0-0",
+  "build": 553,
+  "found": "2026-12-15",
+  "spec": {
+   "id": "wanderers-438-gibbs",
+   "fmt": "ODI",
+   "bat": "SA",
+   "bowl": "AUS",
+   "country": "SA",
+   "score": "281/2",
+   "overs": "30.1",
+   "target": 435,
+   "batNames": {
+    "2": "Herschelle Gibbz",
+    "3": "AB de Villyers"
+   },
+   "bowlNames": {},
+   "you": {
+    "pos": 2,
+    "runs": 169,
+    "balls": 110,
+    "name": "Herschelle Gibbz"
+   },
+   "partner": {
+    "pos": 3,
+    "runs": 14,
+    "balls": 20
+   },
+   "bowler": "pace",
+   "play": [
+    {
+     "swing": "loft",
+     "leads": [
+      0.12,
+      0.14,
+      0.13,
+      0.11
+     ],
+     "want": "six",
+     "hold": 45
+    }
+   ]
+  },
+  "leads": [
+   0.14
+  ],
+  "produces": [
+   "Herschelle Gibbz: 6 runs (boundary), you 175* -> 287/2"
+  ],
+  "results": [
+   {
+    "runs": 6,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 169,
+    "name": "Herschelle Gibbz",
+    "sim": false,
+    "team": [
+     287,
+     2,
+     182
+    ],
+    "target": 435
+   }
+  ],
+  "secs": 12,
+  "also": {},
+  "clips": [
+   "wanderers-438-gibbs-b1"
+  ]
+ },
+ {
+  "id": "green-zone",
+  "kind": "scene",
+  "code": "m1.L0-26",
+  "build": 553,
+  "found": "2026-12-15",
+  "spec": {
+   "id": "green-zone",
+   "fmt": "T20",
+   "bat": "ENG",
+   "bowl": "PAK",
+   "score": "0/0",
+   "overs": "0.0",
+   "you": {
+    "pos": 1,
+    "runs": 0,
+    "balls": 0
+   },
+   "partner": {
+    "runs": 0,
+    "balls": 0
+   },
+   "bowler": "pace",
+   "thisOver": [],
+   "play": [
+    {
+     "swing": "loft",
+     "leads": [
+      0.12,
+      0.14,
+      0.13
+     ],
+     "want": "six",
+     "hold": 60,
+     "also": [
+      {
+       "swing": "loft",
+       "lead": 0.3,
+       "want": "bowled"
+      },
+      {
+       "swing": "loft",
+       "lead": 0.04,
+       "want": "any"
+      }
+     ]
+    }
+   ]
+  },
+  "leads": [
+   0.12
+  ],
+  "produces": [
+   "Zeke Crawford: 6 runs (boundary), you 6* -> 6/0",
+   "ball 1 also: Zeke Crawford: OUT b Shahzain Afreedi, you 0* -> 0/1 / Zeke Crawford: 0 runs, you 0* -> 0/0"
+  ],
+  "results": [
+   {
+    "runs": 6,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 0,
+    "name": "Zeke Crawford",
+    "sim": false,
+    "team": [
+     6,
+     0,
+     1
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 153,
+  "also": {
+   "0": [
+    {
+     "runs": 0,
+     "wkt": true,
+     "kind": "bowled",
+     "how": "b Shahzain Afreedi",
+     "runout": false,
+     "boundary": false,
+     "wide": false,
+     "noball": false,
+     "edge": false,
+     "free": false,
+     "you": true,
+     "r0": 0,
+     "name": "Zeke Crawford",
+     "sim": false,
+     "team": [
+      0,
+      1,
+      1
+     ],
+     "target": 0
+    },
+    {
+     "runs": 0,
+     "wkt": false,
+     "kind": "",
+     "how": "",
+     "runout": false,
+     "boundary": false,
+     "wide": false,
+     "noball": false,
+     "edge": false,
+     "free": false,
+     "you": true,
+     "r0": 0,
+     "name": "Zeke Crawford",
+     "sim": false,
+     "team": [
+      0,
+      0,
+      1
+     ],
+     "target": 0
+    }
+   ]
+  },
+  "clips": [
+   "green-zone-b1",
+   "green-zone-b1-also1",
+   "green-zone-b1-also2"
+  ]
+ },
+ {
+  "id": "wc11-dhoni-six",
+  "kind": "scene",
+  "code": "m1.L0-0",
+  "build": 559,
+  "found": "2026-12-16",
+  "spec": {
+   "fmt": "ODI",
+   "bat": "IND",
+   "bowl": "SL",
+   "batNames": {
+    "1": "Virender Sewagg",
+    "2": "Sachin Tendulker",
+    "3": "Gautam Gambheer",
+    "4": "Virat Kohly",
+    "5": "MS Dhonee",
+    "6": "Yuvraj Singhh",
+    "7": "Suresh Rayna",
+    "8": "Harbhajan Singhh",
+    "9": "Zaheer Kahn",
+    "10": "Munaf Patell",
+    "11": "Sreesanthh"
+   },
+   "bowlNames": {
+    "1": "Upul Tharangah",
+    "2": "Tillakaratne Dilshen",
+    "3": "Kumar Sangakkarra",
+    "4": "Mahela Jayawardenah",
+    "5": "Thilan Samaraweerah",
+    "6": "Chamara Kapugederah",
+    "7": "Suraj Randeev",
+    "8": "Thisara Pereira",
+    "9": "Lasith Malingah",
+    "10": "Nuwan Kulasekra",
+    "11": "Muttiah Muralitharun"
+   },
+   "target": 275,
+   "tod": "night",
+   "country": "IND",
+   "id": "wc11-dhoni-six",
+   "score": "271/4",
+   "overs": "48.1",
+   "you": {
+    "pos": 5,
+    "runs": 85,
+    "balls": 78
+   },
+   "partner": {
+    "pos": 6,
+    "runs": 21,
+    "balls": 24
+   },
+   "bowler": "Suraj Randeev",
+   "bowlerFig": {
+    "b": 49,
+    "r": 58,
+    "w": 0
+   },
+   "thisOver": [
+    "1"
+   ],
+   "play": [
+    {
+     "swing": "loft",
+     "leads": [
+      0.12,
+      0.14,
+      0.13
+     ],
+     "want": "six win",
+     "hold": 110
+    }
+   ]
+  },
+  "leads": [
+   0.14
+  ],
+  "produces": [
+   "MS Dhonee: 6 runs (boundary), you 91* -> 277/4"
+  ],
+  "results": [
+   {
+    "runs": 6,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 85,
+    "name": "MS Dhonee",
+    "sim": false,
+    "team": [
+     277,
+     4,
+     290
+    ],
+    "target": 275
+   }
+  ],
+  "secs": 16,
+  "also": {},
+  "clips": [
+   "wc11-dhoni-six-b1"
+  ]
+ },
+ {
+  "id": "no11-six-then-bowled",
+  "kind": "scene",
+  "code": "m1.L0-3.L1-8",
+  "build": 559,
+  "found": "2026-12-16",
+  "spec": {
+   "id": "no11-six-then-bowled",
+   "fmt": "TEST",
+   "bat": "ENG",
+   "bowl": "SA",
+   "inn": 1,
+   "day": 2,
+   "country": "SA",
+   "batNames": {
+    "1": "Zak Crawly",
+    "2": "Ben Duckit",
+    "3": "Jacob Bethel",
+    "4": "Joe Roote",
+    "5": "Harry Brooke",
+    "6": "Ben Stoaks",
+    "7": "Jamie Smithe",
+    "8": "Gus Atkinsun",
+    "9": "Brydon Cars",
+    "10": "Jofra Archar",
+    "11": "Josh Tung"
+   },
+   "bowlNames": {
+    "1": "Aiden Markrem",
+    "2": "Ryan Rickeltun",
+    "3": "Tony de Zorzee",
+    "4": "Temba Bavumah",
+    "5": "David Bedinghem",
+    "6": "Kyle Verreyn",
+    "7": "Wiaan Muldar",
+    "8": "Marco Jansin",
+    "9": "Keshav Maharaje",
+    "10": "Kagiso Rabadah",
+    "11": "Anrich Nortjee"
+   },
+   "score": "312/9",
+   "overs": "88.1",
+   "target": 0,
+   "you": {
+    "pos": 11,
+    "runs": 0,
+    "balls": 3,
+    "skill": 6
+   },
+   "partner": {
+    "pos": 7,
+    "runs": 61,
+    "balls": 97
+   },
+   "bowler": "pace",
+   "play": [
+    {
+     "swing": "loft",
+     "leads": [
+      0.14,
+      0.12,
+      0.16,
+      0.13
+     ],
+     "want": "six",
+     "hold": 60
+    },
+    {
+     "swing": "loft",
+     "leads": [
+      0.3,
+      0.26,
+      0.34,
+      0.22
+     ],
+     "want": "bowled",
+     "hold": 90
+    }
+   ]
+  },
+  "leads": [
+   0.14,
+   0.3
+  ],
+  "produces": [
+   "Josh Tung: 6 runs (boundary), you 6* -> 318/9",
+   "Josh Tung: OUT b Wiaan Muldar, you 6* -> 318/10"
+  ],
+  "results": [
+   {
+    "runs": 6,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 0,
+    "name": "Josh Tung",
+    "sim": false,
+    "team": [
+     318,
+     9,
+     530
+    ],
+    "target": 0
+   },
+   {
+    "runs": 0,
+    "wkt": true,
+    "kind": "bowled",
+    "how": "b Wiaan Muldar",
+    "runout": false,
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 6,
+    "name": "Josh Tung",
+    "sim": false,
+    "team": [
+     318,
+     10,
+     531
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 118,
+  "also": {},
+  "clips": [
+   "no11-six-then-bowled-b1",
+   "no11-six-then-bowled-b2"
+  ]
+ },
+ {
+  "id": "wc11-gambhir-97",
+  "kind": "scene",
+  "code": "m1.L0-4",
+  "build": 559,
+  "found": "2026-12-16",
+  "spec": {
+   "fmt": "ODI",
+   "bat": "IND",
+   "bowl": "SL",
+   "batNames": {
+    "1": "Virender Sewagg",
+    "2": "Sachin Tendulker",
+    "3": "Gautam Gambheer",
+    "4": "Virat Kohly",
+    "5": "MS Dhonee",
+    "6": "Yuvraj Singhh",
+    "7": "Suresh Rayna",
+    "8": "Harbhajan Singhh",
+    "9": "Zaheer Kahn",
+    "10": "Munaf Patell",
+    "11": "Sreesanthh"
+   },
+   "bowlNames": {
+    "1": "Upul Tharangah",
+    "2": "Tillakaratne Dilshen",
+    "3": "Kumar Sangakkarra",
+    "4": "Mahela Jayawardenah",
+    "5": "Thilan Samaraweerah",
+    "6": "Chamara Kapugederah",
+    "7": "Nuwan Kulasekra",
+    "8": "Suraj Randeev",
+    "9": "Lasith Malingah",
+    "10": "Thisara Pereira",
+    "11": "Muttiah Muralitharun"
+   },
+   "target": 275,
+   "tod": "night",
+   "country": "IND",
+   "id": "wc11-gambhir-97",
+   "score": "223/3",
+   "overs": "41.1",
+   "you": {
+    "pos": 3,
+    "runs": 97,
+    "balls": 121,
+    "hand": "L"
+   },
+   "partner": {
+    "pos": 5,
+    "runs": 50,
+    "balls": 51
+   },
+   "bowler": "Suraj Randeev",
+   "bowlerFig": {
+    "b": 49,
+    "r": 45,
+    "w": 1
+   },
+   "thisOver": [
+    "1"
+   ],
+   "play": [
+    {
+     "swing": "loft",
+     "leads": [
+      0.3,
+      0.26,
+      0.34,
+      0.22
+     ],
+     "want": "bowled",
+     "hold": 80
+    }
+   ]
+  },
+  "leads": [
+   0.3
+  ],
+  "produces": [
+   "Gautam Gambheer: OUT b Thisara Pereira, you 97* -> 223/4"
+  ],
+  "results": [
+   {
+    "runs": 0,
+    "wkt": true,
+    "kind": "bowled",
+    "how": "b Thisara Pereira",
+    "runout": false,
+    "shot": "",
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 97,
+    "name": "Gautam Gambheer",
+    "sim": false,
+    "team": [
+     223,
+     4,
+     248
+    ],
+    "target": 275
+   }
+  ],
+  "secs": 32,
+  "also": {},
+  "clips": [
+   "wc11-gambhir-97-b1"
+  ]
+ },
+ {
+  "id": "wc11-dhoni-six-on",
+  "kind": "scene",
+  "code": "m2.L0-20",
+  "build": 559,
+  "found": "2026-12-16",
+  "spec": {
+   "fmt": "ODI",
+   "bat": "IND",
+   "bowl": "SL",
+   "batNames": {
+    "1": "Virender Sewagg",
+    "2": "Sachin Tendulker",
+    "3": "Gautam Gambheer",
+    "4": "Virat Kohly",
+    "5": "MS Dhonee",
+    "6": "Yuvraj Singhh",
+    "7": "Suresh Rayna",
+    "8": "Harbhajan Singhh",
+    "9": "Zaheer Kahn",
+    "10": "Munaf Patell",
+    "11": "Sreesanthh"
+   },
+   "bowlNames": {
+    "1": "Upul Tharangah",
+    "2": "Tillakaratne Dilshen",
+    "3": "Kumar Sangakkarra",
+    "4": "Mahela Jayawardenah",
+    "5": "Thilan Samaraweerah",
+    "6": "Chamara Kapugederah",
+    "7": "Suraj Randeev",
+    "8": "Thisara Pereira",
+    "9": "Nuwan Kulasekra",
+    "10": "Lasith Malingah",
+    "11": "Muttiah Muralitharun"
+   },
+   "target": 275,
+   "tod": "night",
+   "country": "IND",
+   "id": "wc11-dhoni-six-on",
+   "score": "271/4",
+   "overs": "48.1",
+   "you": {
+    "pos": 5,
+    "runs": 85,
+    "balls": 78
+   },
+   "partner": {
+    "pos": 6,
+    "runs": 21,
+    "balls": 24
+   },
+   "bowler": "Suraj Randeev",
+   "bowlerFig": {
+    "b": 49,
+    "r": 58,
+    "w": 0
+   },
+   "thisOver": [
+    "1"
+   ],
+   "play": [
+    {
+     "swing": "loft",
+     "leads": [
+      0.16,
+      0.18,
+      0.2,
+      0.14
+     ],
+     "want": "six win legal shot:lofted_on-drive",
+     "hold": 110
+    }
+   ],
+   "base": 2
+  },
+  "leads": [
+   0.16
+  ],
+  "produces": [
+   "MS Dhonee: 6 runs (boundary), you 91* -> 277/4"
+  ],
+  "results": [
+   {
+    "runs": 6,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "shot": "Lofted on-drive",
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 85,
+    "name": "MS Dhonee",
+    "sim": false,
+    "team": [
+     277,
+     4,
+     290
+    ],
+    "target": 275
+   }
+  ],
+  "secs": 109,
+  "also": {},
+  "clips": [
+   "wc11-dhoni-six-on-b1"
+  ]
+ },
+ {
+  "id": "wan99-atherton",
+  "kind": "scene",
+  "code": "m1.L0-1",
+  "build": 567,
+  "found": "2026-12-17",
+  "spec": {
+   "fmt": "TEST",
+   "bat": "ENG",
+   "bowl": "SA",
+   "inn": 1,
+   "day": 1,
+   "country": "SA",
+   "batNames": {
+    "1": "Mark Butchar",
+    "2": "Michael Athertun",
+    "3": "Nasser Hussane",
+    "4": "Michael Vaughn",
+    "5": "Alec Stewert",
+    "6": "Chris Addams",
+    "7": "Andrew Flintof",
+    "8": "Gavin Hamiltun",
+    "9": "Andy Caddik",
+    "10": "Darren Gouch",
+    "11": "Alan Mullaly"
+   },
+   "bowlNames": {
+    "1": "Gary Kirstin",
+    "2": "Herschelle Gibbz",
+    "3": "Jacques Kalliss",
+    "4": "Daryll Cullinun",
+    "5": "Jonty Rhodez",
+    "6": "Mark Bowcher",
+    "7": "Lance Kluzener",
+    "8": "Shaun Pollok",
+    "9": "Paul Addams",
+    "10": "Allan Donuld",
+    "11": "Hansie Cronjay"
+   },
+   "target": 0,
+   "bowler": "Allan Donuld",
+   "extras": 1,
+   "id": "wan99-atherton",
+   "score": "1/0",
+   "overs": "0.5",
+   "thisOver": [
+    "\u2022",
+    "\u2022",
+    "\u2022",
+    "1",
+    "\u2022"
+   ],
+   "bowlerFig": {
+    "b": 5,
+    "r": 0,
+    "w": 0
+   },
+   "you": {
+    "pos": 2,
+    "runs": 0,
+    "balls": 1,
+    "f": 0,
+    "skill": 4
+   },
+   "partner": {
+    "pos": 1,
+    "runs": 0,
+    "balls": 4,
+    "f": 0
+   },
+   "play": [
+    {
+     "swing": "drive",
+     "leads": [
+      0.3,
+      0.26,
+      0.34,
+      0.22
+     ],
+     "want": "bowled legal",
+     "hold": 80
+    }
+   ]
+  },
+  "leads": [
+   0.34
+  ],
+  "produces": [
+   "Michael Athertun: OUT b Allan Donuld, you 0* -> 1/1"
+  ],
+  "results": [
+   {
+    "runs": 0,
+    "wkt": true,
+    "kind": "bowled",
+    "how": "b Allan Donuld",
+    "runout": false,
+    "shot": "",
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 0,
+    "name": "Michael Athertun",
+    "sim": false,
+    "team": [
+     1,
+     1,
+     6
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 23,
+  "also": {},
+  "clips": [
+   "wan99-atherton-b1"
+  ]
+ },
+ {
+  "id": "wan99-stewart",
+  "kind": "scene",
+  "code": "m1.L0-0",
+  "build": 567,
+  "found": "2026-12-17",
+  "spec": {
+   "fmt": "TEST",
+   "bat": "ENG",
+   "bowl": "SA",
+   "inn": 1,
+   "day": 1,
+   "country": "SA",
+   "batNames": {
+    "1": "Mark Butchar",
+    "2": "Michael Athertun",
+    "3": "Nasser Hussane",
+    "4": "Michael Vaughn",
+    "5": "Alec Stewert",
+    "6": "Chris Addams",
+    "7": "Andrew Flintof",
+    "8": "Gavin Hamiltun",
+    "9": "Andy Caddik",
+    "10": "Darren Gouch",
+    "11": "Alan Mullaly"
+   },
+   "bowlNames": {
+    "1": "Gary Kirstin",
+    "2": "Herschelle Gibbz",
+    "3": "Jacques Kalliss",
+    "4": "Daryll Cullinun",
+    "5": "Jonty Rhodez",
+    "6": "Mark Bowcher",
+    "7": "Lance Kluzener",
+    "8": "Shaun Pollok",
+    "9": "Paul Addams",
+    "10": "Allan Donuld",
+    "11": "Hansie Cronjay"
+   },
+   "target": 0,
+   "bowler": "Allan Donuld",
+   "extras": 1,
+   "id": "wan99-stewart",
+   "score": "2/3",
+   "overs": "2.4",
+   "thisOver": [
+    "\u2022",
+    "\u2022",
+    "\u2022",
+    "W"
+   ],
+   "bowlerFig": {
+    "b": 10,
+    "r": 0,
+    "w": 2
+   },
+   "you": {
+    "pos": 5,
+    "runs": 0,
+    "balls": 0,
+    "f": 0,
+    "skill": 4
+   },
+   "partner": {
+    "pos": 4,
+    "runs": 0,
+    "balls": 0,
+    "f": 0
+   },
+   "play": [
+    {
+     "swing": "drive",
+     "leads": [
+      0.3,
+      0.04,
+      0.34,
+      0.02
+     ],
+     "want": "bowled legal",
+     "hold": 110
+    }
+   ],
+   "base": 1
+  },
+  "leads": [
+   0.3
+  ],
+  "produces": [
+   "Alec Stewert: OUT b Allan Donuld, you 0* -> 2/4"
+  ],
+  "results": [
+   {
+    "runs": 0,
+    "wkt": true,
+    "kind": "bowled",
+    "how": "b Allan Donuld",
+    "runout": false,
+    "shot": "",
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 0,
+    "name": "Alec Stewert",
+    "sim": false,
+    "team": [
+     2,
+     4,
+     17
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 12,
+  "also": {},
+  "clips": [
+   "wan99-stewart-b1"
+  ]
+ },
+ {
+  "id": "wan99-butcher",
+  "kind": "scene",
+  "code": "m1.L0-17",
+  "build": 567,
+  "found": "2026-12-17",
+  "spec": {
+   "fmt": "TEST",
+   "bat": "ENG",
+   "bowl": "SA",
+   "inn": 1,
+   "day": 1,
+   "country": "SA",
+   "batNames": {
+    "1": "Mark Butchar",
+    "2": "Michael Athertun",
+    "3": "Nasser Hussane",
+    "4": "Michael Vaughn",
+    "5": "Alec Stewert",
+    "6": "Chris Addams",
+    "7": "Andrew Flintof",
+    "8": "Gavin Hamiltun",
+    "9": "Andy Caddik",
+    "10": "Darren Gouch",
+    "11": "Alan Mullaly"
+   },
+   "bowlNames": {
+    "1": "Gary Kirstin",
+    "2": "Herschelle Gibbz",
+    "3": "Jacques Kalliss",
+    "4": "Daryll Cullinun",
+    "5": "Jonty Rhodez",
+    "6": "Mark Bowcher",
+    "7": "Lance Kluzener",
+    "8": "Shaun Pollok",
+    "9": "Paul Addams",
+    "10": "Allan Donuld",
+    "11": "Hansie Cronjay"
+   },
+   "target": 0,
+   "bowler": "Allan Donuld",
+   "extras": 1,
+   "id": "wan99-butcher",
+   "score": "2/2",
+   "overs": "2.3",
+   "thisOver": [
+    "\u2022",
+    "\u2022",
+    "\u2022"
+   ],
+   "bowlerFig": {
+    "b": 9,
+    "r": 0,
+    "w": 1
+   },
+   "you": {
+    "pos": 1,
+    "runs": 1,
+    "balls": 10,
+    "f": 0,
+    "hand": "L",
+    "skill": 4
+   },
+   "partner": {
+    "pos": 4,
+    "runs": 0,
+    "balls": 0,
+    "f": 0
+   },
+   "play": [
+    {
+     "swing": "drive",
+     "leads": [
+      0.1,
+      0.08,
+      0.16,
+      0.05
+     ],
+     "want": "caught legal",
+     "hold": 80
+    }
+   ],
+   "base": 1
+  },
+  "leads": [
+   0.1
+  ],
+  "produces": [
+   "Mark Butchar: OUT c Short leg b Allan Donuld, you 1* -> 2/3"
+  ],
+  "results": [
+   {
+    "runs": 0,
+    "wkt": true,
+    "kind": "caught",
+    "how": "c Short leg b Allan Donuld",
+    "runout": false,
+    "shot": "Pull shot",
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 1,
+    "name": "Mark Butchar",
+    "sim": false,
+    "team": [
+     2,
+     3,
+     16
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 104,
+  "also": {},
+  "clips": [
+   "wan99-butcher-b1"
+  ]
+ },
+ {
+  "id": "blr-rohit-100",
+  "kind": "scene",
+  "code": "m1.L0-0",
+  "build": 567,
+  "found": "2026-12-17",
+  "spec": {
+   "id": "blr-rohit-100",
+   "fmt": "ODI",
+   "bat": "IND",
+   "bowl": "SL",
+   "batNames": {
+    "1": "Rohit Sharmah",
+    "2": "Shubman Gil",
+    "3": "Virat Kohly",
+    "4": "Ishan Kishen",
+    "5": "KL Rahull",
+    "6": "Nitish Reddi",
+    "7": "Axar Patell",
+    "8": "Washington Sundur",
+    "9": "Kuldeep Yadev",
+    "10": "Jasprit Bumra",
+    "11": "Arshdeep Singhh"
+   },
+   "bowlNames": {
+    "1": "Pathum Nisunka",
+    "2": "Kusal Mendiss",
+    "3": "Pavan Rathnayak",
+    "4": "Janith Liyanaje",
+    "5": "Charith Asalunka",
+    "6": "Dasun Shanakka",
+    "7": "Wanindu Hasarunga",
+    "8": "Dunith Wellalaje",
+    "9": "Dilshan Madushanker",
+    "10": "Asitha Fernandoh",
+    "11": "Dushmantha Chamira"
+   },
+   "country": "IND",
+   "tod": "day",
+   "score": "152/1",
+   "overs": "20.5",
+   "target": 0,
+   "you": {
+    "pos": 1,
+    "runs": 96,
+    "balls": 71,
+    "f": 10,
+    "s": 5,
+    "hand": "R"
+   },
+   "partner": {
+    "pos": 3,
+    "runs": 1,
+    "balls": 3
+   },
+   "bowler": "Dilshan Madushanker",
+   "play": [
+    {
+     "swing": "loft",
+     "leads": [
+      0.13,
+      0.16,
+      0.14
+     ],
+     "want": "four reach:100 legal",
+     "hold": 90
+    }
+   ],
+   "base": 1,
+   "hud": {
+    "hit": false
+   }
+  },
+  "leads": [
+   0.13
+  ],
+  "produces": [
+   "Rohit Sharmah: 4 runs (boundary), you 100* -> 156/1"
+  ],
+  "results": [
+   {
+    "runs": 4,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "shot": "Slash over point",
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 96,
+    "name": "Rohit Sharmah",
+    "sim": false,
+    "team": [
+     156,
+     1,
+     126
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 15,
+  "also": {},
+  "clips": [
+   "blr-rohit-100-b1"
+  ]
+ },
+ {
+  "id": "blr-rohit-150",
+  "kind": "scene",
+  "code": "m3.L0-1",
+  "build": 567,
+  "found": "2026-12-17",
+  "spec": {
+   "id": "blr-rohit-150",
+   "fmt": "ODI",
+   "bat": "IND",
+   "bowl": "SL",
+   "batNames": {
+    "1": "Rohit Sharmah",
+    "2": "Shubman Gil",
+    "3": "Virat Kohly",
+    "4": "Ishan Kishen",
+    "5": "KL Rahull",
+    "6": "Nitish Reddi",
+    "7": "Axar Patell",
+    "8": "Washington Sundur",
+    "9": "Kuldeep Yadev",
+    "10": "Jasprit Bumra",
+    "11": "Arshdeep Singhh"
+   },
+   "bowlNames": {
+    "1": "Pathum Nisunka",
+    "2": "Kusal Mendiss",
+    "3": "Pavan Rathnayak",
+    "4": "Janith Liyanaje",
+    "5": "Charith Asalunka",
+    "6": "Dasun Shanakka",
+    "7": "Wanindu Hasarunga",
+    "8": "Dunith Wellalaje",
+    "9": "Dilshan Madushanker",
+    "10": "Asitha Fernandoh",
+    "11": "Dushmantha Chamira"
+   },
+   "country": "IND",
+   "tod": "day",
+   "score": "242/2",
+   "overs": "31.3",
+   "target": 0,
+   "you": {
+    "pos": 1,
+    "runs": 144,
+    "balls": 106,
+    "f": 16,
+    "s": 7,
+    "hand": "R"
+   },
+   "partner": {
+    "pos": 4,
+    "runs": 24,
+    "balls": 19
+   },
+   "bowler": "Dilshan Madushanker",
+   "play": [
+    {
+     "swing": "loft",
+     "leads": [
+      0.16,
+      0.14,
+      0.13
+     ],
+     "want": "six reach:150 legal",
+     "hold": 170
+    }
+   ],
+   "base": 3,
+   "hud": {
+    "hit": false
+   }
+  },
+  "leads": [
+   0.14
+  ],
+  "produces": [
+   "Rohit Sharmah: 6 runs (boundary), you 150* -> 248/2"
+  ],
+  "results": [
+   {
+    "runs": 6,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "shot": "Lofted cover drive",
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 144,
+    "name": "Rohit Sharmah",
+    "sim": false,
+    "team": [
+     248,
+     2,
+     190
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 21,
+  "also": {},
+  "clips": [
+   "blr-rohit-150-b1"
+  ]
+ },
+ {
+  "id": "sharjah86-six",
+  "kind": "scene",
+  "code": "m1.L0-33",
+  "build": 576,
+  "found": "2026-12-18",
+  "spec": {
+   "fmt": "ODI",
+   "bat": "PAK",
+   "bowl": "IND",
+   "country": "PAK",
+   "tod": "day",
+   "batNames": {
+    "1": "Mudassar Nazzar",
+    "2": "Mohsin Khann",
+    "3": "Rameez Rajah",
+    "4": "Javed Miandaad",
+    "5": "Saleem Malick",
+    "6": "Abdul Qadeer",
+    "7": "Imran Khann",
+    "8": "Manzoor Elahee",
+    "9": "Wasim Akrum",
+    "10": "Zulqarnayn",
+    "11": "Tauseef Ahmid"
+   },
+   "bowlNames": {
+    "1": "Kris Srikkant",
+    "2": "Sunil Gavaskur",
+    "3": "Dilip Vengsarker",
+    "4": "Kirti Azaad",
+    "5": "Mohd Azharudeen",
+    "6": "Ravi Shastree",
+    "7": "Chandu Pandat",
+    "8": "Kapil Dayv",
+    "9": "Madan Laal",
+    "10": "Chetan Sharmah",
+    "11": "Maninder Sing"
+   },
+   "target": 246,
+   "bowler": "Chetan Sharmah",
+   "id": "sharjah86-six",
+   "score": "242/9",
+   "overs": "49.5",
+   "thisOver": [
+    "W",
+    "4",
+    "1",
+    "W",
+    "1"
+   ],
+   "bowlerFig": {
+    "b": 53,
+    "r": 45,
+    "w": 3
+   },
+   "you": {
+    "pos": 4,
+    "runs": 110,
+    "balls": 113,
+    "f": 3,
+    "s": 2,
+    "hand": "R"
+   },
+   "partner": {
+    "pos": 11,
+    "runs": 1,
+    "balls": 1
+   },
+   "play": [
+    {
+     "swing": "loft",
+     "leads": [
+      0.14,
+      0.17,
+      0.2
+     ],
+     "want": "six legal win shot:lofted_on-drive|hook,_in_the_air",
+     "hold": 110
+    }
+   ],
+   "base": 1
+  },
+  "leads": [
+   0.14
+  ],
+  "results": [
+   {
+    "runs": 6,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "shot": "Hook, in the air",
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 110,
+    "name": "Javed Miandaad",
+    "sim": false,
+    "team": [
+     248,
+     9,
+     300
+    ],
+    "target": 246
+   }
+  ],
+  "produces": [
+   "Javed Miandaad: 6 runs (boundary) [Hook, in the air], you 116* -> 248/9"
+  ],
+  "clips": [
+   "sharjah86-six-b1"
+  ]
+ },
+ {
+  "id": "sharjah86-four",
+  "kind": "scene",
+  "code": "m1.L0-53",
+  "build": 576,
+  "found": "2026-12-18",
+  "spec": {
+   "fmt": "ODI",
+   "bat": "PAK",
+   "bowl": "IND",
+   "country": "PAK",
+   "tod": "day",
+   "batNames": {
+    "1": "Mudassar Nazzar",
+    "2": "Mohsin Khann",
+    "3": "Rameez Rajah",
+    "4": "Javed Miandaad",
+    "5": "Saleem Malick",
+    "6": "Abdul Qadeer",
+    "7": "Imran Khann",
+    "8": "Manzoor Elahee",
+    "9": "Wasim Akrum",
+    "10": "Zulqarnayn",
+    "11": "Tauseef Ahmid"
+   },
+   "bowlNames": {
+    "1": "Kris Srikkant",
+    "2": "Sunil Gavaskur",
+    "3": "Dilip Vengsarker",
+    "4": "Kirti Azaad",
+    "5": "Mohd Azharudeen",
+    "6": "Ravi Shastree",
+    "7": "Chandu Pandat",
+    "8": "Kapil Dayv",
+    "9": "Madan Laal",
+    "10": "Chetan Sharmah",
+    "11": "Maninder Sing"
+   },
+   "target": 246,
+   "bowler": "Chetan Sharmah",
+   "id": "sharjah86-four",
+   "score": "236/8",
+   "overs": "49.1",
+   "thisOver": [
+    "W"
+   ],
+   "bowlerFig": {
+    "b": 49,
+    "r": 39,
+    "w": 2
+   },
+   "you": {
+    "pos": 4,
+    "runs": 105,
+    "balls": 111,
+    "f": 2,
+    "s": 2,
+    "hand": "R"
+   },
+   "partner": {
+    "pos": 10,
+    "runs": 0,
+    "balls": 0
+   },
+   "play": [
+    {
+     "swing": "loft",
+     "leads": [
+      0.17
+     ],
+     "want": "four legal noedge shot:lofted_straight_drive|lofted_on-drive",
+     "hold": 60
+    }
+   ],
+   "base": 1
+  },
+  "leads": [
+   0.17
+  ],
+  "results": [
+   {
+    "runs": 4,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "shot": "Lofted straight drive",
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 105,
+    "name": "Javed Miandaad",
+    "sim": false,
+    "team": [
+     240,
+     8,
+     296
+    ],
+    "target": 246
+   }
+  ],
+  "produces": [
+   "Javed Miandaad: 4 runs (boundary) [Lofted straight drive], you 109* -> 240/8"
+  ],
+  "clips": [
+   "sharjah86-four-b1"
+  ]
+ },
+ {
+  "id": "adl-ravindra-49b",
+  "kind": "scene",
+  "code": "m1.L0-30",
+  "build": 576,
+  "found": "2026-12-18",
+  "spec": {
+   "id": "adl-ravindra-49b",
+   "fmt": "TEST",
+   "bat": "NZ",
+   "bowl": "AUS",
+   "inn": 1,
+   "day": 1,
+   "country": "AUS",
+   "tod": "day",
+   "batNames": {
+    "1": "Tom Lathum",
+    "2": "Devon Conwey",
+    "3": "Henry Nicolls",
+    "4": "Rachin Ravindraa",
+    "5": "Daryl Mitchel",
+    "6": "Tom Blundel",
+    "7": "Glenn Philips",
+    "8": "Mitch Santna",
+    "9": "Matt Henree",
+    "10": "Will O'Rourk",
+    "11": "Ajaz Patell"
+   },
+   "bowlNames": {
+    "1": "Matt Renshore",
+    "2": "Jake Weatherall",
+    "3": "Jack Claytun",
+    "4": "Steve Smyth",
+    "5": "Travis Heed",
+    "6": "Cam Grean",
+    "7": "Alex Carree",
+    "8": "Michael Neeser",
+    "9": "Mitch Starke",
+    "10": "Mitch Swepsun",
+    "11": "Scott Boulund"
+   },
+   "score": "234/3",
+   "overs": "76.3",
+   "target": 0,
+   "thisOver": [
+    "\u2022",
+    "1",
+    "\u2022"
+   ],
+   "you": {
+    "pos": 4,
+    "runs": 49,
+    "balls": 62,
+    "f": 5,
+    "s": 1,
+    "hand": "L",
+    "skill": 7
+   },
+   "partner": {
+    "pos": 5,
+    "runs": 19,
+    "balls": 58
+   },
+   "bowler": "Mitch Swepsun",
+   "bowlerFig": {
+    "b": 81,
+    "r": 52,
+    "w": 0
+   },
+   "play": [
+    {
+     "swing": "loft",
+     "leads": [
+      0.2,
+      0.2
+     ],
+     "want": "caught noedge legal at:deep_mid|deep_sq|long-on",
+     "hold": 110
+    }
+   ],
+   "base": 1
+  },
+  "leads": [
+   0.16
+  ],
+  "results": [
+   {
+    "runs": 0,
+    "wkt": true,
+    "kind": "caught",
+    "how": "c Deep mid-wicket b Mitch Swepsun",
+    "runout": false,
+    "shot": "Lofted on-drive",
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 49,
+    "name": "Rachin Ravindraa",
+    "sim": false,
+    "team": [
+     234,
+     4,
+     460
+    ],
+    "target": 0
+   }
+  ],
+  "produces": [
+   "Rachin Ravindraa: OUT c Deep mid-wicket b Mitch Swepsun [Lofted on-drive], you 49* -> 234/4"
+  ],
+  "clips": [
+   "adl-ravindra-49b-b1"
+  ]
+ },
+ {
+  "id": "wan26-root",
+  "kind": "scene",
+  "code": "m1.L0-40",
+  "build": 576,
+  "found": "2026-12-18",
+  "spec": {
+   "fmt": "TEST",
+   "bat": "ENG",
+   "bowl": "SA",
+   "inn": 1,
+   "day": 1,
+   "country": "SA",
+   "tod": "day",
+   "batNames": {
+    "1": "Ben Duckitt",
+    "2": "Emilio Gaye",
+    "3": "Asa Tryb",
+    "4": "Joe Roote",
+    "5": "Harry Brooke",
+    "6": "Dan Lawrense",
+    "7": "Jordan Cocks",
+    "8": "Gus Atkinsun",
+    "9": "Jofra Archar",
+    "10": "Ollie Robinsun",
+    "11": "Sonny Bayker"
+   },
+   "bowlNames": {
+    "1": "Aiden Markrem",
+    "2": "Tony de Zorzee",
+    "3": "Zubayr Hamzah",
+    "4": "Temba Bavumah",
+    "5": "David Bedinghem",
+    "6": "Ryan Rickeltun",
+    "7": "Wiaan Muldar",
+    "8": "Marco Jansin",
+    "9": "Simon Harmar",
+    "10": "Kagiso Rabadah",
+    "11": "Anrich Nortjee"
+   },
+   "target": 0,
+   "bowler": "Anrich Nortjee",
+   "base": 1,
+   "id": "wan26-root",
+   "score": "244/2",
+   "overs": "57.0",
+   "extras": 4,
+   "thisOver": [],
+   "bowlerFig": {
+    "b": 84,
+    "r": 55,
+    "w": 1
+   },
+   "you": {
+    "pos": 4,
+    "runs": 19,
+    "balls": 43
+   },
+   "partner": {
+    "pos": 3,
+    "runs": 46,
+    "balls": 84
+   },
+   "play": [
+    {
+     "swing": "drive",
+     "leads": [
+      0.2,
+      0.24,
+      0.06,
+      0.04
+     ],
+     "want": "caught edge legal",
+     "hold": 80
+    }
+   ]
+  },
+  "leads": [
+   0.06
+  ],
+  "produces": [
+   "Joe Roote: OUT c Gully b Anrich Nortjee edge [Outside edge], you 19* -> 244/3"
+  ],
+  "results": [
+   {
+    "runs": 0,
+    "wkt": true,
+    "kind": "caught",
+    "how": "c Gully b Anrich Nortjee",
+    "runout": false,
+    "shot": "Outside edge",
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": true,
+    "free": false,
+    "you": true,
+    "r0": 19,
+    "name": "Joe Roote",
+    "sim": false,
+    "team": [
+     244,
+     3,
+     343
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 246,
+  "also": {},
+  "clips": [
+   "wan26-root-b1"
+  ]
+ },
+ {
+  "id": "wan26-brook",
+  "kind": "scene",
+  "code": "m1.L0-4",
+  "build": 576,
+  "found": "2026-12-18",
+  "spec": {
+   "fmt": "TEST",
+   "bat": "ENG",
+   "bowl": "SA",
+   "inn": 1,
+   "day": 1,
+   "country": "SA",
+   "tod": "day",
+   "batNames": {
+    "1": "Ben Duckitt",
+    "2": "Emilio Gaye",
+    "3": "Asa Tryb",
+    "4": "Joe Roote",
+    "5": "Harry Brooke",
+    "6": "Dan Lawrense",
+    "7": "Jordan Cocks",
+    "8": "Gus Atkinsun",
+    "9": "Jofra Archar",
+    "10": "Ollie Robinsun",
+    "11": "Sonny Bayker"
+   },
+   "bowlNames": {
+    "1": "Aiden Markrem",
+    "2": "Tony de Zorzee",
+    "3": "Zubayr Hamzah",
+    "4": "Temba Bavumah",
+    "5": "David Bedinghem",
+    "6": "Ryan Rickeltun",
+    "7": "Wiaan Muldar",
+    "8": "Marco Jansin",
+    "9": "Simon Harmar",
+    "10": "Kagiso Rabadah",
+    "11": "Anrich Nortjee"
+   },
+   "target": 0,
+   "bowler": "Anrich Nortjee",
+   "base": 1,
+   "id": "wan26-brook",
+   "score": "244/3",
+   "overs": "57.1",
+   "extras": 4,
+   "thisOver": [
+    "W"
+   ],
+   "bowlerFig": {
+    "b": 85,
+    "r": 55,
+    "w": 2
+   },
+   "you": {
+    "pos": 5,
+    "runs": 0,
+    "balls": 0
+   },
+   "partner": {
+    "pos": 3,
+    "runs": 46,
+    "balls": 84
+   },
+   "play": [
+    {
+     "swing": "loft",
+     "leads": [
+      0.18,
+      0.2,
+      0.09,
+      0.23
+     ],
+     "want": "caught legal at:keeper|slip|gully|point",
+     "hold": 80
+    }
+   ]
+  },
+  "leads": [
+   0.2
+  ],
+  "produces": [
+   "Harry Brooke: OUT c Backward point b Anrich Nortjee [Late cut], you 0* -> 244/4"
+  ],
+  "results": [
+   {
+    "runs": 0,
+    "wkt": true,
+    "kind": "caught",
+    "how": "c Backward point b Anrich Nortjee",
+    "runout": false,
+    "shot": "Late cut",
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 0,
+    "name": "Harry Brooke",
+    "sim": false,
+    "team": [
+     244,
+     4,
+     344
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 36,
+  "also": {},
+  "clips": [
+   "wan26-brook-b1"
+  ]
+ },
+ {
+  "id": "wan26-duckett",
+  "kind": "scene",
+  "code": "m1.L0-33",
+  "build": 576,
+  "found": "2026-12-18",
+  "spec": {
+   "fmt": "TEST",
+   "bat": "ENG",
+   "bowl": "SA",
+   "inn": 1,
+   "day": 1,
+   "country": "SA",
+   "tod": "day",
+   "batNames": {
+    "1": "Ben Duckitt",
+    "2": "Emilio Gaye",
+    "3": "Asa Tryb",
+    "4": "Joe Roote",
+    "5": "Harry Brooke",
+    "6": "Dan Lawrense",
+    "7": "Jordan Cocks",
+    "8": "Gus Atkinsun",
+    "9": "Jofra Archar",
+    "10": "Ollie Robinsun",
+    "11": "Sonny Bayker"
+   },
+   "bowlNames": {
+    "1": "Aiden Markrem",
+    "2": "Tony de Zorzee",
+    "3": "Zubayr Hamzah",
+    "4": "Temba Bavumah",
+    "5": "David Bedinghem",
+    "6": "Ryan Rickeltun",
+    "7": "Wiaan Muldar",
+    "8": "Marco Jansin",
+    "9": "Simon Harmar",
+    "10": "Kagiso Rabadah",
+    "11": "Anrich Nortjee"
+   },
+   "target": 0,
+   "bowler": "Anrich Nortjee",
+   "base": 1,
+   "id": "wan26-duckett",
+   "score": "173/0",
+   "overs": "35.3",
+   "extras": 3,
+   "thisOver": [
+    "\u2022",
+    "1",
+    "\u2022"
+   ],
+   "bowlerFig": {
+    "b": 63,
+    "r": 38,
+    "w": 0
+   },
+   "you": {
+    "pos": 1,
+    "runs": 94,
+    "balls": 98,
+    "f": 14
+   },
+   "partner": {
+    "pos": 2,
+    "runs": 76,
+    "balls": 115
+   },
+   "play": [
+    {
+     "swing": "loft",
+     "leads": [
+      0.18,
+      0.2,
+      0.09,
+      0.23
+     ],
+     "want": "caught legal at:keeper|slip|gully|point",
+     "hold": 80
+    }
+   ]
+  },
+  "leads": [
+   0.18
+  ],
+  "produces": [
+   "Ben Duckitt: OUT ct \u2020Keeper b Anrich Nortjee [Late cut], you 94* -> 173/1"
+  ],
+  "results": [
+   {
+    "runs": 0,
+    "wkt": true,
+    "kind": "caught",
+    "how": "ct \u2020Keeper b Anrich Nortjee",
+    "runout": false,
+    "shot": "Late cut",
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 94,
+    "name": "Ben Duckitt",
+    "sim": false,
+    "team": [
+     173,
+     1,
+     214
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 182,
+  "also": {},
+  "clips": [
+   "wan26-duckett-b1"
+  ]
+ },
+ {
+  "id": "wan26-archer",
+  "kind": "scene",
+  "code": "m1.L0-1",
+  "build": 576,
+  "found": "2026-12-18",
+  "spec": {
+   "fmt": "TEST",
+   "bat": "ENG",
+   "bowl": "SA",
+   "inn": 1,
+   "day": 1,
+   "country": "SA",
+   "tod": "day",
+   "batNames": {
+    "1": "Ben Duckitt",
+    "2": "Emilio Gaye",
+    "3": "Asa Tryb",
+    "4": "Joe Roote",
+    "5": "Harry Brooke",
+    "6": "Dan Lawrense",
+    "7": "Jordan Cocks",
+    "8": "Gus Atkinsun",
+    "9": "Jofra Archar",
+    "10": "Ollie Robinsun",
+    "11": "Sonny Bayker"
+   },
+   "bowlNames": {
+    "1": "Aiden Markrem",
+    "2": "Tony de Zorzee",
+    "3": "Zubayr Hamzah",
+    "4": "Temba Bavumah",
+    "5": "David Bedinghem",
+    "6": "Ryan Rickeltun",
+    "7": "Wiaan Muldar",
+    "8": "Marco Jansin",
+    "9": "Simon Harmar",
+    "10": "Kagiso Rabadah",
+    "11": "Anrich Nortjee"
+   },
+   "target": 0,
+   "bowler": "Anrich Nortjee",
+   "base": 1,
+   "id": "wan26-archer",
+   "score": "331/8",
+   "overs": "85.0",
+   "extras": 6,
+   "thisOver": [],
+   "bowlerFig": {
+    "b": 108,
+    "r": 68,
+    "w": 5
+   },
+   "you": {
+    "pos": 9,
+    "runs": 10,
+    "balls": 13,
+    "f": 1,
+    "skill": 5
+   },
+   "partner": {
+    "pos": 10,
+    "runs": 13,
+    "balls": 22
+   },
+   "play": [
+    {
+     "swing": "loft",
+     "leads": [
+      0.18,
+      0.2,
+      0.09,
+      0.23
+     ],
+     "want": "caught legal at:keeper|slip|gully|point",
+     "hold": 90
+    }
+   ]
+  },
+  "leads": [
+   0.18
+  ],
+  "results": [
+   {
+    "runs": 0,
+    "wkt": true,
+    "kind": "caught",
+    "how": "c Gully b Anrich Nortjee",
+    "runout": false,
+    "shot": "Late cut",
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 10,
+    "name": "Jofra Archar",
+    "sim": false,
+    "team": [
+     331,
+     9,
+     511
+    ],
+    "target": 0
+   }
+  ],
+  "produces": [
+   "Jofra Archar: OUT c Gully b Anrich Nortjee [Late cut], you 10* -> 331/9"
+  ],
+  "clips": [
+   "wan26-archer-b1"
+  ]
+ },
+ {
+  "id": "adl2-duffy-50",
+  "kind": "scene",
+  "code": "m1.L0-1",
+  "build": 585,
+  "found": "2026-12-19",
+  "spec": {
+   "fmt": "TEST",
+   "inn": 1,
+   "day": 2,
+   "country": "AUS",
+   "tod": "day",
+   "target": 0,
+   "base": 1,
+   "id": "adl2-duffy-50",
+   "bat": "NZ",
+   "bowl": "AUS",
+   "batNames": {
+    "1": "Tom Lathum",
+    "2": "Devon Conwey",
+    "3": "Kane Williamsen",
+    "4": "Rachin Ravindraa",
+    "5": "Daryl Mitchel",
+    "6": "Tom Blundel",
+    "7": "Glenn Philips",
+    "8": "Nathan Smithe",
+    "9": "Jacob Duffie",
+    "10": "Matt Fishor",
+    "11": "Michael Raye"
+   },
+   "bowlNames": {
+    "1": "Matt Renshore",
+    "2": "Travis Heed",
+    "3": "Jack Claytun",
+    "4": "Steve Smyth",
+    "5": "Cam Grean",
+    "6": "Beau Webstar",
+    "7": "Alex Carree",
+    "8": "Michael Neeser",
+    "9": "Mitch Starke",
+    "10": "Mitch Swepsun",
+    "11": "Scott Boulund"
+   },
+   "score": "367/8",
+   "overs": "126.1",
+   "thisOver": [
+    "\u2022"
+   ],
+   "you": {
+    "pos": 9,
+    "runs": 46,
+    "balls": 90,
+    "f": 7,
+    "s": 0,
+    "skill": 7
+   },
+   "partner": {
+    "pos": 10,
+    "runs": 0,
+    "balls": 3
+   },
+   "bowler": "Cam Grean",
+   "bowlerFig": {
+    "b": 120,
+    "r": 58,
+    "w": 1
+   },
+   "play": [
+    {
+     "swing": "drive",
+     "leads": [
+      0.17,
+      0.16,
+      0.18,
+      0.15,
+      0.19
+     ],
+     "want": "four legal reach:50",
+     "hold": 80
+    }
+   ]
+  },
+  "leads": [
+   0.17
+  ],
+  "produces": [
+   "Jacob Duffie: 4 runs (boundary) [Pull shot], you 50* -> 371/8"
+  ],
+  "results": [
+   {
+    "runs": 4,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "shot": "Pull shot",
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 46,
+    "name": "Jacob Duffie",
+    "sim": false,
+    "team": [
+     371,
+     8,
+     758
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 26,
+  "also": {},
+  "clips": [
+   "adl2-duffy-50-b1"
+  ]
+ },
+ {
+  "id": "adl2-duffy-38",
+  "kind": "scene",
+  "code": "m1.L0-4",
+  "build": 585,
+  "found": "2026-12-19",
+  "spec": {
+   "fmt": "TEST",
+   "inn": 1,
+   "day": 2,
+   "country": "AUS",
+   "tod": "day",
+   "target": 0,
+   "base": 1,
+   "id": "adl2-duffy-38",
+   "bat": "NZ",
+   "bowl": "AUS",
+   "batNames": {
+    "1": "Tom Lathum",
+    "2": "Devon Conwey",
+    "3": "Kane Williamsen",
+    "4": "Rachin Ravindraa",
+    "5": "Daryl Mitchel",
+    "6": "Tom Blundel",
+    "7": "Glenn Philips",
+    "8": "Nathan Smithe",
+    "9": "Jacob Duffie",
+    "10": "Matt Fishor",
+    "11": "Michael Raye"
+   },
+   "bowlNames": {
+    "1": "Matt Renshore",
+    "2": "Travis Heed",
+    "3": "Jack Claytun",
+    "4": "Steve Smyth",
+    "5": "Cam Grean",
+    "6": "Beau Webstar",
+    "7": "Alex Carree",
+    "8": "Michael Neeser",
+    "9": "Mitch Starke",
+    "10": "Mitch Swepsun",
+    "11": "Scott Boulund"
+   },
+   "score": "341/7",
+   "overs": "116.2",
+   "thisOver": [
+    "\u2022",
+    "1"
+   ],
+   "you": {
+    "pos": 9,
+    "runs": 34,
+    "balls": 71,
+    "f": 5,
+    "s": 0,
+    "skill": 7
+   },
+   "partner": {
+    "pos": 8,
+    "runs": 40,
+    "balls": 82
+   },
+   "bowler": "Matt Renshore",
+   "bowlerFig": {
+    "b": 30,
+    "r": 21,
+    "w": 0
+   },
+   "play": [
+    {
+     "swing": "loft",
+     "leads": [
+      0.14,
+      0.12,
+      0.16,
+      0.18,
+      0.2
+     ],
+     "want": "four legal noedge",
+     "hold": 80
+    }
+   ]
+  },
+  "leads": [
+   0.14
+  ],
+  "produces": [
+   "Jacob Duffie: 4 runs (boundary) [Late cut], you 38* -> 345/7"
+  ],
+  "results": [
+   {
+    "runs": 4,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "shot": "Late cut",
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 34,
+    "name": "Jacob Duffie",
+    "sim": false,
+    "team": [
+     345,
+     7,
+     699
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 59,
+  "also": {},
+  "clips": [
+   "adl2-duffy-38-b1"
+  ]
+ },
+ {
+  "id": "adl2-duffy-63b",
+  "kind": "scene",
+  "code": "m2.L0-2",
+  "build": 585,
+  "found": "2026-12-19",
+  "spec": {
+   "fmt": "TEST",
+   "inn": 1,
+   "day": 2,
+   "country": "AUS",
+   "tod": "day",
+   "target": 0,
+   "base": 2,
+   "id": "adl2-duffy-63b",
+   "bat": "NZ",
+   "bowl": "AUS",
+   "batNames": {
+    "1": "Tom Lathum",
+    "2": "Devon Conwey",
+    "3": "Kane Williamsen",
+    "4": "Rachin Ravindraa",
+    "5": "Daryl Mitchel",
+    "6": "Tom Blundel",
+    "7": "Glenn Philips",
+    "8": "Nathan Smithe",
+    "9": "Jacob Duffie",
+    "10": "Matt Fishor",
+    "11": "Michael Raye"
+   },
+   "bowlNames": {
+    "1": "Matt Renshore",
+    "2": "Travis Heed",
+    "3": "Jack Claytun",
+    "4": "Steve Smyth",
+    "5": "Cam Grean",
+    "6": "Beau Webstar",
+    "7": "Alex Carree",
+    "8": "Michael Neeser",
+    "9": "Mitch Starke",
+    "10": "Mitch Swepsun",
+    "11": "Scott Boulund"
+   },
+   "score": "384/8",
+   "overs": "130.4",
+   "thisOver": [
+    "\u2022",
+    "1",
+    "\u2022",
+    "\u2022"
+   ],
+   "you": {
+    "pos": 9,
+    "runs": 63,
+    "balls": 101,
+    "f": 9,
+    "s": 1,
+    "skill": 7
+   },
+   "partner": {
+    "pos": 10,
+    "runs": 0,
+    "balls": 8
+   },
+   "bowler": "Mitch Swepsun",
+   "bowlerFig": {
+    "b": 160,
+    "r": 98,
+    "w": 2
+   },
+   "play": [
+    {
+     "swing": "loft",
+     "leads": [
+      0.24,
+      0.26,
+      0.2,
+      0.28
+     ],
+     "want": "caught noedge legal",
+     "hold": 110
+    }
+   ]
+  },
+  "leads": [
+   0.2
+  ],
+  "produces": [
+   "Jacob Duffie: OUT c Short leg b Mitch Swepsun [Sweep], you 63* -> 384/9"
+  ],
+  "results": [
+   {
+    "runs": 0,
+    "wkt": true,
+    "kind": "caught",
+    "how": "c Short leg b Mitch Swepsun",
+    "runout": false,
+    "shot": "Sweep",
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 63,
+    "name": "Jacob Duffie",
+    "sim": false,
+    "team": [
+     384,
+     9,
+     785
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 40,
+  "also": {},
+  "clips": [
+   "adl2-duffy-63b-b1"
+  ]
+ }
+]

@@ -1,0 +1,76 @@
+{
+ "fmt": "TEST",
+ "inn": 1,
+ "day": 2,
+ "country": "AUS",
+ "tod": "day",
+ "target": 0,
+ "base": 1,
+ "id": "adl2-duffy-50",
+ "bat": "NZ",
+ "bowl": "AUS",
+ "batNames": {
+  "1": "Tom Lathum",
+  "2": "Devon Conwey",
+  "3": "Kane Williamsen",
+  "4": "Rachin Ravindraa",
+  "5": "Daryl Mitchel",
+  "6": "Tom Blundel",
+  "7": "Glenn Philips",
+  "8": "Nathan Smithe",
+  "9": "Jacob Duffie",
+  "10": "Matt Fishor",
+  "11": "Michael Raye"
+ },
+ "bowlNames": {
+  "1": "Matt Renshore",
+  "2": "Travis Heed",
+  "3": "Jack Claytun",
+  "4": "Steve Smyth",
+  "5": "Cam Grean",
+  "6": "Beau Webstar",
+  "7": "Alex Carree",
+  "8": "Michael Neeser",
+  "9": "Mitch Starke",
+  "10": "Mitch Swepsun",
+  "11": "Scott Boulund"
+ },
+ "score": "367/8",
+ "overs": "126.1",
+ "thisOver": [
+  "\u2022"
+ ],
+ "you": {
+  "pos": 9,
+  "runs": 46,
+  "balls": 90,
+  "f": 7,
+  "s": 0,
+  "skill": 7
+ },
+ "partner": {
+  "pos": 10,
+  "runs": 0,
+  "balls": 3
+ },
+ "bowler": "Cam Grean",
+ "bowlerFig": {
+  "b": 120,
+  "r": 58,
+  "w": 1
+ },
+ "play": [
+  {
+   "swing": "drive",
+   "leads": [
+    0.17,
+    0.16,
+    0.18,
+    0.15,
+    0.19
+   ],
+   "want": "four legal reach:50",
+   "hold": 80
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "id": "six-sixes-day1",
+ "fmt": "T20",
+ "bat": "IND",
+ "bowl": "ENG",
+ "batNames": {
+  "1": "Abhishek Sharmah",
+  "2": "Shubman Gil",
+  "3": "Suryakumar Yadev",
+  "4": "Tilak Varmah",
+  "5": "Rinku Sinh",
+  "6": "Hardik Pandiya",
+  "7": "Axel Patel",
+  "8": "Kuldeep Yadev",
+  "9": "Arshdeep Sinh",
+  "10": "Jasprit Bumra",
+  "11": "Varun Chakravarthi"
+ },
+ "bowlNames": {
+  "1": "Phil Salte",
+  "2": "Jos Butler",
+  "3": "Harry Brooke",
+  "4": "Jacob Bethel",
+  "5": "Liam Livingstun",
+  "6": "Sam Curren",
+  "7": "Will Jaques",
+  "8": "Adil Rasheed",
+  "9": "Jofra Archur",
+  "10": "Mark Wode",
+  "11": "Stewie Brode"
+ },
+ "score": "158/4",
+ "overs": "18.0",
+ "target": 0,
+ "you": {
+  "pos": 5,
+  "runs": 21,
+  "balls": 11
+ },
+ "partner": {
+  "pos": 6,
+  "runs": 9,
+  "balls": 6
+ },
+ "bowler": "Stewie Brode",
+ "bowlerFig": {
+  "b": 18,
+  "r": 31,
+  "w": 1
+ },
+ "thisOver": [],
+ "play": [
+  {
+   "swing": "loft",
+   "leads": [
+    0.12,
+    0.14,
+    0.13
+   ],
+   "want": "six",
+   "hold": 45
+  },
+  {
+   "swing": "loft",
+   "leads": [
+    0.12,
+    0.14,
+    0.13
+   ],
+   "want": "six",
+   "hold": 45
+  },
+  {
+   "swing": "loft",
+   "leads": [
+    0.12,
+    0.14,
+    0.13
+   ],
+   "want": "six",
+   "hold": 45
+  },
+  {
+   "swing": "loft",
+   "leads": [
+    0.12,
+    0.14,
+    0.11,
+    0.13
+   ],
+   "want": "caught",
+   "hold": 90
+  }
+ ]
+}

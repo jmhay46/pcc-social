@@ -1,0 +1,24 @@
+screen Your turn to bowl Bowl the over
+/tmp/rig/clips/by2_0/ 164 frames
+0 ['runup', 'gather', 'release', 'flight', 'after', 'result', 'aim'] ['result', 'FOUR', None, None, None, 0.9935051654342679, 0.988191209880487]
+/tmp/rig/clips/by2_1/ 171 frames
+1 ['runup', 'gather', 'release', 'flight', 'after', 'result', 'aim'] ['result', '1 RUN', None, None, None, 0.9993947733683017, 0.9988995879423667]
+/tmp/rig/clips/by2_2/ 166 frames
+2 ['runup', 'gather', 'release', 'flight', 'after', 'result', 'aim'] ['result', 'DOT BALL', None, None, None, 0.9853233350320281, 0.9733151546036872]
+/tmp/rig/clips/by2_3/ 169 frames
+3 ['runup', 'gather', 'release', 'flight', 'after', 'result', 'aim'] ['result', '1 RUN', None, None, None, 0.9857159168912801, 0.9740289398023273]
+/tmp/rig/clips/by2_4/ 171 frames
+4 ['runup', 'gather', 'release', 'flight', 'after', 'result', 'aim'] ['result', '1 RUN', None, None, None, 0.9936492627351121, 0.988453204972931]
+/tmp/rig/clips/by2_5/ 378 frames
+5 ['runup', 'gather', 'release', 'flight', 'after', 'result'] None
+screen Your turn to bowl Bowl the over
+/tmp/rig/clips/by2_6/ 158 frames
+6 ['runup', 'gather', 'release', 'flight', 'after', 'result', 'aim'] ['result', 'FOUR', None, None, None, 0.9869633923785346, 0.9762970770518811]
+/tmp/rig/clips/by2_7/ 168 frames
+7 ['runup', 'gather', 'release', 'flight', 'after', 'result', 'aim'] ['result', '1 RUN', None, None, None, 0.9899386207245768, 0.9817065831355941]
+/tmp/rig/clips/by2_8/ 172 frames
+8 ['runup', 'gather', 'release', 'flight', 'after', 'result', 'aim'] ['result', '1 RUN', None, None, None, 0.9841288715057113, 0.9711434027376568]
+/tmp/rig/clips/by2_9/ 145 frames
+9 ['runup', 'gather', 'release', 'flight', 'after', 'result', 'aim'] ['result', 'BOWLED!', None, None, None, 0.9957114037087216, 0.9922025521976755]
+/tmp/rig/clips/by2_10/ 161 frames
+10 ['runup', 'gather', 'release', 'flight', 'after', 'result', 'aim'] ['result', 'FOUR', None, None, None, 0.9880245816151336, 0.9782265120275154]

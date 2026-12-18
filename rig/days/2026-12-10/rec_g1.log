@@ -1,0 +1,7 @@
+batting first after 2 boot(s)
+/tmp/rig/clips/g1_t0/ 210 frames
+try 0 swungAt 0.12054205222667289 msg ['result', 'BEATEN', 'Swing and a miss', 0, 0, 1] after ['result', 'BEATEN', 'Swing and a miss', 0, 0, 1] errs []
+batting first after 2 boot(s)
+/tmp/rig/clips/g1_t1/ 357 frames
+try 1 swungAt 0.12859477778395656 msg ['result', 'FOUR!', 'Lofted straight drive · 76 m · no-ball', 5, 0, 0] after ['runup', None, None, 5, 0, 0] errs []
+BOUNDARY g1_t1

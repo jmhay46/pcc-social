@@ -1,0 +1,73 @@
+{
+ "id": "nz-drought-last-wicket",
+ "fmt": "TEST",
+ "bat": "AUS",
+ "bowl": "NZ",
+ "batNames": {
+  "1": "Usman Kwaja",
+  "2": "Jake Weatherall",
+  "3": "Jack Claytun",
+  "4": "Steve Smyth",
+  "5": "Travis Heed",
+  "6": "Cam Grean",
+  "7": "Alex Carree",
+  "8": "Pat Cumminz",
+  "9": "Mitch Starke",
+  "10": "Nathan Lyonne",
+  "11": "Scott Boulund"
+ },
+ "bowlNames": {
+  "1": "Tom Lathum",
+  "2": "Devon Conwey",
+  "3": "Will Yung",
+  "4": "Rachin Ravindraa",
+  "5": "Daryl Mitchel",
+  "6": "Glenn Philips",
+  "7": "Tom Blundel",
+  "8": "Mitch Santna",
+  "9": "Matt Henree",
+  "10": "Will O'Rourk",
+  "11": "Kyle Jamiesun"
+ },
+ "score": "231/9",
+ "overs": "78.3",
+ "target": 318,
+ "inn": 4,
+ "day": 5,
+ "you": {
+  "pos": 11,
+  "runs": 2,
+  "balls": 14,
+  "skill": 3
+ },
+ "partner": {
+  "pos": 9,
+  "runs": 34,
+  "balls": 71
+ },
+ "bowler": "Matt Henree",
+ "bowlerFig": {
+  "b": 102,
+  "r": 51,
+  "w": 3
+ },
+ "play": [
+  {
+   "swing": "drive",
+   "lead": null,
+   "want": "dot notout",
+   "hold": 20
+  },
+  {
+   "swing": "drive",
+   "leads": [
+    0.3,
+    0.36,
+    0.24,
+    0.2
+   ],
+   "want": "out",
+   "hold": 110
+  }
+ ]
+}

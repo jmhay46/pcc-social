@@ -1,0 +1,6 @@
+    0 758 ['Paddy Cummerford', 43, 83, None] ['NO RUN', 'Late cut'] ['Paddy Cummerford', 43, 84, None] 565
+PLAN [0.1] [(['NO RUN', 'Late cut'], ['Paddy Cummerford', 43, 84, None])]
+    0 758 ['Paddy Cummerford', 43, 83, None] ['NO RUN', 'Late cut'] ['Paddy Cummerford', 43, 84, None] 565
+PLAN [0.14] [(['NO RUN', 'Late cut'], ['Paddy Cummerford', 43, 84, None])]
+    0 758 ['Paddy Cummerford', 43, 83, None] ['NO RUN', 'Late cut'] ['Paddy Cummerford', 43, 84, None] 565
+PLAN [0.16] [(['NO RUN', 'Late cut'], ['Paddy Cummerford', 43, 84, None])]

@@ -1,0 +1,70 @@
+{
+ "fmt": "ODI",
+ "bat": "IND",
+ "bowl": "SL",
+ "batNames": {
+  "1": "Rohit Sharmah",
+  "2": "Shubman Gil",
+  "3": "Virat Kohly",
+  "4": "Washington Sundur",
+  "5": "Shreyas Iyar",
+  "6": "KL Rahull",
+  "7": "Axar Patell",
+  "8": "Shivam Doobe",
+  "9": "Kuldeep Yadev",
+  "10": "Mohammed Siraaj",
+  "11": "Arshdeep Singhh"
+ },
+ "bowlNames": {
+  "1": "Pathum Nisunka",
+  "2": "Avishka Fernandoh",
+  "3": "Kusal Mendiss",
+  "4": "Sadeera Samarawikram",
+  "5": "Charith Asalunka",
+  "6": "Janith Liyanaje",
+  "7": "Dunith Wellalaje",
+  "8": "Wanindu Hasarunga",
+  "9": "Akila Dananjayah",
+  "10": "Asitha Fernandoh",
+  "11": "Mohamed Shiraaz"
+ },
+ "target": 231,
+ "bowler": "spin",
+ "bowlerFig": {
+  "b": 21,
+  "r": 26,
+  "w": 1
+ },
+ "tod": "night",
+ "id": "indsl-tie-b1",
+ "score": "230/8",
+ "overs": "47.3",
+ "thisOver": [
+  "0",
+  "0",
+  "4"
+ ],
+ "you": {
+  "pos": 8,
+  "runs": 25,
+  "balls": 23
+ },
+ "partner": {
+  "pos": 10,
+  "runs": 5,
+  "balls": 9
+ },
+ "play": [
+  {
+   "swing": "loft",
+   "leads": [
+    0.3,
+    0.26,
+    0.34,
+    0.22
+   ],
+   "want": "bowled",
+   "hold": 90
+  }
+ ]
+}

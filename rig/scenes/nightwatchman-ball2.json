@@ -1,0 +1,36 @@
+{
+ "id": "nightwatchman-ball2",
+ "fmt": "TEST",
+ "bat": "NZ",
+ "bowl": "AUS",
+ "country": "AUS",
+ "tod": "night",
+ "score": "212/2",
+ "overs": "89.1",
+ "inn": 1,
+ "day": 1,
+ "you": {
+  "pos": 4,
+  "runs": 0,
+  "balls": 1,
+  "skill": 3,
+  "name": "Matt Henree"
+ },
+ "partner": {
+  "pos": 3,
+  "runs": 61,
+  "balls": 143
+ },
+ "bowler": "Paddy Cummerford",
+ "play": [
+  {
+   "swing": "drive",
+   "lead": null,
+   "want": "dot notout",
+   "hold": 50
+  }
+ ],
+ "thisOver": [
+  "\u2022"
+ ]
+}
