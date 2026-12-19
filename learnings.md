@@ -71,3 +71,5 @@ Read before pitching. Update after each 7-day result. Keep it short: replace old
 Bio link: `https://pixelcricketclub.com/?utm_source=tiktok&utm_medium=social` (Instagram: `utm_source=instagram`).
 - Launch videos (Michael, 18 Dec, on the v1.0 video): a launch or new-version video ends on the full end card (`edit.cta_card`) with the web address; the no-end-card rule is for everyday posts.
 - YouTube's limit (18 Dec): a Short 23 h 52 after the last one failed, one 24 h 10 after went through. Treat it as one Short per rolling 24 hours, at least 24 h 15 apart.
+
+- Recaps (Michael, 19 Dec, on a 3-ball Duffy video: "Highlights aren't clear... better, different moments, at least 5-7, okay if the video a bit longer"): a recap is 5 to 7 real moments from the day, each a different kind (bowled, catch, six, milestone), shots near real speed so the ball can be followed; up to about 25 s.

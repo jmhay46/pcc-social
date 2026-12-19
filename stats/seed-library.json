@@ -5677,5 +5677,963 @@
   "clips": [
    "adl2-duffy-63b-b1"
   ]
+ },
+ {
+  "id": "adl3-blundell",
+  "kind": "scene",
+  "code": "m1.L0-37",
+  "build": 585,
+  "found": "2026-12-19",
+  "spec": {
+   "fmt": "TEST",
+   "inn": 1,
+   "day": 2,
+   "country": "AUS",
+   "tod": "day",
+   "target": 0,
+   "base": 1,
+   "bat": "NZ",
+   "bowl": "AUS",
+   "batNames": {
+    "1": "Tom Lathum",
+    "2": "Devon Conwey",
+    "3": "Henry Nicolls",
+    "4": "Rachin Ravindraa",
+    "5": "Daryl Mitchel",
+    "6": "Tom Blundel",
+    "7": "Glenn Philips",
+    "8": "Nathan Smithe",
+    "9": "Jacob Duffie",
+    "10": "Matt Fishor",
+    "11": "Michael Raye"
+   },
+   "bowlNames": {
+    "1": "Travis Heed",
+    "2": "Matt Renshore",
+    "3": "Jack Claytun",
+    "4": "Steve Smyth",
+    "5": "Cam Grean",
+    "6": "Josh Ingliss",
+    "7": "Alex Carree",
+    "8": "Michael Neeser",
+    "9": "Mitch Starke",
+    "10": "Scott Boulund",
+    "11": "Mitch Swepsun"
+   },
+   "id": "adl3-blundell",
+   "score": "261/5",
+   "overs": "94.1",
+   "thisOver": [
+    "\u2022"
+   ],
+   "you": {
+    "pos": 6,
+    "runs": 6,
+    "balls": 44,
+    "f": 0,
+    "s": 0
+   },
+   "partner": {
+    "pos": 7,
+    "runs": 13,
+    "balls": 21
+   },
+   "bowler": "Michael Neeser",
+   "bowlerFig": {
+    "b": 121,
+    "r": 52,
+    "w": 0
+   },
+   "play": [
+    {
+     "swing": "drive",
+     "leads": [
+      0.3,
+      0.28,
+      0.32,
+      0.26
+     ],
+     "want": "bowled legal",
+     "hold": 80
+    }
+   ]
+  },
+  "leads": [
+   0.32
+  ],
+  "produces": [
+   "Tom Blundel: OUT b Michael Neeser, you 6* -> 261/6"
+  ],
+  "results": [
+   {
+    "runs": 0,
+    "wkt": true,
+    "kind": "bowled",
+    "how": "b Michael Neeser",
+    "runout": false,
+    "shot": "",
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 6,
+    "name": "Tom Blundel",
+    "sim": false,
+    "team": [
+     261,
+     6,
+     566
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 204,
+  "also": {},
+  "clips": [
+   "adl3-blundell-b1"
+  ]
+ },
+ {
+  "id": "adl3-head-six",
+  "kind": "scene",
+  "code": "m1.L0-1",
+  "build": 585,
+  "found": "2026-12-19",
+  "spec": {
+   "fmt": "TEST",
+   "inn": 2,
+   "day": 2,
+   "country": "AUS",
+   "tod": "day",
+   "target": 0,
+   "base": 1,
+   "bat": "AUS",
+   "bowl": "NZ",
+   "batNames": {
+    "1": "Travis Heed",
+    "2": "Matt Renshore",
+    "3": "Jack Claytun",
+    "4": "Steve Smyth",
+    "5": "Cam Grean",
+    "6": "Josh Ingliss",
+    "7": "Alex Carree",
+    "8": "Michael Neeser",
+    "9": "Mitch Starke",
+    "10": "Scott Boulund",
+    "11": "Mitch Swepsun"
+   },
+   "bowlNames": {
+    "1": "Tom Lathum",
+    "2": "Devon Conwey",
+    "3": "Henry Nicolls",
+    "4": "Rachin Ravindraa",
+    "5": "Daryl Mitchel",
+    "6": "Tom Blundel",
+    "7": "Glenn Philips",
+    "8": "Nathan Smithe",
+    "9": "Jacob Duffie",
+    "10": "Matt Fishor",
+    "11": "Michael Raye"
+   },
+   "id": "adl3-head-six",
+   "score": "100/2",
+   "overs": "38.2",
+   "extras": 6,
+   "thisOver": [
+    "\u2022",
+    "1"
+   ],
+   "you": {
+    "pos": 1,
+    "runs": 57,
+    "balls": 89,
+    "f": 6,
+    "s": 1
+   },
+   "partner": {
+    "pos": 4,
+    "runs": 21,
+    "balls": 68
+   },
+   "bowler": "Glenn Philips",
+   "bowlerFig": {
+    "b": 40,
+    "r": 10,
+    "w": 0
+   },
+   "play": [
+    {
+     "swing": "loft",
+     "leads": [
+      0.12,
+      0.13,
+      0.14,
+      0.11
+     ],
+     "want": "six legal noedge",
+     "hold": 100
+    }
+   ]
+  },
+  "leads": [
+   0.14
+  ],
+  "produces": [
+   "Travis Heed: 6 runs (boundary) [Slash over point], you 63* -> 106/2"
+  ],
+  "results": [
+   {
+    "runs": 6,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "shot": "Slash over point",
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 57,
+    "name": "Travis Heed",
+    "sim": false,
+    "team": [
+     106,
+     2,
+     231
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 29,
+  "also": {},
+  "clips": [
+   "adl3-head-six-b1"
+  ]
+ },
+ {
+  "id": "adl3-mitchell3",
+  "kind": "scene",
+  "code": "m4.L0-38",
+  "build": 585,
+  "found": "2026-12-19",
+  "spec": {
+   "fmt": "TEST",
+   "inn": 1,
+   "day": 2,
+   "country": "AUS",
+   "tod": "day",
+   "target": 0,
+   "base": 4,
+   "bat": "NZ",
+   "bowl": "AUS",
+   "batNames": {
+    "1": "Tom Lathum",
+    "2": "Devon Conwey",
+    "3": "Henry Nicolls",
+    "4": "Rachin Ravindraa",
+    "5": "Daryl Mitchel",
+    "6": "Tom Blundel",
+    "7": "Glenn Philips",
+    "8": "Nathan Smithe",
+    "9": "Jacob Duffie",
+    "10": "Matt Fishor",
+    "11": "Michael Raye"
+   },
+   "bowlNames": {
+    "1": "Travis Heed",
+    "2": "Matt Renshore",
+    "3": "Jack Claytun",
+    "4": "Steve Smyth",
+    "5": "Cam Grean",
+    "6": "Josh Ingliss",
+    "7": "Alex Carree",
+    "8": "Michael Neeser",
+    "9": "Mitch Starke",
+    "10": "Scott Boulund",
+    "11": "Mitch Swepsun"
+   },
+   "id": "adl3-mitchell3",
+   "score": "240/4",
+   "overs": "87.2",
+   "thisOver": [
+    "\u2022",
+    "\u2022"
+   ],
+   "you": {
+    "pos": 5,
+    "runs": 24,
+    "balls": 94,
+    "f": 2,
+    "s": 0,
+    "skill": 5
+   },
+   "partner": {
+    "pos": 6,
+    "runs": 1,
+    "balls": 9
+   },
+   "bowler": "Mitch Starke",
+   "bowlerFig": {
+    "b": 140,
+    "r": 62,
+    "w": 2
+   },
+   "play": [
+    {
+     "swing": "drive",
+     "leads": [
+      0.2,
+      0.26,
+      0.3,
+      0.16,
+      0.23
+     ],
+     "want": "caught legal at:keeper|slip|gully",
+     "hold": 80
+    }
+   ]
+  },
+  "leads": [
+   0.26
+  ],
+  "produces": [
+   "Daryl Mitchel: OUT ct \u2020Keeper b Mitch Starke edge [Outside edge], you 24* -> 240/5"
+  ],
+  "results": [
+   {
+    "runs": 0,
+    "wkt": true,
+    "kind": "caught",
+    "how": "ct \u2020Keeper b Mitch Starke",
+    "runout": false,
+    "shot": "Outside edge",
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": true,
+    "free": false,
+    "you": true,
+    "r0": 24,
+    "name": "Daryl Mitchel",
+    "sim": false,
+    "team": [
+     240,
+     5,
+     525
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 280,
+  "also": {},
+  "clips": [
+   "adl3-mitchell3-b1"
+  ]
+ },
+ {
+  "id": "adl3-phillips2",
+  "kind": "scene",
+  "code": "m2.L0-8",
+  "build": 585,
+  "found": "2026-12-19",
+  "spec": {
+   "fmt": "TEST",
+   "inn": 1,
+   "day": 2,
+   "country": "AUS",
+   "tod": "day",
+   "target": 0,
+   "base": 2,
+   "bat": "NZ",
+   "bowl": "AUS",
+   "batNames": {
+    "1": "Tom Lathum",
+    "2": "Devon Conwey",
+    "3": "Henry Nicolls",
+    "4": "Rachin Ravindraa",
+    "5": "Daryl Mitchel",
+    "6": "Tom Blundel",
+    "7": "Glenn Philips",
+    "8": "Nathan Smithe",
+    "9": "Jacob Duffie",
+    "10": "Matt Fishor",
+    "11": "Michael Raye"
+   },
+   "bowlNames": {
+    "1": "Travis Heed",
+    "2": "Matt Renshore",
+    "3": "Jack Claytun",
+    "4": "Steve Smyth",
+    "5": "Cam Grean",
+    "6": "Josh Ingliss",
+    "7": "Alex Carree",
+    "8": "Michael Neeser",
+    "9": "Mitch Starke",
+    "10": "Scott Boulund",
+    "11": "Mitch Swepsun"
+   },
+   "id": "adl3-phillips2",
+   "score": "283/6",
+   "overs": "103.5",
+   "thisOver": [
+    "\u2022",
+    "4",
+    "\u2022",
+    "\u2022",
+    "1"
+   ],
+   "you": {
+    "pos": 7,
+    "runs": 28,
+    "balls": 45,
+    "f": 5,
+    "s": 0,
+    "skill": 5
+   },
+   "partner": {
+    "pos": 8,
+    "runs": 6,
+    "balls": 19
+   },
+   "bowler": "Scott Boulund",
+   "bowlerFig": {
+    "b": 125,
+    "r": 39,
+    "w": 1
+   },
+   "play": [
+    {
+     "swing": "drive",
+     "leads": [
+      0.2,
+      0.26,
+      0.3,
+      0.16,
+      0.23
+     ],
+     "want": "caught legal at:keeper|slip|gully",
+     "hold": 80
+    }
+   ]
+  },
+  "leads": [
+   0.16
+  ],
+  "produces": [
+   "Glenn Philips: OUT ct \u2020Keeper b Scott Boulund edge [Outside edge], you 28* -> 283/7"
+  ],
+  "results": [
+   {
+    "runs": 0,
+    "wkt": true,
+    "kind": "caught",
+    "how": "ct \u2020Keeper b Scott Boulund",
+    "runout": false,
+    "shot": "Outside edge",
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": true,
+    "free": false,
+    "you": true,
+    "r0": 28,
+    "name": "Glenn Philips",
+    "sim": false,
+    "team": [
+     283,
+     7,
+     624
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 72,
+  "also": {},
+  "clips": [
+   "adl3-phillips2-b1"
+  ]
+ },
+ {
+  "id": "adl3-duffy-63c",
+  "kind": "scene",
+  "code": "m2.L0-16",
+  "build": 585,
+  "found": "2026-12-19",
+  "spec": {
+   "fmt": "TEST",
+   "inn": 1,
+   "day": 2,
+   "country": "AUS",
+   "tod": "day",
+   "target": 0,
+   "base": 2,
+   "bat": "NZ",
+   "bowl": "AUS",
+   "batNames": {
+    "1": "Tom Lathum",
+    "2": "Devon Conwey",
+    "3": "Henry Nicolls",
+    "4": "Rachin Ravindraa",
+    "5": "Daryl Mitchel",
+    "6": "Tom Blundel",
+    "7": "Glenn Philips",
+    "8": "Nathan Smithe",
+    "9": "Jacob Duffie",
+    "10": "Matt Fishor",
+    "11": "Michael Raye"
+   },
+   "bowlNames": {
+    "1": "Travis Heed",
+    "2": "Matt Renshore",
+    "3": "Jack Claytun",
+    "4": "Steve Smyth",
+    "5": "Cam Grean",
+    "6": "Josh Ingliss",
+    "7": "Alex Carree",
+    "8": "Michael Neeser",
+    "9": "Mitch Starke",
+    "10": "Scott Boulund",
+    "11": "Mitch Swepsun"
+   },
+   "id": "adl3-duffy-63c",
+   "score": "384/9",
+   "overs": "131.2",
+   "thisOver": [
+    "\u2022",
+    "\u2022"
+   ],
+   "you": {
+    "pos": 9,
+    "runs": 63,
+    "balls": 101,
+    "f": 9,
+    "s": 1
+   },
+   "partner": {
+    "pos": 11,
+    "runs": 0,
+    "balls": 6
+   },
+   "bowler": "Mitch Swepsun",
+   "bowlerFig": {
+    "b": 170,
+    "r": 93,
+    "w": 2
+   },
+   "play": [
+    {
+     "swing": "loft",
+     "leads": [
+      0.24,
+      0.26,
+      0.2,
+      0.28
+     ],
+     "want": "caught noedge legal",
+     "hold": 110
+    }
+   ]
+  },
+  "leads": [
+   0.2
+  ],
+  "produces": [
+   "Jacob Duffie: OUT c Mitch Swepsun b Mitch Swepsun [Lofted cover drive], you 63* -> 384/10"
+  ],
+  "results": [
+   {
+    "runs": 0,
+    "wkt": true,
+    "kind": "caught",
+    "how": "c Mitch Swepsun b Mitch Swepsun",
+    "runout": false,
+    "shot": "Lofted cover drive",
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 63,
+    "name": "Jacob Duffie",
+    "sim": false,
+    "team": [
+     384,
+     10,
+     789
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 98,
+  "also": {},
+  "clips": [
+   "adl3-duffy-63c-b1"
+  ]
+ },
+ {
+  "id": "adl3-duffy-50",
+  "kind": "scene",
+  "code": "m1.L0-1",
+  "build": 585,
+  "found": "2026-12-19",
+  "spec": {
+   "fmt": "TEST",
+   "inn": 1,
+   "day": 2,
+   "country": "AUS",
+   "tod": "day",
+   "target": 0,
+   "base": 1,
+   "bat": "NZ",
+   "bowl": "AUS",
+   "batNames": {
+    "1": "Tom Lathum",
+    "2": "Devon Conwey",
+    "3": "Henry Nicolls",
+    "4": "Rachin Ravindraa",
+    "5": "Daryl Mitchel",
+    "6": "Tom Blundel",
+    "7": "Glenn Philips",
+    "8": "Nathan Smithe",
+    "9": "Jacob Duffie",
+    "10": "Matt Fishor",
+    "11": "Michael Raye"
+   },
+   "bowlNames": {
+    "1": "Travis Heed",
+    "2": "Matt Renshore",
+    "3": "Jack Claytun",
+    "4": "Steve Smyth",
+    "5": "Cam Grean",
+    "6": "Josh Ingliss",
+    "7": "Alex Carree",
+    "8": "Michael Neeser",
+    "9": "Mitch Starke",
+    "10": "Scott Boulund",
+    "11": "Mitch Swepsun"
+   },
+   "id": "adl3-duffy-50",
+   "score": "368/8",
+   "overs": "128.1",
+   "thisOver": [
+    "1"
+   ],
+   "you": {
+    "pos": 9,
+    "runs": 46,
+    "balls": 95,
+    "f": 7,
+    "s": 1
+   },
+   "partner": {
+    "pos": 10,
+    "runs": 0,
+    "balls": 4
+   },
+   "bowler": "Cam Grean",
+   "bowlerFig": {
+    "b": 91,
+    "r": 50,
+    "w": 1
+   },
+   "play": [
+    {
+     "swing": "drive",
+     "leads": [
+      0.17,
+      0.16,
+      0.18,
+      0.15
+     ],
+     "want": "four legal noedge reach:50",
+     "hold": 80
+    }
+   ]
+  },
+  "leads": [
+   0.17
+  ],
+  "produces": [
+   "Jacob Duffie: 4 runs (boundary) [Pull shot], you 50* -> 372/8"
+  ],
+  "results": [
+   {
+    "runs": 4,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "shot": "Pull shot",
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 46,
+    "name": "Jacob Duffie",
+    "sim": false,
+    "team": [
+     372,
+     8,
+     770
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 16,
+  "also": {},
+  "clips": [
+   "adl3-duffy-50-b1"
+  ]
+ },
+ {
+  "id": "adl3-renshaw2",
+  "kind": "scene",
+  "code": "m3.L0-31",
+  "build": 585,
+  "found": "2026-12-19",
+  "spec": {
+   "fmt": "TEST",
+   "inn": 2,
+   "day": 2,
+   "country": "AUS",
+   "tod": "day",
+   "target": 0,
+   "base": 3,
+   "bat": "AUS",
+   "bowl": "NZ",
+   "batNames": {
+    "1": "Travis Heed",
+    "2": "Matt Renshore",
+    "3": "Jack Claytun",
+    "4": "Steve Smyth",
+    "5": "Cam Grean",
+    "6": "Josh Ingliss",
+    "7": "Alex Carree",
+    "8": "Michael Neeser",
+    "9": "Mitch Starke",
+    "10": "Scott Boulund",
+    "11": "Mitch Swepsun"
+   },
+   "bowlNames": {
+    "1": "Tom Lathum",
+    "2": "Devon Conwey",
+    "3": "Henry Nicolls",
+    "4": "Rachin Ravindraa",
+    "5": "Daryl Mitchel",
+    "6": "Tom Blundel",
+    "7": "Glenn Philips",
+    "8": "Nathan Smithe",
+    "9": "Jacob Duffie",
+    "10": "Matt Fishor",
+    "11": "Michael Raye"
+   },
+   "id": "adl3-renshaw2",
+   "score": "29/0",
+   "overs": "7.4",
+   "thisOver": [
+    "\u2022",
+    "\u2022",
+    "\u2022",
+    "\u2022"
+   ],
+   "you": {
+    "pos": 2,
+    "runs": 3,
+    "balls": 26,
+    "f": 0,
+    "s": 0,
+    "skill": 4
+   },
+   "partner": {
+    "pos": 1,
+    "runs": 24,
+    "balls": 21
+   },
+   "bowler": "Nathan Smithe",
+   "bowlerFig": {
+    "b": 22,
+    "r": 6,
+    "w": 0
+   },
+   "play": [
+    {
+     "swing": "drive",
+     "leads": [
+      0.26,
+      0.2,
+      0.3,
+      0.23,
+      0.16
+     ],
+     "want": "caught legal at:keeper|slip|gully",
+     "hold": 80
+    }
+   ]
+  },
+  "leads": [
+   0.3
+  ],
+  "produces": [
+   "Matt Renshore: OUT ct \u2020Keeper b Nathan Smithe edge [Outside edge], you 3* -> 29/1"
+  ],
+  "results": [
+   {
+    "runs": 0,
+    "wkt": true,
+    "kind": "caught",
+    "how": "ct \u2020Keeper b Nathan Smithe",
+    "runout": false,
+    "shot": "Outside edge",
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": true,
+    "free": false,
+    "you": true,
+    "r0": 3,
+    "name": "Matt Renshore",
+    "sim": false,
+    "team": [
+     29,
+     1,
+     47
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 209,
+  "also": {},
+  "clips": [
+   "adl3-renshaw2-b1"
+  ]
+ },
+ {
+  "id": "adl3-head-65",
+  "kind": "scene",
+  "code": "m1.L0-1",
+  "build": 585,
+  "found": "2026-12-19",
+  "spec": {
+   "fmt": "TEST",
+   "inn": 2,
+   "day": 2,
+   "country": "AUS",
+   "tod": "day",
+   "target": 0,
+   "base": 1,
+   "bat": "AUS",
+   "bowl": "NZ",
+   "batNames": {
+    "1": "Travis Heed",
+    "2": "Matt Renshore",
+    "3": "Jack Claytun",
+    "4": "Steve Smyth",
+    "5": "Cam Grean",
+    "6": "Josh Ingliss",
+    "7": "Alex Carree",
+    "8": "Michael Neeser",
+    "9": "Mitch Starke",
+    "10": "Scott Boulund",
+    "11": "Mitch Swepsun"
+   },
+   "bowlNames": {
+    "1": "Tom Lathum",
+    "2": "Devon Conwey",
+    "3": "Henry Nicolls",
+    "4": "Rachin Ravindraa",
+    "5": "Daryl Mitchel",
+    "6": "Tom Blundel",
+    "7": "Glenn Philips",
+    "8": "Nathan Smithe",
+    "9": "Jacob Duffie",
+    "10": "Matt Fishor",
+    "11": "Michael Raye"
+   },
+   "id": "adl3-head-65",
+   "score": "102/2",
+   "overs": "40.5",
+   "extras": 6,
+   "thisOver": [
+    "\u2022",
+    "1",
+    "\u2022",
+    "\u2022",
+    "1"
+   ],
+   "you": {
+    "pos": 1,
+    "runs": 59,
+    "balls": 97,
+    "f": 6,
+    "s": 1
+   },
+   "partner": {
+    "pos": 4,
+    "runs": 23,
+    "balls": 72
+   },
+   "bowler": "Glenn Philips",
+   "bowlerFig": {
+    "b": 41,
+    "r": 14,
+    "w": 0
+   },
+   "play": [
+    {
+     "swing": "loft",
+     "leads": [
+      0.12,
+      0.13,
+      0.14,
+      0.11
+     ],
+     "want": "six legal noedge",
+     "hold": 100
+    }
+   ]
+  },
+  "leads": [
+   0.14
+  ],
+  "produces": [
+   "Travis Heed: 6 runs (boundary) [Slash over point], you 65* -> 108/2"
+  ],
+  "results": [
+   {
+    "runs": 6,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "shot": "Slash over point",
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 59,
+    "name": "Travis Heed",
+    "sim": false,
+    "team": [
+     108,
+     2,
+     246
+    ],
+    "target": 0
+   }
+  ],
+  "secs": 21,
+  "also": {},
+  "clips": [
+   "adl3-head-65-b1"
+  ]
  }
 ]
