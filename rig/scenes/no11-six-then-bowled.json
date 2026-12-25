@@ -1,0 +1,74 @@
+{
+ "id": "no11-six-then-bowled",
+ "fmt": "TEST",
+ "bat": "ENG",
+ "bowl": "SA",
+ "inn": 1,
+ "day": 2,
+ "country": "SA",
+ "batNames": {
+  "1": "Zak Crawly",
+  "2": "Ben Duckit",
+  "3": "Jacob Bethel",
+  "4": "Joe Roote",
+  "5": "Harry Brooke",
+  "6": "Ben Stoaks",
+  "7": "Jamie Smithe",
+  "8": "Gus Atkinsun",
+  "9": "Brydon Cars",
+  "10": "Jofra Archar",
+  "11": "Josh Tung"
+ },
+ "bowlNames": {
+  "1": "Aiden Markrem",
+  "2": "Ryan Rickeltun",
+  "3": "Tony de Zorzee",
+  "4": "Temba Bavumah",
+  "5": "David Bedinghem",
+  "6": "Kyle Verreyn",
+  "7": "Wiaan Muldar",
+  "8": "Marco Jansin",
+  "9": "Keshav Maharaje",
+  "10": "Kagiso Rabadah",
+  "11": "Anrich Nortjee"
+ },
+ "score": "312/9",
+ "overs": "88.1",
+ "target": 0,
+ "you": {
+  "pos": 11,
+  "runs": 0,
+  "balls": 3,
+  "skill": 6
+ },
+ "partner": {
+  "pos": 7,
+  "runs": 61,
+  "balls": 97
+ },
+ "bowler": "pace",
+ "play": [
+  {
+   "swing": "loft",
+   "leads": [
+    0.14,
+    0.12,
+    0.16,
+    0.13
+   ],
+   "want": "six",
+   "hold": 60
+  },
+  {
+   "swing": "loft",
+   "leads": [
+    0.3,
+    0.26,
+    0.34,
+    0.22
+   ],
+   "want": "bowled",
+   "hold": 90
+  }
+ ]
+}

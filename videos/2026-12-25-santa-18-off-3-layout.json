@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "problems": [],
+ "cuts": [],
+ "hook": {
+  "release_s": 1.0,
+  "text_on_frame0": true,
+  "voiced": false,
+  "seconds": 15.7,
+  "music": "xmas-jingle-1"
+ }
+}

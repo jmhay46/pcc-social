@@ -1,0 +1,5 @@
+HIT {'base': 1500, 'k': 2, 'bw': 'Paddy Cummerford', 'head': 'NO BALL +0', 'sub': 'Lofted on-drive | Caught, but not out (no ball). Play on', 'bat': ['Devlin Conroy', 4, 2, None], 'score': [5, 0, 1]}
+  W 1500 3 True CAUGHT! Taken at Mid-on
+  W 1500 4 True CAUGHT! Taken at Mid-on
+  W 1500 6 True CAUGHT! Taken at Mid-on
+HIT {'base': 1500, 'k': 32, 'bw': 'Paddy Cummerford', 'head': 'NO BALL +0', 'sub': 'Lofted cover drive | Caught, but not out (no ball). Play on', 'bat': ['Tim Lathbury', 0, 12, None], 'score': [6, 3, 30]}

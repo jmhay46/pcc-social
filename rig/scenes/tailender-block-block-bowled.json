@@ -1,0 +1,4 @@
+{"id": "tailender-block-block-bowled", "fmt": "TEST", "bat": "PAK", "bowl": "ENG", "score": "283/8", "overs": "96.3", "inn": 1, "day": 2,
+ "you": {"pos": 10, "runs": 0, "balls": 0, "skill": 3}, "partner": {"runs": 41, "balls": 88}, "bowler": "pace",
+ "play": [{"swing": "drive", "lead": null, "want": "dot notout"}, {"swing": "drive", "lead": null, "want": "dot notout"},
+          {"swing": "loft", "leads": [0.30, 0.26], "want": "bowled"}]}

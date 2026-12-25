@@ -1,0 +1,3 @@
+{"id": "last-ball-six-to-win", "fmt": "T20", "bat": "ENG", "bowl": "SA", "score": "171/7", "overs": "19.5", "target": 177,
+ "you": {"pos": 7, "runs": 31, "balls": 17}, "partner": {"runs": 4, "balls": 5}, "bowler": "pace", "thisOver": ["1", "4", "•", "2", "1"],
+ "play": [{"swing": "loft", "leads": [0.12, 0.14], "want": "six win"}]}

@@ -1,0 +1,43 @@
+{
+ "id": "howto-six-b",
+ "target": 0,
+ "fmt": "T20",
+ "bat": "AUS",
+ "bowl": "IND",
+ "bowler": "pace",
+ "score": "84/3",
+ "overs": "11.3",
+ "you": {
+  "pos": 5,
+  "runs": 0,
+  "balls": 0
+ },
+ "partner": {
+  "pos": 3,
+  "runs": 33,
+  "balls": 24
+ },
+ "thisOver": [
+  "1",
+  "4",
+  "W"
+ ],
+ "bowlerFig": {
+  "b": 15,
+  "r": 19,
+  "w": 1
+ },
+ "play": [
+  {
+   "swing": "loft",
+   "leads": [
+    0.12,
+    0.14,
+    0.13,
+    0.11
+   ],
+   "want": "six legal",
+   "hold": 90
+  }
+ ]
+}

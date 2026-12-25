@@ -1,0 +1,81 @@
+{
+ "id": "rjk-lastball",
+ "fmt": "T20",
+ "bat": "IND",
+ "bowl": "SL",
+ "batNames": {
+  "1": "Abhishek Sharmah",
+  "2": "Vaibhav Suryavanshy",
+  "3": "Ishan Kishen",
+  "4": "Shreyas Iyar",
+  "5": "Tilak Varmah",
+  "6": "Shivam Dubay",
+  "7": "Naman Dheer",
+  "8": "Axar Patell",
+  "9": "Arshdeep Singhh",
+  "10": "Prince Yadev",
+  "11": "Varun Chakravorty"
+ },
+ "bowlNames": {
+  "1": "Pathum Nisunka",
+  "2": "Sineth Jayawardine",
+  "3": "Kusal Mendiss",
+  "4": "Kamindu Mendiss",
+  "5": "Janith Liyanaje",
+  "6": "Eshan Malingga",
+  "7": "Tharindu Rathnayak",
+  "8": "Maheesh Theekshanna",
+  "9": "Chamindu Wickramasinga",
+  "10": "Dasun Shanakka",
+  "11": "Nuwan Thusharra"
+ },
+ "country": "IND",
+ "tod": "night",
+ "score": "165/5",
+ "overs": "19.5",
+ "target": 166,
+ "you": {
+  "pos": 7,
+  "runs": 6,
+  "balls": 4,
+  "f": 1,
+  "s": 0,
+  "hand": "R"
+ },
+ "partner": {
+  "pos": 6,
+  "runs": 24,
+  "balls": 14,
+  "f": 3,
+  "s": 1
+ },
+ "bowler": "Tharindu Rathnayak",
+ "bowlerFig": {
+  "b": 17,
+  "r": 22,
+  "w": 1
+ },
+ "thisOver": [
+  "•",
+  "•",
+  "2",
+  "4",
+  "1"
+ ],
+ "play": [
+  {
+   "swing": "drive",
+   "leads": [
+    0.17,
+    0.15,
+    0.2
+   ],
+   "want": "runs:1 win legal",
+   "run": 0.25,
+   "hold": 110
+  }
+ ],
+ "hud": {
+  "hit": false
+ }
+}

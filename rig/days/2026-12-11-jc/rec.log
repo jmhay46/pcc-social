@@ -1,0 +1,6 @@
+/tmp/rig/clips/jc_0/ 236 frames
+/tmp/rig/clips/jc_1/ 320 frames
+/tmp/rig/clips/jc_2/ 367 frames
+/tmp/rig/clips/jc_3/ 235 frames
+null
+('jc out in sim', [['sim', ['Jack Clayson', 14, 25, None], 66, 2, 102], ['partner', 'NO RUN', 66, 2], ['partner', 'NO RUN', 66, 2], ['partner', 'NO RUN', 66, 2], ['partner', 'NO RUN', 66, 2], ['partner', 'DOT BALL', 66, 2], ['partner', 'NO RUN', 66, 2], ['jcleave', 'NO RUN', 66, 2], ['jcleave', 'NO RUN', 66, 2], ['jc', 14, 'SIX!', 'Lofted cover drive · 93 m', 20, None, 72, 2], ['sim', ['Jack Clayson', 43, 68, None], 115, 3, 186], ['jc', 43, 'NO RUN', 'Lofted straight drive', 43, None, 115, 3], ['sim', ['Jack Clayson', 63, 95, None], 151, 3, 228], ['jc', 63, 'SIX!', 'Lofted cover drive · 95 m', 69, None, 157, 3], ['sim', ['Jack Clayson', 86, 105, None], 174, 3, 240], ['partner', 'NO RUN', 174, 3], ['partner', 'DOT BALL', 174, 3], ['partner', 'NO RUN', 174, 3], ['partner', 'NO RUN', 174, 3], ['partner', 'NO RUN', 174, 3], ['partner', 'DOT BALL', 174, 3], ['jc', 86, 'CAUGHT!', 'Taken at Deep cover', -1, True, 174, 4], ['sim', None, 275, 10, 434]])

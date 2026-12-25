@@ -1,0 +1,49 @@
+{
+ "id": "lib-wait-b",
+ "hud": {
+  "hit": false
+ },
+ "target": 0,
+ "fmt": "TEST",
+ "bat": "SA",
+ "bowl": "AUS",
+ "inn": 1,
+ "day": 1,
+ "bowler": "pace",
+ "score": "212/4",
+ "overs": "61.4",
+ "you": {
+  "pos": 6,
+  "runs": 0,
+  "balls": 1
+ },
+ "partner": {
+  "pos": 3,
+  "runs": 88,
+  "balls": 170
+ },
+ "thisOver": [
+  "•",
+  "•",
+  "W",
+  "•"
+ ],
+ "bowlerFig": {
+  "b": 100,
+  "r": 38,
+  "w": 2
+ },
+ "play": [
+  {
+   "swing": "drive",
+   "leads": [
+    0.26,
+    0.3,
+    0.22,
+    0.34
+   ],
+   "want": "bowled nosub:No_shot_offered",
+   "hold": 90
+  }
+ ]
+}

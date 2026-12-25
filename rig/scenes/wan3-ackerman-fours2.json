@@ -1,0 +1,105 @@
+{
+ "fmt": "TEST",
+ "bat": "SA",
+ "bowl": "ENG",
+ "inn": 4,
+ "day": 3,
+ "country": "SA",
+ "tod": "day",
+ "batNames": {
+  "1": "Aiden Markrem",
+  "2": "Marques Akerman",
+  "3": "Zubayr Hamzah",
+  "4": "Temba Bavumah",
+  "5": "David Bedinghem",
+  "6": "Ryan Rickeltun",
+  "7": "Wiaan Muldar",
+  "8": "Marco Jansin",
+  "9": "Simon Harmar",
+  "10": "Kagiso Rabadah",
+  "11": "Anrich Nortjee"
+ },
+ "bowlNames": {
+  "1": "Ben Duckitt",
+  "2": "Emilio Gaye",
+  "3": "Asa Tryb",
+  "4": "Joe Roote",
+  "5": "Harry Brooke",
+  "6": "Jordan Cocks",
+  "7": "Dan Lawrense",
+  "8": "Gus Atkinsun",
+  "9": "Jofra Archar",
+  "10": "Ollie Robinsun",
+  "11": "Sonny Bayker"
+ },
+ "target": 551,
+ "id": "wan3-ackerman-fours2",
+ "testSc": [
+  {
+   "team": "opp",
+   "runs": 372,
+   "wkts": 10,
+   "balls": 560
+  },
+  {
+   "team": "us",
+   "runs": 150,
+   "wkts": 10,
+   "balls": 300
+  },
+  {
+   "team": "opp",
+   "runs": 328,
+   "wkts": 8,
+   "balls": 432
+  }
+ ],
+ "score": "117/2",
+ "overs": "19.4",
+ "extras": 1,
+ "thisOver": [
+  "4",
+  "4",
+  "4",
+  "4"
+ ],
+ "bowler": "Sonny Bayker",
+ "bowlerFig": {
+  "b": 22,
+  "r": 33,
+  "w": 0
+ },
+ "you": {
+  "pos": 2,
+  "runs": 80,
+  "balls": 64
+ },
+ "partner": {
+  "pos": 4,
+  "runs": 1,
+  "balls": 6
+ },
+ "play": [
+  {
+   "swing": "loft",
+   "leads": [
+    0.14,
+    0.13,
+    0.15
+   ],
+   "want": "four legal",
+   "hold": 30
+  },
+  {
+   "swing": "drive",
+   "leads": [
+    0.17,
+    0.2,
+    0.11,
+    0.24
+   ],
+   "want": "four legal",
+   "hold": 45
+  }
+ ]
+}

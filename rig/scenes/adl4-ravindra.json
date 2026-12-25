@@ -1,0 +1,85 @@
+{
+ "fmt": "TEST",
+ "inn": 3,
+ "day": 4,
+ "country": "AUS",
+ "tod": "day",
+ "target": 0,
+ "base": 1,
+ "bat": "NZ",
+ "bowl": "AUS",
+ "batNames": {
+  "1": "Tom Lathum",
+  "2": "Devon Conwey",
+  "3": "Henry Nicolls",
+  "4": "Rachin Ravindraa",
+  "5": "Daryl Mitchel",
+  "6": "Tom Blundel",
+  "7": "Glenn Philips",
+  "8": "Nathan Smithe",
+  "9": "Jacob Duffie",
+  "10": "Matt Fishor",
+  "11": "Michael Raye"
+ },
+ "bowlNames": {
+  "1": "Travis Heed",
+  "2": "Matt Renshore",
+  "3": "Jack Claytun",
+  "4": "Steve Smyth",
+  "5": "Cam Grean",
+  "6": "Josh Ingliss",
+  "7": "Alex Carree",
+  "8": "Michael Neeser",
+  "9": "Mitch Starke",
+  "10": "Scott Boulund",
+  "11": "Mitch Swepsun"
+ },
+ "id": "adl4-ravindra",
+ "score": "118/2",
+ "overs": "42.0",
+ "thisOver": [],
+ "you": {
+  "pos": 4,
+  "runs": 29,
+  "balls": 55
+ },
+ "partner": {
+  "pos": 2,
+  "runs": 58,
+  "balls": 118
+ },
+ "bowler": "Scott Boulund",
+ "bowlerFig": {
+  "b": 66,
+  "r": 31,
+  "w": 1
+ },
+ "play": [
+  {
+   "swing": "loft",
+   "leads": [
+    0.2,
+    0.24,
+    0.28,
+    0.32
+   ],
+   "want": "caught noedge legal at:mid|leg|square",
+   "hold": 80
+  }
+ ],
+ "testSc": [
+  {
+   "team": "us",
+   "runs": 384,
+   "wkts": 10,
+   "balls": 789
+  },
+  {
+   "team": "opp",
+   "runs": 363,
+   "wkts": 10,
+   "balls": 701
+  }
+ ],
+ "dayBalls": 198
+}

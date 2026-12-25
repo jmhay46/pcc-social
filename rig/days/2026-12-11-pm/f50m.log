@@ -1,0 +1,10 @@
+base 600 start ['Paddy Cummerford', 43, 83, None] 334 7 564
+    600 0 None 334 8
+  stop 600 1 False None 334 8 565 ['wait', None, None]
+base 600 None 59
+  simstop 601 138 None 472 4
+base 601 None 130
+  simstop 602 114 None 392 8
+base 602 None 189
+  simstop 603 83 None 274 8
+base 603 None 236

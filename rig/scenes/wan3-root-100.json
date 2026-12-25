@@ -1,0 +1,89 @@
+{
+ "fmt": "TEST",
+ "bat": "ENG",
+ "bowl": "SA",
+ "inn": 3,
+ "day": 3,
+ "country": "SA",
+ "tod": "day",
+ "batNames": {
+  "1": "Ben Duckitt",
+  "2": "Emilio Gaye",
+  "3": "Asa Tryb",
+  "4": "Joe Roote",
+  "5": "Harry Brooke",
+  "6": "Dan Lawrense",
+  "7": "Jordan Cocks",
+  "8": "Gus Atkinsun",
+  "9": "Jofra Archar",
+  "10": "Ollie Robinsun",
+  "11": "Sonny Bayker"
+ },
+ "bowlNames": {
+  "1": "Aiden Markrem",
+  "2": "Marques Akerman",
+  "3": "Zubayr Hamzah",
+  "4": "Temba Bavumah",
+  "5": "David Bedinghem",
+  "6": "Ryan Rickeltun",
+  "7": "Wiaan Muldar",
+  "8": "Marco Jansin",
+  "9": "Simon Harmar",
+  "10": "Kagiso Rabadah",
+  "11": "Anrich Nortjee"
+ },
+ "target": 0,
+ "id": "wan3-root-100",
+ "testSc": [
+  {
+   "team": "us",
+   "runs": 372,
+   "wkts": 10,
+   "balls": 560
+  },
+  {
+   "team": "opp",
+   "runs": 150,
+   "wkts": 10,
+   "balls": 300
+  }
+ ],
+ "score": "268/6",
+ "overs": "62.4",
+ "extras": 6,
+ "thisOver": [
+  "1",
+  "\u2022",
+  "\u2022",
+  "1"
+ ],
+ "bowler": "Anrich Nortjee",
+ "bowlerFig": {
+  "b": 88,
+  "r": 66,
+  "w": 2
+ },
+ "you": {
+  "pos": 4,
+  "runs": 96,
+  "balls": 153
+ },
+ "partner": {
+  "pos": 8,
+  "runs": 14,
+  "balls": 26
+ },
+ "play": [
+  {
+   "swing": "loft",
+   "leads": [
+    0.14,
+    0.13,
+    0.15
+   ],
+   "want": "four reach:100 legal",
+   "hold": 110
+  }
+ ],
+ "dayBalls": 220
+}

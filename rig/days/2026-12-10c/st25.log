@@ -1,0 +1,19 @@
+function
+ok
+0 [None, '', '', None, None, None, None]
+1106 [None, 'The Green Cap', "RON'S CLIPBOARD · LEVEL 24 · OPENER\nTHE GREEN CAP\n\nHARD\n\nTest debut at the Gabba", None, None, None, None]
+click Bat
+1125 ['guard', '', '', 0, 0, 0, None]
+1170 ['wait', '', '', 0, 0, 0, None]
+1216 ['runup', '', '', 0, 0, 0, None]
+1266 ['ball', '', '', 0, 0, 0, None]
+1290 ['result', '', '', 0, 0, 1, 'BEATEN']
+1404 ['wait', '', '', 0, 0, 1, None]
+1435 ['runup', '', '', 0, 0, 1, None]
+1486 ['ball', '', '', 0, 0, 1, None]
+1509 ['field', '', '', 0, 0, 1, None]
+1574 ['result', '', '', 0, 1, 2, 'RUN OUT!']
+1667 [None, 'Out for 0. Needed 80.', 'THE GREEN CAP · NOT THIS TIME\nOUT FOR 0. NEEDED 80.\n\nEllery writes one word in h', None, None, None, None]
+click Try again
+1710 [None, '', 'ROAD TO GLORY · PROLOGUE · BOXING DAY BACKYARD\nSAM PIXEL\nSIGN IN\nSTORY SLOTS\nBAC', None, None, None, None]
+click Play

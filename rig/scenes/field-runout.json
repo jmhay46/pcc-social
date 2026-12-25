@@ -1,0 +1,4 @@
+{"id": "field-runout", "kind": "bowl", "fmt": "T20", "bowl": "AUS", "bat": "IND", "diff": "super", "score": "148/4", "overs": "18.2", "tries": 240, "workers": 3,
+ "balls": [{"del": "seam", "len": "good", "line": "off", "release": "perfect", "field": "steer",
+            "hit": {"want": "1", "dir": [-35, -20, 20, 35, -50, 50], "v": [11, 13, 15, 18], "lo": [0, 3]},
+            "throw": {"end": "auto", "grade": 3}, "want": "runout", "hold": 50}]}

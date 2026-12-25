@@ -1,0 +1,76 @@
+{
+ "fmt": "ODI",
+ "bat": "PAK",
+ "bowl": "IND",
+ "country": "PAK",
+ "tod": "day",
+ "batNames": {
+  "1": "Mudassar Nazzar",
+  "2": "Mohsin Khann",
+  "3": "Rameez Rajah",
+  "4": "Javed Miandaad",
+  "5": "Saleem Malick",
+  "6": "Abdul Qadeer",
+  "7": "Imran Khann",
+  "8": "Manzoor Elahee",
+  "9": "Wasim Akrum",
+  "10": "Zulqarnayn",
+  "11": "Tauseef Ahmid"
+ },
+ "bowlNames": {
+  "1": "Kris Srikkant",
+  "2": "Sunil Gavaskur",
+  "3": "Dilip Vengsarker",
+  "4": "Kirti Azaad",
+  "5": "Mohd Azharudeen",
+  "6": "Ravi Shastree",
+  "7": "Chandu Pandat",
+  "8": "Kapil Dayv",
+  "9": "Madan Laal",
+  "10": "Chetan Sharmah",
+  "11": "Maninder Sing"
+ },
+ "target": 246,
+ "bowler": "Chetan Sharmah",
+ "id": "sharjah86-six",
+ "score": "242/9",
+ "overs": "49.5",
+ "thisOver": [
+  "W",
+  "4",
+  "1",
+  "W",
+  "1"
+ ],
+ "bowlerFig": {
+  "b": 53,
+  "r": 45,
+  "w": 3
+ },
+ "you": {
+  "pos": 4,
+  "runs": 110,
+  "balls": 113,
+  "f": 3,
+  "s": 2,
+  "hand": "R"
+ },
+ "partner": {
+  "pos": 11,
+  "runs": 1,
+  "balls": 1
+ },
+ "play": [
+  {
+   "swing": "loft",
+   "leads": [
+    0.14,
+    0.17,
+    0.2
+   ],
+   "want": "six legal win shot:lofted_on-drive|hook,_in_the_air",
+   "hold": 110
+  }
+ ],
+ "base": 1
+}

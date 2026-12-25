@@ -1,0 +1,81 @@
+{
+ "id": "ctk-axar3",
+ "fmt": "T20",
+ "bat": "SL",
+ "bowl": "IND",
+ "batNames": {
+  "1": "Pathum Nisunka",
+  "2": "Lahiru Udarra",
+  "3": "Kusal Mendiss",
+  "4": "Kamindu Mendiss",
+  "5": "Dasun Shanakka",
+  "6": "Janith Liyanaje",
+  "7": "Chamindu Wickramasinga",
+  "8": "Tharindu Rathnayak",
+  "9": "Maheesh Theekshanna",
+  "10": "Eshan Malingga",
+  "11": "Nuwan Thusharra"
+ },
+ "bowlNames": {
+  "1": "Abhishek Sharmah",
+  "2": "Vaibhav Suryavanshy",
+  "3": "Ishan Kishen",
+  "4": "Shreyas Iyar",
+  "5": "Tilak Varmah",
+  "6": "Naman Dheer",
+  "7": "Axar Patell",
+  "8": "Shivam Dubay",
+  "9": "Varun Chakravorty",
+  "10": "Arshdeep Singhh",
+  "11": "Prince Yadev"
+ },
+ "country": "IND",
+ "tod": "night",
+ "pitch": "slow",
+ "score": "135/6",
+ "overs": "18.4",
+ "target": 151,
+ "you": {
+  "pos": 8,
+  "runs": 1,
+  "balls": 1,
+  "f": 0,
+  "s": 0,
+  "hand": "R"
+ },
+ "partner": {
+  "pos": 5,
+  "runs": 39,
+  "balls": 24,
+  "f": 4,
+  "s": 2
+ },
+ "bowler": "Axar Patell",
+ "bowlerFig": {
+  "b": 16,
+  "r": 15,
+  "w": 2
+ },
+ "thisOver": [
+  "W",
+  "1",
+  "•",
+  "1"
+ ],
+ "play": [
+  {
+   "swing": "loft",
+   "leads": [
+    0.2,
+    0.24,
+    0.17,
+    0.1
+   ],
+   "want": "caught",
+   "hold": 80
+  }
+ ],
+ "hud": {
+  "hit": false
+ }
+}

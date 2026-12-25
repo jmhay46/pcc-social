@@ -1,0 +1,73 @@
+{
+ "fmt": "T20",
+ "bat": "AUS",
+ "bowl": "AUS",
+ "country": "Australia",
+ "pitch": "flat",
+ "id": "jfm-100",
+ "batTeam": {
+  "name": "Melbourne Renegades",
+  "col": "#c8102e"
+ },
+ "bowlTeam": {
+  "name": "Sydney Sixers",
+  "col": "#e5007d"
+ },
+ "batNames": {
+  "1": "Jonny Bearstow",
+  "2": "Jake Fraser-McGirk",
+  "3": "Ollie Peek",
+  "4": "Harry Dickson",
+  "5": "Will Sutherlund",
+  "6": "Michael Bracewel",
+  "7": "Tom Rodgers",
+  "8": "Josh Brownn",
+  "9": "Jason Berendorf",
+  "10": "Brendan Doget",
+  "11": "Mustafiz Rahmon"
+ },
+ "bowlNames": {
+  "1": "Josh Philipe",
+  "2": "Daniel Hughs",
+  "3": "Kurtis Pattersen",
+  "4": "Moises Henrikes",
+  "5": "Jordan Silke",
+  "6": "Jack Edwardz",
+  "7": "Hayden Kerr",
+  "8": "Ben Dwarshoos",
+  "9": "Sean Abot",
+  "10": "Todd Murfy",
+  "11": "Steve O'Keef"
+ },
+ "tod": "night",
+ "score": "113/1",
+ "overs": "7.2",
+ "target": 0,
+ "you": {
+  "pos": 2,
+  "runs": 94,
+  "balls": 31,
+  "skill": 8
+ },
+ "partner": {
+  "pos": 3,
+  "runs": 4,
+  "balls": 3
+ },
+ "bowler": "pace",
+ "play": [
+  {
+   "swing": "loft",
+   "leads": [
+    0.12,
+    0.14,
+    0.13
+   ],
+   "want": "six reach:100",
+   "hold": 60
+  }
+ ],
+ "hud": {
+  "hit": false
+ }
+}

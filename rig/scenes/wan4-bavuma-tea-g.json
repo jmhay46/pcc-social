@@ -1,0 +1,93 @@
+{
+ "fmt": "TEST",
+ "bat": "SA",
+ "bowl": "ENG",
+ "inn": 4,
+ "day": 4,
+ "country": "SA",
+ "tod": "day",
+ "batNames": {
+  "1": "Aiden Markrem",
+  "2": "Marques Akerman",
+  "3": "Zubayr Hamzah",
+  "4": "Temba Bavumah",
+  "5": "David Bedinghem",
+  "6": "Ryan Rickeltun",
+  "7": "Lhuandre Pretorias",
+  "8": "Marco Jansin",
+  "9": "Simon Harmar",
+  "10": "Kagiso Rabadah",
+  "11": "Anrich Nortjee"
+ },
+ "bowlNames": {
+  "1": "Ben Duckitt",
+  "2": "Emilio Gaye",
+  "3": "Asa Tryb",
+  "4": "Joe Roote",
+  "5": "Harry Brooke",
+  "6": "Jordan Cocks",
+  "7": "Dan Lawrense",
+  "8": "Gus Atkinsun",
+  "9": "Jofra Archar",
+  "10": "Ollie Robinsun",
+  "11": "Sonny Bayker"
+ },
+ "target": 551,
+ "id": "wan4-bavuma-tea-g",
+ "testSc": [
+  {
+   "team": "opp",
+   "runs": 372,
+   "wkts": 10,
+   "balls": 560
+  },
+  {
+   "team": "us",
+   "runs": 150,
+   "wkts": 10,
+   "balls": 300
+  },
+  {
+   "team": "opp",
+   "runs": 328,
+   "wkts": 8,
+   "balls": 432
+  }
+ ],
+ "score": "302/5",
+ "overs": "83.4",
+ "thisOver": [
+  "0",
+  "0",
+  "0",
+  "0"
+ ],
+ "bowler": "Gus Atkinsun",
+ "you": {
+  "pos": 4,
+  "runs": 81,
+  "balls": 160,
+  "skill": 5
+ },
+ "partner": {
+  "pos": 7,
+  "runs": 20,
+  "balls": 59
+ },
+ "play": [
+  {
+   "swing": "drive",
+   "leads": [
+    0.2,
+    0.06,
+    0.24,
+    0.1
+   ],
+   "want": "caught edge legal",
+   "hold": 90
+  }
+ ],
+ "dayBalls": 220,
+ "pitch": "green",
+ "weather": "overcast"
+}

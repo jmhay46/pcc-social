@@ -1,0 +1,48 @@
+{
+ "id": "lib-99-b",
+ "hud": {
+  "hit": false
+ },
+ "target": 0,
+ "fmt": "TEST",
+ "bat": "PAK",
+ "bowl": "ENG",
+ "inn": 1,
+ "day": 2,
+ "bowler": "pace",
+ "score": "243/4",
+ "overs": "70.4",
+ "you": {
+  "pos": 4,
+  "runs": 99,
+  "balls": 182
+ },
+ "partner": {
+  "runs": 34,
+  "balls": 61
+ },
+ "thisOver": [
+  "•",
+  "•",
+  "•",
+  "4"
+ ],
+ "bowlerFig": {
+  "b": 106,
+  "r": 53,
+  "w": 1
+ },
+ "play": [
+  {
+   "swing": "drive",
+   "leads": [
+    0.26,
+    0.3,
+    0.22,
+    0.34
+   ],
+   "want": "bowled nosub:No_shot_offered",
+   "hold": 90
+  }
+ ]
+}

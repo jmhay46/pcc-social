@@ -1,0 +1,9 @@
+batting first after 1 boot(s)
+/tmp/rig/clips/d9aM_t0/ 332 frames
+try 0 swungAt -1.2270913518101753e-05 ['result', 'WIDE', '+1 extra, bowl again', 1, 0, 0] after: ['result', 'BEATEN', 'Swing and a miss', 1, 0, 1] errs []
+batting first after 3 boot(s)
+/tmp/rig/clips/d9aM_t1/ 420 frames
+try 1 swungAt -0.007534430542739062 ['result', 'NO RUN', 'Pull shot', 0, 0, 1] after: ['field', None, None, 0, 0, 1] errs []
+batting first after 3 boot(s)
+/tmp/rig/clips/d9aM_t2/ 329 frames
+try 2 swungAt 0.004294138733892301 ['result', 'BOWLED!', 'b Brent Bolte', 0, 1, 1] after: ['wait', None, None, 0, 1, 1] errs []

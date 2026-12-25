@@ -1,0 +1,21 @@
+/tmp/rig/clips/bk_0/ 259 frames
+0 ['Devlin Conroy', 0, 0, None] 0 0 0 -> ['NO RUN', 'Forward defence'] 0 0
+/tmp/rig/clips/bk_1/ 134 frames
+1 ['Devlin Conroy', 0, 1, None] 0 0 1 -> ['DOT BALL', 'Left alone'] 0 0
+/tmp/rig/clips/bk_2/ 149 frames
+2 ['Tim Lathbury', 11, 20, None] 23 0 36 -> ['DOT BALL', 'Left alone'] 23 0
+/tmp/rig/clips/bk_3/ 212 frames
+3 ['Devlin Conroy', 17, 30, None] 45 0 78 -> ['NO RUN', 'Forward defence'] 45 0
+/tmp/rig/clips/bk_4/ 236 frames
+4 ['Devlin Conroy', 31, 61, None] 65 0 120 -> ['NO RUN', 'Forward defence'] 65 0
+/tmp/rig/clips/bk_5/ 257 frames
+5 ['Devlin Conroy', 45, 80, None] 96 0 162 -> ['DOT BALL', 'Left alone'] 96 0
+/tmp/rig/clips/bk_6/ 341 frames
+6 ['Tim Lathbury', 60, 101, None] 120 0 204 -> ['NO RUN', 'Forward defence'] 120 0
+/tmp/rig/clips/bk_7/ 237 frames
+7 ['Tim Lathbury', 67, 121, None] 139 0 246 -> ['NO RUN', 'Forward defence'] 139 0
+/tmp/rig/clips/bk_8/ 237 frames
+8 ['Tim Lathbury', 79, 145, None] 154 0 282 -> ['NO RUN', 'Forward defence'] 154 0
+/tmp/rig/clips/bk_9/ 234 frames
+9 ['Devlin Conroy', 78, 150, None] 172 0 312 -> ['NO RUN', 'Forward defence'] 172 0
+errs []
