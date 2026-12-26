@@ -5,11 +5,11 @@ OUT = "/tmp/rig/crowd/"
 BASE = "you"
 CAST = {  # name: (overrides, frames [(face, pose, walk)])
  "bay13": ({"skin": "#eea58a", "shirt": "#f2c200", "stripe": "#1e6b3a", "pants": "#1e6b3a", "hat": "h_zinc", "hairStyle": "short", "hair": "#c9a35a", "big": 1},
-           [("laugh", "cheer", 0), ("happy", "wave", 0)]),
+           [("laugh", "cheer", 0), ("happy", "wave", 0), ("laugh", "down", 0)]),
  "dad": ({"shirt": "#3a6ea5", "pants": "#d8c9a0", "hat": "h_floppyhat", "beard": 1, "hair": "#7a6a5a", "big": 1},
-         [("angry", "wave", 0), ("angry", "hips", 0)]),
+         [("angry", "wave", 0), ("angry", "hips", 0), ("happy", "down", 0)]),
  "kiwi": ({"shirt": "#c9b48a", "stripe": "#8a7550", "pants": "#c9b48a", "hairStyle": "curly", "hair": "#5a3a22", "beard": 1},
-          [("smug", "cross", 0), ("laugh", "cheer", 0)]),
+          [("smug", "cross", 0), ("laugh", "cheer", 0), ("smug", "down", 0)]),
  "kid": ({"kid": 1, "shirt": "#f4f4f0", "stripe": "#1e6b3a", "pants": "#2e5aa8", "hat": "h_hoopedcap", "hair": "#3a2a1a"},
          [("neutral", "down", 0), ("laugh", "cheer", 0)]),
  "auntie": ({"shirt": "#d65a8a", "pants": "#f4efe0", "sunhat": "#f0d890", "hairStyle": "long", "hair": "#3a2a1a"},

@@ -151,3 +151,17 @@ def wet(g, k, n=140, seed=7):
         x0 = r.randint(-200, W); y0 = r.randint(0, H); sp = r.randint(40, 70)
         y = (y0 + k * sp) % (H + 100) - 50; x = x0 + int((y - y0) * 0.18)
         d.rectangle([x, y, x + 5, y + 34], fill=(200, 215, 235, 255))
+def phone(im, w=420, bezel=18):
+    """a pixel phone with the given frame on its screen (RGBA)"""
+    sh = im.convert("RGB").resize((w, int(w * 16 / 9)), Image.NEAREST)
+    W_, H_ = w + 2 * bezel, sh.height + 2 * bezel + 40
+    p = Image.new("RGBA", (W_ + 12, H_ + 12), (0, 0, 0, 0)); d = ImageDraw.Draw(p)
+    d.rectangle([12, 12, W_ + 11, H_ + 11], fill=(0, 0, 0, 120))
+    d.rectangle([0, 0, W_ - 1, H_ - 1], fill=(24, 24, 30)); d.rectangle([4, 4, W_ - 5, H_ - 5], outline=(70, 70, 84), width=4)
+    p.paste(sh, (bezel, bezel + 20)); d.rectangle([W_ // 2 - 30, 8, W_ // 2 + 30, 14], fill=(60, 60, 70))
+    return p
+def card(g0, k, head="PLAY IT FREE", sub="IN YOUR BROWSER OR ON IPHONE", foot="FREE ON THE APP STORE"):
+    from PIL import ImageFilter
+    g = Image.blend(g0.convert("RGB").filter(ImageFilter.GaussianBlur(8)), Image.new("RGB", (W, H), (12, 10, 18)), 0.45)
+    c = E.cta_card(head, sub, "pixelcricketclub.com", foot, reveal=1 + k // 9, sub_px=46, foot_px=46)
+    E.paste(g, c, W / 2, 900, decor=True); return g

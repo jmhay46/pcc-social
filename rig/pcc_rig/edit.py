@@ -423,15 +423,15 @@ def mosaic(im, block):
 
 
 
-def cta_card(head, sub, url, foot, head_col=PRED, url_col=(232, 182, 40), reveal=99, w=684, sub_px=52):
+def cta_card(head, sub, url, foot, head_col=PRED, url_col=(232, 182, 40), reveal=99, w=684, sub_px=52, foot_px=32):
     """End card (13 Dec, Michael: 'better end card, make the website bigger, more CTA'). Same pixel panel look:
     cream, notched corners, ink border, hard shadow. Headline, a short call to action, the web address big on
     its own ink 'button' with a pixel arrow, and a small footer. reveal = how many of the 4 rows are drawn
     (for a row-by-row reveal); the button is row 3."""
-    fh, fs, fu, ff = (ImageFont.truetype(PX, z) for z in (92, sub_px, 58, 32))   # sub_px: smaller for a long second line (18 Dec)
+    fh, fs, fu, ff = (ImageFont.truetype(PX, z) for z in (92, sub_px, 58, foot_px))   # foot_px: 26 Dec, a bigger App Store line   # sub_px: smaller for a long second line (18 Dec)
     pad, gap = 40, 22
     uw = fu.getlength(url); bw_btn, bh_btn = int(uw + 120), 112
-    rows_h = 92 + gap + 52 + gap * 2 + bh_btn + gap + 34
+    rows_h = 92 + gap + 52 + gap * 2 + bh_btn + gap + foot_px + 2
     bw, bh = w, int(rows_h + pad * 2)
     sh, n, B = 14, 8, 8
     im = Image.new("RGBA", (bw + sh, bh + sh), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
