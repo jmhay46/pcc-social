@@ -1,4 +1,5 @@
-# 26 Dec 2026 rain video 1: "Rain at the MCG. Meanwhile, on my phone..." (split screen). Top: the game's own rain at the
+# 26 Dec 2026 rain video 1 (v2, Michael: the game's rain looked like it went up, and the top froze: the top is now our own
+# drawing of the ground with the covers on, raining down, animated the whole way): "Rain at the MCG. Meanwhile, on my phone..." (split screen). Top: the game's own rain at the
 # Test (scene bd26-rain, drizzle set in the scene). Bottom: a phone showing the same game in the sun, real sixes
 # (scene bd26-crowd ball 3; bd26-sun6 if found). One box on the seam. End card: website and App Store.
 import sys, os; sys.path.insert(0, "/home/claude/pcc-social/rig"); sys.path.insert(0, "/home/claude/pcc-social/rig/days/2026-12-26")
@@ -19,7 +20,7 @@ SIXES = [six_frames("bd26-crowd-b1", 26, 14), six_frames("bd26-crowd-b2", 22, 10
 
 def split(k, fr):
     g = Image.new("RGB", (E.W, E.H), (20, 18, 28))
-    top = Image.open(RAIN[min(k, len(RAIN) - 1)]).convert("RGB").resize((E.W, E.H)).crop((0, 40, 1080, 1000)); g.paste(top, (0, 0))
+    top = C.covers(k).convert("RGB").crop((0, 300, 1080, 1260)); g.paste(top, (0, 0))
     p = C.phone(E.fr(*fr), w=450, bezel=14); g.paste(p, (int(W2 - p.width / 2), 1010), p)
     return g
 t = 0
@@ -27,7 +28,7 @@ for fr, res, nb in SIXES:
     t0 = V.add(len(fr), lambda k, fr=fr, t0=V.N: split(t0 + k, fr[k]))
     sfx += [(t0 + nb - 1, "bat", 0.22)]
 sfx.append((V.N - 40, "six", 0.28))
-V.text(0, V.N, [("RAIN AT THE MCG", 58, "ink"), ("SUNSHINE ON MY PHONE", 54, "blue")], 960)
+V.text(0, V.N, [("COVERS ON AT THE MCG", 54, "ink"), ("SUNSHINE ON MY PHONE", 54, "blue")], 960)
 LAST = [None]
 def endc(k):
     if LAST[0] is None: LAST[0] = split(0, SIXES[-1][0][-1])

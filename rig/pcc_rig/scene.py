@@ -146,9 +146,6 @@ window.__scene = (sc) => __rng.run('scene', () => {
     if (sc.testSc) { game.test.sc = sc.testSc.map(x => Object.assign({}, x)); game.test.k = Math.max(game.test.k || 0, sc.testSc.length) }  // earlier innings, so the scoreboard reads 'Lead by N'
   }
   game.rain = null; game.rainTarget = 0; game.light = null;
-  // 26 Dec: optional rain (the game's own planRain shape): drizzle starts after `at` more balls, rain stops play `drizzle` balls later
-  if (sc.rain) { const R = sc.rain; game.rain = {stage: 'idle', done: false, at: (fc ? game.total : balls) + (R.at || 0), lost: R.lost || 20,
-                 outcome: R.outcome || 'resume', drizzle: R.drizzle == null ? 2 : R.drizzle}; if (R.cur) { game.rainCur = R.cur; game.rainTarget = R.cur } }
   // the bowler for this over: by name, or 'spin' / 'pace'
   if (sc.bowler) {
     const w = sc.bowler, ok = b => b && (b.name === w || (w === 'spin' ? b.type === 'spin' : w === 'pace' ? b.type !== 'spin' : false));
@@ -172,6 +169,9 @@ window.__scene = (sc) => __rng.run('scene', () => {
     bwNow.w = F.w != null ? F.w : Math.min(wkts, Math.floor(RN(0, 2.4)));
   }
   beginInnings();
+  // 26 Dec: optional rain (set after beginInnings, which clears it) (the game's own planRain shape): drizzle starts after `at` more balls, rain stops play `drizzle` balls later
+  if (sc.rain) { const R = sc.rain; game.rain = {stage: 'idle', done: false, at: (fc ? game.total : balls) + (R.at || 0), lost: R.lost || 20,
+                 outcome: R.outcome || 'resume', drizzle: R.drizzle == null ? 2 : R.drizzle}; if (R.cur) { game.rainCur = R.cur; game.rainTarget = R.cur } }
   const bw = game.bowlers[bwI()];
   return {you: you.name, youRuns: you.runs, partner: pb.name, partnerRuns: pb.runs, score: game.runs + '/' + game.wkts,
           balls: game.balls, target: game.target, bowler: bw && bw.name, btype: bw && bw.type, phase: game.phase};

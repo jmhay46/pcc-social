@@ -165,3 +165,18 @@ def card(g0, k, head="PLAY IT FREE", sub="IN YOUR BROWSER OR ON IPHONE", foot="F
     g = Image.blend(g0.convert("RGB").filter(ImageFilter.GaussianBlur(8)), Image.new("RGB", (W, H), (12, 10, 18)), 0.45)
     c = E.cta_card(head, sub, "pixelcricketclub.com", foot, reveal=1 + k // 9, sub_px=46, foot_px=46)
     E.paste(g, c, W / 2, 900, decor=True); return g
+def covers(k):
+    """a pixel ground under rain with the covers on (our drawing of the real-world side, not gameplay)"""
+    g = Image.new("RGBA", (W, H), (88, 110, 140, 255)); d = ImageDraw.Draw(g)
+    d.rectangle([0, 0, W, 300], fill=(120, 136, 160))
+    r = random.Random(5)
+    for row in range(5):                                     # a strip of stand and crowd
+        y0 = 300 + row * 46; d.rectangle([0, y0, W, y0 + 46], fill=(96, 100, 116))
+        for x in range(-10, W, 34): d.rectangle([x, y0 + 10, x + 22, y0 + 40], fill=r.choice([(160, 70, 60), (60, 90, 140), (200, 170, 60), (70, 120, 80), (200, 200, 200)]))
+    d.rectangle([0, 530, W, H], fill=(62, 112, 66))
+    for y in range(530, H, 70): d.rectangle([0, y, W, y + 34], fill=(68, 120, 72))
+    d.polygon([(380, 600), (700, 600), (820, 1500), (260, 1500)], fill=(226, 226, 222))      # the covers on the square
+    for i in range(6):
+        y = 600 + i * 150; d.line([(380 - (y - 600) * 0.133, y), (700 + (y - 600) * 0.133, y)], fill=(190, 190, 190), width=6)
+    for x in (520, 560): d.line([(x, 600), (x + (x - 540) * 0.5, 1500)], fill=(200, 200, 200), width=4)
+    wet(g, k, n=220); return g
