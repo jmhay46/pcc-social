@@ -3,10 +3,10 @@
  "problems": [],
  "cuts": [],
  "hook": {
-  "release_s": 1.0,
   "text_on_frame0": true,
   "voiced": false,
-  "seconds": 12.4,
-  "music": "chip-261222"
+  "seconds": 18.5,
+  "music": "chip-261222",
+  "cutaways": true
  }
 }

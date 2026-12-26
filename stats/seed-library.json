@@ -15659,5 +15659,259 @@
    "bd26-crowd-b2",
    "bd26-crowd-b3"
   ]
+ },
+ {
+  "id": "bd26-rain",
+  "kind": "scene",
+  "code": "m1.L0-4",
+  "build": 822,
+  "found": "2026-12-26",
+  "spec": {
+   "fmt": "TEST",
+   "inn": 1,
+   "day": 1,
+   "country": "AUS",
+   "tod": "day",
+   "target": 0,
+   "bat": "AUS",
+   "bowl": "NZ",
+   "batNames": {
+    "1": "Travis Heed",
+    "2": "Matt Renshore",
+    "3": "Jack Claytun",
+    "4": "Steve Smyth",
+    "5": "Cam Grean",
+    "6": "Josh Ingliss",
+    "7": "Alex Carree",
+    "8": "Michael Neeser",
+    "9": "Mitch Starke",
+    "10": "Scott Boulund",
+    "11": "Mitch Swepsun"
+   },
+   "bowlNames": {
+    "1": "Tom Lathum",
+    "2": "Devon Conwey",
+    "3": "Henry Nicolls",
+    "4": "Rachin Ravindraa",
+    "5": "Daryl Mitchel",
+    "6": "Tom Blundel",
+    "7": "Glenn Philips",
+    "8": "Nathan Smithe",
+    "9": "Jacob Duffie",
+    "10": "Matt Fishor",
+    "11": "Michael Raye"
+   },
+   "hud": {
+    "hit": false
+   },
+   "noAch": true,
+   "id": "bd26-rain",
+   "score": "31/0",
+   "overs": "6.2",
+   "pitch": "green",
+   "weather": "overcast",
+   "you": {
+    "pos": 1,
+    "runs": 17,
+    "balls": 22,
+    "skill": 7
+   },
+   "partner": {
+    "pos": 2,
+    "runs": 12,
+    "balls": 17
+   },
+   "bowler": "Matt Henree",
+   "bowlerFig": {
+    "b": 20,
+    "r": 14,
+    "w": 0
+   },
+   "thisOver": [
+    "\u2022",
+    "\u2022"
+   ],
+   "rain": {
+    "at": 0,
+    "drizzle": 1,
+    "cur": 0.45
+   },
+   "play": [
+    {
+     "swing": "drive",
+     "leads": [
+      0.17,
+      0.14,
+      0.2
+     ],
+     "want": "four legal",
+     "hold": 200
+    }
+   ]
+  },
+  "leads": [
+   0.17
+  ],
+  "produces": [
+   "Travis Heed: 4 runs (boundary) [Square cut], you 21* -> 35/0"
+  ],
+  "results": [
+   {
+    "runs": 4,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "shot": "Square cut",
+    "len": 6.015412479201805,
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 17,
+    "name": "Travis Heed",
+    "sim": false,
+    "team": [
+     35,
+     0,
+     39
+    ],
+    "target": 0,
+    "sub": "Square cut, 63 m"
+   }
+  ],
+  "secs": 54,
+  "also": {},
+  "clips": [
+   "bd26-rain-b1"
+  ]
+ },
+ {
+  "id": "bd26-clayton",
+  "kind": "scene",
+  "code": "m1.L0-15",
+  "build": 822,
+  "found": "2026-12-26",
+  "spec": {
+   "fmt": "TEST",
+   "inn": 1,
+   "day": 1,
+   "country": "AUS",
+   "tod": "day",
+   "target": 0,
+   "bat": "AUS",
+   "bowl": "NZ",
+   "batNames": {
+    "1": "Travis Heed",
+    "2": "Matt Renshore",
+    "3": "Jack Claytun",
+    "4": "Steve Smyth",
+    "5": "Cam Grean",
+    "6": "Josh Ingliss",
+    "7": "Alex Carree",
+    "8": "Michael Neeser",
+    "9": "Mitch Starke",
+    "10": "Scott Boulund",
+    "11": "Mitch Swepsun"
+   },
+   "bowlNames": {
+    "1": "Tom Lathum",
+    "2": "Devon Conwey",
+    "3": "Henry Nicolls",
+    "4": "Rachin Ravindraa",
+    "5": "Daryl Mitchel",
+    "6": "Tom Blundel",
+    "7": "Glenn Philips",
+    "8": "Nathan Smithe",
+    "9": "Jacob Duffie",
+    "10": "Matt Henree",
+    "11": "Michael Raye"
+   },
+   "hud": {
+    "hit": false
+   },
+   "noAch": true,
+   "id": "bd26-clayton",
+   "score": "58/1",
+   "overs": "17.3",
+   "pitch": "green",
+   "weather": "overcast",
+   "you": {
+    "pos": 3,
+    "runs": 19,
+    "balls": 41,
+    "skill": 4
+   },
+   "partner": {
+    "pos": 1,
+    "runs": 31,
+    "balls": 64
+   },
+   "bowler": "Matt Henree",
+   "bowlerFig": {
+    "b": 45,
+    "r": 19,
+    "w": 1
+   },
+   "thisOver": [
+    "\u2022",
+    "1",
+    "\u2022"
+   ],
+   "play": [
+    {
+     "swing": "drive",
+     "leads": [
+      0.3,
+      0.2,
+      0.26,
+      0.34,
+      0.14
+     ],
+     "want": "out legal",
+     "hold": 100
+    }
+   ]
+  },
+  "leads": [
+   0.2
+  ],
+  "produces": [
+   "Jack Claytun: OUT c Devon Conwey b Matt Henree edge [Outside edge], you 19* -> 58/2"
+  ],
+  "results": [
+   {
+    "runs": 0,
+    "wkt": true,
+    "kind": "caught",
+    "how": "c Devon Conwey b Matt Henree",
+    "runout": false,
+    "shot": "Outside edge",
+    "len": 5.343527089612166,
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": true,
+    "free": false,
+    "you": true,
+    "r0": 19,
+    "name": "Jack Claytun",
+    "sim": false,
+    "team": [
+     58,
+     2,
+     106
+    ],
+    "target": 0,
+    "sub": "Diving catch at Gully"
+   }
+  ],
+  "secs": 184,
+  "also": {},
+  "clips": [
+   "bd26-clayton-b1"
+  ]
  }
 ]

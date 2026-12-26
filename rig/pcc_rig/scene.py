@@ -146,6 +146,9 @@ window.__scene = (sc) => __rng.run('scene', () => {
     if (sc.testSc) { game.test.sc = sc.testSc.map(x => Object.assign({}, x)); game.test.k = Math.max(game.test.k || 0, sc.testSc.length) }  // earlier innings, so the scoreboard reads 'Lead by N'
   }
   game.rain = null; game.rainTarget = 0; game.light = null;
+  // 26 Dec: optional rain (the game's own planRain shape): drizzle starts after `at` more balls, rain stops play `drizzle` balls later
+  if (sc.rain) { const R = sc.rain; game.rain = {stage: 'idle', done: false, at: (fc ? game.total : balls) + (R.at || 0), lost: R.lost || 20,
+                 outcome: R.outcome || 'resume', drizzle: R.drizzle == null ? 2 : R.drizzle}; if (R.cur) { game.rainCur = R.cur; game.rainTarget = R.cur } }
   // the bowler for this over: by name, or 'spin' / 'pace'
   if (sc.bowler) {
     const w = sc.bowler, ok = b => b && (b.name === w || (w === 'spin' ? b.type === 'spin' : w === 'pace' ? b.type !== 'spin' : false));
@@ -219,7 +222,7 @@ def check(want, r):
               "boundary": r["boundary"], "dot": runs == 0 and not out and not r["wide"] and not r["noball"],
               "out": out, "notout": not out, "bowled": out and r["kind"] == "bowled", "caught": out and r["kind"] == "caught",
               "lbw": out and r["kind"] == "lbw", "stumped": out and r["kind"] == "stumped", "runout": out and r["runout"],
-              "legal": not r["wide"] and not r["noball"], "edge": r["edge"], "noedge": not r["edge"],
+              "legal": not r["wide"] and not r["noball"], "noball": r["noball"], "edge": r["edge"], "noedge": not r["edge"],
               "win": r["target"] > 0 and r["team"][0] >= r["target"]}.get(k)
         if k == "runs":
             ok = runs == int(v)
