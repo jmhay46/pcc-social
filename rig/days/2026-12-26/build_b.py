@@ -1,5 +1,5 @@
 # 26 Dec 2026 B: "Boxing Day on the couch" (relatable, AI voice). Three consecutive real balls (scenes/bd26-pav.json:
-# forward defence, forward defence, caught at gully). Part of Michael's A/B/C test (A exclamations, B voice, C cards).
+# square cut for no run, left alone, bowled). Part of Michael's A/B/C test (A exclamations, B voice, C cards).
 import sys; sys.path.insert(0, "/home/claude/pcc-social/rig")
 from pcc_rig import short
 S = "bd26-pav2"
