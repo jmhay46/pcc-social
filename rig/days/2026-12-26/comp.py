@@ -86,7 +86,23 @@ def pav(g, x, y, s=2):
     for dx, dy, c in ((-12, -19, (200, 30, 50)), (2, -20, (120, 60, 160)), (12, -17, (200, 30, 50)), (-3, -13, (250, 200, 60))): R(dx, dy, dx + 7, dy + 7, c)
 # ---- timeline
 class Video:
-    def __init__(s): s.segs = []          # (n, draw(k) -> RGB image, kind)
+    def __init__(s, minw=0):
+        s.segs = []          # (n, draw(k) -> RGB image, kind)
+        s.texts = []         # (start, end, lines, cy): the one dialog box, drawn after the blends so boxes never ghost
+        s.bubs = []          # (start, end, text, x, y, kw): speech bubbles, also drawn on top
+        s.minw = minw
+    def text(s, a, b, lines, cy=1400): s.texts.append((a, b, lines, cy))
+    def bubble(s, a, b, t, x, y, **kw): s.bubs.append((a, b, t, x, y, kw))
+    def overlay(s, g, i):
+        g = g.convert("RGBA")
+        for a, b, t, x, y, kw in s.bubs:
+            if a <= i < b: E.paste(g, bubble(t, **kw), x, y, decor=True)
+        for n, (a, b, ls, cy) in enumerate(s.texts):
+            if a <= i < b:
+                first = n == 0 and a == 0
+                chars = None if first else len(ls[0][0]) + 2 * max(0, i - a - 1)
+                E.paste(g, box(ls, chars=chars, minw=s.minw), W / 2, cy)
+        return g.convert("RGB")
     def add(s, n, fn, kind="cut"): s.segs.append((n, fn, kind)); return sum(x[0] for x in s.segs) - n
     def game(s, frames, over=None):
         """frames: list of (clip, i); over(g, k) may draw on top"""
@@ -106,9 +122,9 @@ class Video:
                     pn, pf, _ = s.segs[j - 1]; g = Image.blend(pf(pn - 1).convert("RGB"), g.convert("RGB"), 0.5 + (k + 1) / TR)
                 if j + 1 < len(s.segs) and n - k <= TR // 2:
                     nn, nf, _ = s.segs[j + 1]; g = Image.blend(g.convert("RGB"), nf(0).convert("RGB"), (TR // 2 - (n - k) + 1) / TR)
-                return g.convert("RGB")
+                return s.overlay(g, i)
             t += n
-        return s.segs[-1][1](s.segs[-1][0] - 1).convert("RGB")
+        return s.overlay(s.segs[-1][1](s.segs[-1][0] - 1), i)
     def render(s, name, sfx=(), voice=(), seed=None, vol=0.7, sheet=False):
         if sheet:
             picks = list(range(0, s.N, 14)) + [s.N - 1]

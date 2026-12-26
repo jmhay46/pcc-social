@@ -6,6 +6,8 @@
  "hook": {
   "text_on_frame0": true,
   "voiced": true,
+  "seconds": 15.8,
+  "music": "chip-261213",
   "cutaways": true
  }
 }
