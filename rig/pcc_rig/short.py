@@ -168,7 +168,7 @@ def build(spec, sheet=False):
             g = E.Image.blend(g, dim, [0.2, 0.38, 0.52, 0.6][min(k, 3)] if D <= 4 else 0.6 * min(1, (k + 1) / D))
             o = E.panel(outro, chars=len(outro[0][0]) + max(0, k - 2) * 2, minw=(TAG.width - 24) if TAG else 0, **KW)
             E.paste(g, o, CX, OCY)
-            if TAG and spec.get("flag"): E.paste(g, TAG, CX, OCY - (o.height - 12) / 2 - (TAG.height - 12) / 2 + 2)   # 26 Dec: the FLASHBACK tag stays on the closing box
+            if TAG: E.paste(g, TAG, CX, OCY - (o.height - 12) / 2 - (TAG.height - 12) / 2 + 2)   # 26 Dec: the fixed tag (FLASHBACK or VOICED BY AI) stays on the closing box
             return g
         g = E.fr(*flat[i][0]).convert("RGB")
         si = seg_of(i); k = i - starts[si]

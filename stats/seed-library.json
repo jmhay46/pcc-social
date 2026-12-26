@@ -15081,5 +15081,583 @@
    "mcg10-98-3c-b2",
    "mcg10-98-3c-b3"
   ]
+ },
+ {
+  "id": "bd26-pav",
+  "kind": "scene",
+  "code": "m1.L0-1.L1-0.L2-8",
+  "build": 822,
+  "found": "2026-12-26",
+  "spec": {
+   "fmt": "TEST",
+   "inn": 1,
+   "day": 1,
+   "country": "AUS",
+   "tod": "day",
+   "target": 0,
+   "bat": "AUS",
+   "bowl": "NZ",
+   "batNames": {
+    "1": "Travis Heed",
+    "2": "Matt Renshore",
+    "3": "Jack Claytun",
+    "4": "Steve Smyth",
+    "5": "Cam Grean",
+    "6": "Josh Ingliss",
+    "7": "Alex Carree",
+    "8": "Michael Neeser",
+    "9": "Mitch Starke",
+    "10": "Scott Boulund",
+    "11": "Mitch Swepsun"
+   },
+   "bowlNames": {
+    "1": "Tom Lathum",
+    "2": "Devon Conwey",
+    "3": "Henry Nicolls",
+    "4": "Rachin Ravindraa",
+    "5": "Daryl Mitchel",
+    "6": "Tom Blundel",
+    "7": "Glenn Philips",
+    "8": "Nathan Smithe",
+    "9": "Jacob Duffie",
+    "10": "Matt Fishor",
+    "11": "Michael Raye"
+   },
+   "hud": {
+    "hit": false
+   },
+   "id": "bd26-pav",
+   "score": "171/3",
+   "overs": "55.2",
+   "thisOver": [
+    "\u2022",
+    "\u2022"
+   ],
+   "you": {
+    "pos": 4,
+    "runs": 31,
+    "balls": 118,
+    "skill": 5
+   },
+   "partner": {
+    "pos": 5,
+    "runs": 12,
+    "balls": 47
+   },
+   "bowler": "Matt Fishor",
+   "bowlerFig": {
+    "b": 86,
+    "r": 31,
+    "w": 1
+   },
+   "play": [
+    {
+     "swing": "drive",
+     "lead": null,
+     "want": "dot notout legal noedge",
+     "hold": 35
+    },
+    {
+     "swing": "drive",
+     "lead": null,
+     "want": "dot notout legal noedge",
+     "hold": 35
+    },
+    {
+     "swing": "drive",
+     "leads": [
+      0.3,
+      0.2,
+      0.24,
+      0.34
+     ],
+     "want": "out legal",
+     "hold": 90
+    }
+   ]
+  },
+  "leads": [
+   null,
+   null,
+   0.24
+  ],
+  "produces": [
+   "Steve Smyth: 0 runs [Forward defence], you 31* -> 171/3",
+   "Steve Smyth: 0 runs [Forward defence], you 31* -> 171/3",
+   "Steve Smyth: OUT c Tom Lathum b Matt Fishor edge [Outside edge], you 31* -> 171/4"
+  ],
+  "results": [
+   {
+    "runs": 0,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "shot": "Forward defence",
+    "len": 5.779754751814642,
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 31,
+    "name": "Steve Smyth",
+    "sim": false,
+    "team": [
+     171,
+     3,
+     333
+    ],
+    "target": 0,
+    "sub": "Forward defence"
+   },
+   {
+    "runs": 0,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "shot": "Forward defence",
+    "len": 6.756523370408868,
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 31,
+    "name": "Steve Smyth",
+    "sim": false,
+    "team": [
+     171,
+     3,
+     334
+    ],
+    "target": 0,
+    "sub": "Forward defence"
+   },
+   {
+    "runs": 0,
+    "wkt": true,
+    "kind": "caught",
+    "how": "c Tom Lathum b Matt Fishor",
+    "runout": false,
+    "shot": "Outside edge",
+    "len": 2.894614398181089,
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": true,
+    "free": false,
+    "you": true,
+    "r0": 31,
+    "name": "Steve Smyth",
+    "sim": false,
+    "team": [
+     171,
+     4,
+     335
+    ],
+    "target": 0,
+    "sub": "Taken at Gully"
+   }
+  ],
+  "secs": 207,
+  "also": {},
+  "clips": [
+   "bd26-pav-b1",
+   "bd26-pav-b2",
+   "bd26-pav-b3"
+  ]
+ },
+ {
+  "id": "bd26-pav2",
+  "kind": "scene",
+  "code": "m1.L0-0.L1-0.L2-0",
+  "build": 822,
+  "found": "2026-12-26",
+  "spec": {
+   "fmt": "TEST",
+   "inn": 1,
+   "day": 1,
+   "country": "AUS",
+   "tod": "day",
+   "target": 0,
+   "bat": "AUS",
+   "bowl": "NZ",
+   "batNames": {
+    "1": "Travis Heed",
+    "2": "Matt Renshore",
+    "3": "Jack Claytun",
+    "4": "Steve Smyth",
+    "5": "Cam Grean",
+    "6": "Josh Ingliss",
+    "7": "Alex Carree",
+    "8": "Michael Neeser",
+    "9": "Mitch Starke",
+    "10": "Scott Boulund",
+    "11": "Mitch Swepsun"
+   },
+   "bowlNames": {
+    "1": "Tom Lathum",
+    "2": "Devon Conwey",
+    "3": "Henry Nicolls",
+    "4": "Rachin Ravindraa",
+    "5": "Daryl Mitchel",
+    "6": "Tom Blundel",
+    "7": "Glenn Philips",
+    "8": "Nathan Smithe",
+    "9": "Jacob Duffie",
+    "10": "Matt Fishor",
+    "11": "Michael Raye"
+   },
+   "hud": {
+    "hit": false
+   },
+   "id": "bd26-pav2",
+   "score": "171/3",
+   "overs": "55.2",
+   "thisOver": [
+    "\u2022",
+    "\u2022"
+   ],
+   "you": {
+    "pos": 4,
+    "runs": 31,
+    "balls": 118,
+    "skill": 4
+   },
+   "partner": {
+    "pos": 5,
+    "runs": 12,
+    "balls": 47
+   },
+   "bowler": "Matt Fishor",
+   "bowlerFig": {
+    "b": 86,
+    "r": 31,
+    "w": 1
+   },
+   "play": [
+    {
+     "swing": "drive",
+     "leads": [
+      0.3,
+      0.34
+     ],
+     "want": "dot notout legal noedge",
+     "hold": 35
+    },
+    {
+     "swing": "drive",
+     "leads": [
+      0.3,
+      0.34,
+      0.27
+     ],
+     "want": "dot notout legal noedge",
+     "hold": 35
+    },
+    {
+     "swing": "drive",
+     "leads": [
+      0.3,
+      0.34,
+      0.27,
+      0.24
+     ],
+     "want": "bowled",
+     "hold": 90
+    }
+   ]
+  },
+  "leads": [
+   0.3,
+   0.34,
+   0.3
+  ],
+  "produces": [
+   "Steve Smyth: 0 runs [Square cut], you 31* -> 171/3",
+   "Steve Smyth: 0 runs [Square cut], you 31* -> 171/3",
+   "Steve Smyth: OUT b Matt Fishor [Square cut], you 31* -> 171/4"
+  ],
+  "results": [
+   {
+    "runs": 0,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "shot": "Square cut",
+    "len": 6.315009688344869,
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 31,
+    "name": "Steve Smyth",
+    "sim": false,
+    "team": [
+     171,
+     3,
+     333
+    ],
+    "target": 0,
+    "sub": "Square cut"
+   },
+   {
+    "runs": 0,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "shot": "Square cut",
+    "len": 5.756523370408868,
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 31,
+    "name": "Steve Smyth",
+    "sim": false,
+    "team": [
+     171,
+     3,
+     334
+    ],
+    "target": 0,
+    "sub": "Left alone"
+   },
+   {
+    "runs": 0,
+    "wkt": true,
+    "kind": "bowled",
+    "how": "b Matt Fishor",
+    "runout": false,
+    "shot": "Square cut",
+    "len": 2.6530714809369838,
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 31,
+    "name": "Steve Smyth",
+    "sim": false,
+    "team": [
+     171,
+     4,
+     335
+    ],
+    "target": 0,
+    "sub": "b Matt Fishor"
+   }
+  ],
+  "secs": 34,
+  "also": {},
+  "clips": [
+   "bd26-pav2-b1",
+   "bd26-pav2-b2",
+   "bd26-pav2-b3"
+  ]
+ },
+ {
+  "id": "bd26-crowd",
+  "kind": "scene",
+  "code": "m1.L0-0.L1-0.L2-12",
+  "build": 822,
+  "found": "2026-12-26",
+  "spec": {
+   "fmt": "TEST",
+   "inn": 1,
+   "day": 1,
+   "country": "AUS",
+   "tod": "day",
+   "target": 0,
+   "bat": "AUS",
+   "bowl": "NZ",
+   "batNames": {
+    "1": "Travis Heed",
+    "2": "Matt Renshore",
+    "3": "Jack Claytun",
+    "4": "Steve Smyth",
+    "5": "Cam Grean",
+    "6": "Josh Ingliss",
+    "7": "Alex Carree",
+    "8": "Michael Neeser",
+    "9": "Mitch Starke",
+    "10": "Scott Boulund",
+    "11": "Mitch Swepsun"
+   },
+   "bowlNames": {
+    "1": "Tom Lathum",
+    "2": "Devon Conwey",
+    "3": "Henry Nicolls",
+    "4": "Rachin Ravindraa",
+    "5": "Daryl Mitchel",
+    "6": "Tom Blundel",
+    "7": "Glenn Philips",
+    "8": "Nathan Smithe",
+    "9": "Jacob Duffie",
+    "10": "Matt Fishor",
+    "11": "Michael Raye"
+   },
+   "hud": {
+    "hit": false
+   },
+   "id": "bd26-crowd",
+   "score": "214/5",
+   "overs": "68.3",
+   "thisOver": [
+    "\u2022",
+    "1",
+    "\u2022"
+   ],
+   "you": {
+    "pos": 7,
+    "runs": 24,
+    "balls": 40,
+    "skill": 7
+   },
+   "partner": {
+    "pos": 8,
+    "runs": 9,
+    "balls": 21
+   },
+   "bowler": "Glenn Philips",
+   "bowlerFig": {
+    "b": 51,
+    "r": 28,
+    "w": 1
+   },
+   "play": [
+    {
+     "swing": "drive",
+     "leads": [
+      0.3,
+      0.34
+     ],
+     "want": "dot notout legal",
+     "hold": 35
+    },
+    {
+     "swing": "drive",
+     "lead": null,
+     "want": "dot notout legal noedge",
+     "hold": 35
+    },
+    {
+     "swing": "loft",
+     "leads": [
+      0.12,
+      0.14,
+      0.13
+     ],
+     "want": "six",
+     "hold": 80
+    }
+   ],
+   "noAch": true
+  },
+  "leads": [
+   0.34,
+   null,
+   0.12
+  ],
+  "produces": [
+   "Alex Carree: 0 runs, you 24* -> 214/5",
+   "Alex Carree: 0 runs [Forward defence], you 24* -> 214/5",
+   "Alex Carree: 6 runs (boundary) [Slash over point], you 30* -> 220/5"
+  ],
+  "results": [
+   {
+    "runs": 0,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "shot": "",
+    "len": 5.515009688344869,
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 24,
+    "name": "Alex Carree",
+    "sim": false,
+    "team": [
+     214,
+     5,
+     412
+    ],
+    "target": 0,
+    "sub": "Left alone"
+   },
+   {
+    "runs": 0,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "shot": "Forward defence",
+    "len": 5.756523370408868,
+    "boundary": false,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 24,
+    "name": "Alex Carree",
+    "sim": false,
+    "team": [
+     214,
+     5,
+     413
+    ],
+    "target": 0,
+    "sub": "Forward defence"
+   },
+   {
+    "runs": 6,
+    "wkt": false,
+    "kind": "",
+    "how": "",
+    "runout": false,
+    "shot": "Slash over point",
+    "len": 5.239061491539316,
+    "boundary": true,
+    "wide": false,
+    "noball": false,
+    "edge": false,
+    "free": false,
+    "you": true,
+    "r0": 24,
+    "name": "Alex Carree",
+    "sim": false,
+    "team": [
+     220,
+     5,
+     414
+    ],
+    "target": 0,
+    "sub": "Slash over point, 74 m"
+   }
+  ],
+  "secs": 221,
+  "also": {},
+  "clips": [
+   "bd26-crowd-b1",
+   "bd26-crowd-b2",
+   "bd26-crowd-b3"
+  ]
  }
 ]
