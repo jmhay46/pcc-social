@@ -63,3 +63,9 @@ Pick the cold open (it carries the AI voice note), two good shots and the result
 - Match: v Brisbane Blaze at home, batted first, rain cut it to 18 overs, 78 not out off 42, 169/5, lost by 4 wickets (DLS) in the last over. Length 1:34, music seed 6204, voice speed 1.05.
 - Cold open is the last ball (block, three runs, then the misclick) with the scores hidden, cut before the run out; the full ball plays later. Michael: "Love it".
 - No league table in the video.
+
+## Episode 5 notes (26 Dec 2026)
+- A sim commentary episode (Michael's idea: "slow down my sim watching and commentate it to show off the sim"). One 2:51 recording, 1180x2066 at 60 fps, crop `crop=1162:2066:9:0`. He made 13 off 6 and watched the rest at 8x; Sydney Maximums chased 187 with a six off the last ball. Length 1:28, music seed 7310, voice speed 1.05.
+- The sim was watched at 8x, so the last over is 3.6 s of footage. It is slowed to 0.33 to 0.2 (60 fps source helps) and looks a little steppy. For another sim episode, ask him to watch the finish at 1x or 2x.
+- Cold open shows the scores on purpose ("NEED 6 OFF 1" is the hook), slowed and frozen before the last ball.
+- Running thread: Jack Edwardes, run out by Michael's misclick in episode 4, made 42 off 17 here. Michael: "Love it".
