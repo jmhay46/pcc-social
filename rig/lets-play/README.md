@@ -57,3 +57,9 @@ Pick the cold open (it carries the AI voice note), two good shots and the result
 - Voice for this episode: speed 1.05 (not 1.1) and full sentences instead of one or two word fragments, after Michael asked to "fix the AI tone a bit". Voiced with `voice.say(text, path, speed=1.05)`. Use his full surname, Fraser-McGurk.
 - "Phillipe" is now in `voice.SAY_AS` (said like the cricketer, FILL-ih-pee).
 - No league table in the video (a DLS win was wrongly recorded as a loss; fixed in the game on dev build 751). Scores still run in order, so the placement shots come after the fifty.
+
+## Episode 4 notes (26 Dec 2026)
+- One 8:42 recording made in the iPhone app, full screen (592x1280, no Safari bars), so the usual crop cuts off the buttons. `ep4/build.py` uses `crop=592:1140:0:92`, scales to 998x1920, pads to 1080 and smears the edge columns (`fillborders`). The score blur boxes are different for this framing: `(160,62,155,178)`, `(312,98,560,50)`, `(160,18,330,42)`.
+- Match: v Brisbane Blaze at home, batted first, rain cut it to 18 overs, 78 not out off 42, 169/5, lost by 4 wickets (DLS) in the last over. Length 1:34, music seed 6204, voice speed 1.05.
+- Cold open is the last ball (block, three runs, then the misclick) with the scores hidden, cut before the run out; the full ball plays later. Michael: "Love it".
+- No league table in the video.
