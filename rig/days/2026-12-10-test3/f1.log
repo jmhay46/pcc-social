@@ -1,0 +1,43 @@
+batting first after 3 boot(s)
+0 target ['Magnus Labouchard', 47, 47, None] 102
+/tmp/rig/clips/f1_a0_n0/ 293 frames
+0 live 0 47 -> ['Magnus Labouchard', 47, 48, None] ['result', 'NO RUN', 'Slash over point', 74, 2, 109] 109
+/tmp/rig/clips/f1_a0_n1/ 264 frames
+0 live 1 47 -> ['Magnus Labouchard', 51, 49, None] ['result', 'FOUR!', 'Lofted straight drive · 76 m', 78, 2, 110] 110
+/tmp/rig/clips/f1_a0_n2/ 264 frames
+0 NEXTBALL ['result', 'NO RUN', 'Cover drive', 78, 2, 111] 111
+batting first after 1 boot(s)
+1 target ['Magnus Labouchard', 44, 86, None] 150
+/tmp/rig/clips/f1_a1_n0/ 167 frames
+1 live 0 44 -> ['Magnus Labouchard', 44, 87, None] ['result', 'BEATEN', 'Swing and a miss', 73, 1, 157] 157
+/tmp/rig/clips/f1_a1_n1/ 311 frames
+1 live 1 44 -> ['Magnus Labouchard', 44, 88, None] ['result', 'NO RUN', 'Slash over point', 73, 1, 158] 158
+/tmp/rig/clips/f1_a1_n2/ 148 frames
+1 live 2 44 -> ['Magnus Labouchard', 44, 89, None] ['result', 'BEATEN', 'Swing and a miss', 73, 1, 159] 159
+/tmp/rig/clips/f1_a1_n3/ 319 frames
+1 live 3 44 -> ['Magnus Labouchard', 44, 90, None] ['result', 'NO RUN', 'Late cut', 73, 1, 160] 160
+/tmp/rig/clips/f1_a1_n4/ 146 frames
+1 live 4 44 -> ['Magnus Labouchard', 44, 90, None] ['result', 'WIDE', '+1 extra, bowl again', 74, 1, 160] 160
+/tmp/rig/clips/f1_a1_n5/ 163 frames
+1 live 5 44 -> ['Magnus Labouchard', 44, 91, None] ['result', 'BEATEN', 'Swing and a miss', 74, 1, 161] 161
+/tmp/rig/clips/f1_a1_n6/ 162 frames
+1 live 6 44 -> ['Magnus Labouchard', 44, 92, None] ['result', 'BEATEN', 'Swing and a miss', 74, 1, 162] 162
+/tmp/rig/clips/f1_a1_n7/ 199 frames
+1 live 7 44 -> None ['result', 'CAUGHT!', 'Taken at Cover', 74, 2, 169] 169
+batting first after 1 boot(s)
+2 target ['Trent Heald', 44, 83, None] 150
+/tmp/rig/clips/f1_a2_n0/ 302 frames
+2 live 0 44 -> ['Trent Heald', 44, 84, None] ['result', 'NO RUN', 'Late cut', 79, 0, 151] 151
+/tmp/rig/clips/f1_a2_n1/ 289 frames
+2 live 1 44 -> ['Trent Heald', 44, 85, None] ['result', 'NO RUN', 'Slash over point', 79, 0, 152] 152
+/tmp/rig/clips/f1_a2_n2/ 203 frames
+2 live 2 44 -> None ['result', 'CAUGHT!', 'Taken at Mid-off', 79, 1, 153] 153
+batting first after 3 boot(s)
+3 target ['Trent Heald', 48, 61, None] 114
+/tmp/rig/clips/f1_a3_n0/ 306 frames
+3 live 0 48 -> ['Trent Heald', 48, 62, None] ['result', 'NO RUN', 'Lofted on-drive', 66, 0, 121] 121
+/tmp/rig/clips/f1_a3_n1/ 257 frames
+3 live 1 48 -> ['Trent Heald', 48, 63, None] ['result', 'NO RUN', 'Lofted straight drive', 66, 0, 122] 122
+/tmp/rig/clips/f1_a3_n2/ 212 frames
+3 live 2 48 -> None ['result', 'CAUGHT!', 'Taken at Mid-wicket', 66, 1, 123] 123
+BUDGET OUT

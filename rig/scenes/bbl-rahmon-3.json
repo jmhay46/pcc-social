@@ -1,0 +1,72 @@
+{
+ "fmt": "T20",
+ "bat": "AUS",
+ "bowl": "AUS",
+ "country": "India",
+ "pitch": "dusty",
+ "id": "bbl-rahmon-3",
+ "batTeam": {
+  "name": "Perth Scorchers",
+  "col": "#f37021"
+ },
+ "bowlTeam": {
+  "name": "Melbourne Renegades",
+  "col": "#c8102e"
+ },
+ "batNames": {
+  "1": "Mitch Marshe",
+  "2": "Zak Crawly",
+  "3": "Cooper Conolly",
+  "4": "Ashton Turna",
+  "5": "Aaron Hardy",
+  "6": "Ashton Agga",
+  "7": "Joel Curtiss",
+  "8": "Jhye Richards",
+  "9": "Lance Maurice",
+  "10": "Mahli Bearman",
+  "11": "Brody Kouch"
+ },
+ "bowlNames": {
+  "1": "Jonny Bearstow",
+  "2": "Jake Fraser-McGirk",
+  "3": "Ollie Peek",
+  "4": "Harry Dickson",
+  "5": "Will Sutherlund",
+  "6": "Michael Bracewel",
+  "7": "Tom Rodgers",
+  "8": "Josh Brownn",
+  "9": "Jason Berendorf",
+  "10": "Brendan Doget",
+  "11": "Mustafiz Rahmon"
+ },
+ "score": "141/5",
+ "overs": "16.2",
+ "target": 0,
+ "you": {
+  "pos": 6,
+  "runs": 9,
+  "balls": 7
+ },
+ "partner": {
+  "pos": 5,
+  "runs": 18,
+  "balls": 13
+ },
+ "bowler": "Mustafiz Rahmon",
+ "bowlerFig": {
+  "b": 20,
+  "r": 22,
+  "w": 2
+ },
+ "play": [
+  {
+   "swing": "loft",
+   "leads": [
+    0.3,
+    0.24,
+    0.2
+   ],
+   "want": "bowled"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "id": "vizag-sl-win",
+ "fmt": "ODI",
+ "bat": "SL",
+ "bowl": "IND",
+ "batNames": {
+  "1": "Pathum Nisunka",
+  "2": "Kusal Mendiss",
+  "3": "Pavan Rathnayak",
+  "4": "Kamindu Mendiss",
+  "5": "Charith Asalunka",
+  "6": "Dasun Shanakka",
+  "7": "Janith Liyanaje",
+  "8": "Dunith Wellalaje",
+  "9": "Wanindu Hasarunga",
+  "10": "Asitha Fernandoh",
+  "11": "Maheesh Theekshanna"
+ },
+ "bowlNames": {
+  "1": "Rohit Sharmah",
+  "2": "Shubman Gil",
+  "3": "Virat Kohly",
+  "4": "Shreyas Iyar",
+  "5": "KL Rahull",
+  "6": "Hardik Pandiya",
+  "7": "Axar Patell",
+  "8": "Washington Sundur",
+  "9": "Kuldeep Yadev",
+  "10": "Jasprit Bumra",
+  "11": "Arshdeep Singhh"
+ },
+ "country": "IND",
+ "tod": "night",
+ "score": "339/4",
+ "overs": "42.0",
+ "target": 341,
+ "you": {
+  "pos": 6,
+  "runs": 18,
+  "balls": 9
+ },
+ "partner": {
+  "pos": 7,
+  "runs": 21,
+  "balls": 15
+ },
+ "bowler": "pace",
+ "play": [
+  {
+   "swing": "loft",
+   "leads": [
+    0.12,
+    0.14,
+    0.13
+   ],
+   "want": "six win",
+   "hold": 75
+  }
+ ]
+}

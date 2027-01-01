@@ -1,0 +1,86 @@
+{
+ "id": "brathwaite-19-b13",
+ "fmt": "T20",
+ "bat": "WI",
+ "bowl": "ENG",
+ "batNames": {
+  "1": "Johnson Charlz",
+  "2": "Chris Gayle",
+  "3": "Andre Fletchur",
+  "4": "Marlon Samules",
+  "5": "Dwayne Braavo",
+  "6": "Andre Russel",
+  "7": "Darren Sammi",
+  "8": "Carlos Brathwait",
+  "9": "Denesh Ramdinn",
+  "10": "Sulieman Ben",
+  "11": "Samuel Badre"
+ },
+ "bowlNames": {
+  "1": "Jason Roye",
+  "2": "Alex Hailes",
+  "3": "Joe Root",
+  "4": "Eoin Morgun",
+  "5": "Jos Butler",
+  "6": "Adil Rasheed",
+  "7": "Moeen Ali",
+  "8": "Chris Jordon",
+  "9": "David Willy",
+  "10": "Ben Stoaks",
+  "11": "Liam Plunket"
+ },
+ "country": "IND",
+ "tod": "night",
+ "score": "137/6",
+ "overs": "19.0",
+ "target": 156,
+ "you": {
+  "pos": 8,
+  "runs": 10,
+  "balls": 4
+ },
+ "partner": {
+  "pos": 4,
+  "runs": 85,
+  "balls": 64
+ },
+ "bowler": "Ben Stoaks",
+ "bowlerFig": {
+  "b": 12,
+  "r": 17,
+  "w": 1
+ },
+ "thisOver": [],
+ "play": [
+  {
+   "swing": "loft",
+   "leads": [
+    0.12,
+    0.14,
+    0.13
+   ],
+   "want": "six",
+   "hold": 40
+  },
+  {
+   "swing": "loft",
+   "leads": [
+    0.12,
+    0.14,
+    0.13
+   ],
+   "want": "six",
+   "hold": 40
+  },
+  {
+   "swing": "loft",
+   "leads": [
+    0.12,
+    0.14,
+    0.13
+   ],
+   "want": "six",
+   "hold": 60
+  }
+ ]
+}

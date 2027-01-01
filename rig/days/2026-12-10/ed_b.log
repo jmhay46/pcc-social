@@ -1,0 +1,4 @@
+style for 2026-12-10-b-boundary-first-ball -> blinds / none
+music for 2026-12-10-b-boundary-first-ball -> game-09 118 bpm lyd
+rendered /home/claude/pcc-social/videos/2026-12-10-b-boundary-first-ball.mp4 10.3s LAYOUT PROBLEMS: [{'w': 374, 'h': 114, 'cx': 540, 'cy': 1480, 'why': 'outside safe top/bottom (y 1423-1537)'}]
+STYLE {'transition': 'blinds', 'ending': 'none'} TRACK game-09 frames 310 secs 10.333333333333334

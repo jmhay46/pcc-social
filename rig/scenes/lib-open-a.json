@@ -1,0 +1,44 @@
+{
+ "id": "lib-open-a",
+ "hud": {
+  "hit": false
+ },
+ "target": 0,
+ "fmt": "T20",
+ "bat": "NZ",
+ "bowl": "IND",
+ "bowler": "pace",
+ "score": "41/1",
+ "overs": "5.2",
+ "you": {
+  "pos": 3,
+  "runs": 0,
+  "balls": 0
+ },
+ "partner": {
+  "runs": 24,
+  "balls": 17
+ },
+ "thisOver": [
+  "1",
+  "W"
+ ],
+ "bowlerFig": {
+  "b": 8,
+  "r": 11,
+  "w": 1
+ },
+ "play": [
+  {
+   "swing": "loft",
+   "leads": [
+    0.12,
+    0.14,
+    0.13,
+    0.11
+   ],
+   "want": "six legal",
+   "hold": 50
+  }
+ ]
+}

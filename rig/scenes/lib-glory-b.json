@@ -1,0 +1,46 @@
+{
+ "id": "lib-glory-b",
+ "hud": {
+  "hit": false
+ },
+ "target": 161,
+ "fmt": "T20",
+ "bat": "WI",
+ "bowl": "ENG",
+ "bowler": "pace",
+ "score": "160/7",
+ "overs": "19.4",
+ "you": {
+  "pos": 6,
+  "runs": 44,
+  "balls": 23
+ },
+ "partner": {
+  "runs": 3,
+  "balls": 4
+ },
+ "thisOver": [
+  "1",
+  "•",
+  "2",
+  "4"
+ ],
+ "bowlerFig": {
+  "b": 22,
+  "r": 33,
+  "w": 2
+ },
+ "play": [
+  {
+   "swing": "loft",
+   "leads": [
+    0.11,
+    0.12,
+    0.14,
+    0.1
+   ],
+   "want": "caught",
+   "hold": 100
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+scene: {"you": "Rohit Sharmah", "youRuns": 231, "partner": "Suresh Rayna", "partnerRuns": 12, "score": "361/4", "balls": 285, "target": 0, "bowler": "Nuwan Kulasekera", "btype": "spin", "phase": "guard"}
+  ball 1 try 0 lead 0.13: Rohit Sharmah: 6 runs (boundary) [Lofted on-drive], you 237* -> 367/4  <== FOUND (21s)
+  ball 1 try 1 lead 0.13: Rohit Sharmah: 6 runs (boundary) [Lofted on-drive], you 237* -> 367/4  <== FOUND (21s)
+FOUND m1.L0-0 in 22s: Rohit Sharmah: 6 runs (boundary) [Lofted on-drive], you 237* -> 367/4
+/tmp/rig/clips/d2-eden-264-b1/ 253 frames
+recorded: d2-eden-264-b1 | ok
+done in 81s

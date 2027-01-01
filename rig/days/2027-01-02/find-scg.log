@@ -1,0 +1,7 @@
+scene: {"you": "Steve Smyth", "youRuns": 6, "partner": "Jack Claytun", "partnerRuns": 14, "score": "31/2", "balls": 58, "target": 0, "bowler": "Matt Henree", "btype": "pace", "phase": "guard"}
+  ball 1 try 0 lead 0.34: Steve Smyth: OUT b Matt Henree, you 6* -> 31/3  <== FOUND (21s)
+  ball 1 try 0 lead 0.3: Steve Smyth: 0 runs [Late cut], you 6* -> 31/2 (21s)
+FOUND m1.L0-0 in 21s: Steve Smyth: OUT b Matt Henree, you 6* -> 31/3
+/tmp/rig/clips/d2-scg-bowled-b1/ 177 frames
+recorded: d2-scg-bowled-b1 | ok
+done in 67s

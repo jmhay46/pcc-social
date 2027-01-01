@@ -1,0 +1,68 @@
+attempt 0 bowl first
+attempt 1 bat first
+sim 11 [['Jack Clayton', 1, 3, None], ['Osman Kawara', 17, 44, None]]
+sim 11 [['Jack Clayton', 3, 9, None], ['Osman Kawara', 17, 44, None]]
+sim 12 [['Jack Clayton', 3, 9, None], ['Osman Kawara', 17, 50, None]]
+sim 13 [['Jack Clayton', 5, 15, None], ['Osman Kawara', 17, 50, None]]
+sim 13 [['Jack Clayton', 5, 15, None], ['Osman Kawara', 21, 56, None]]
+sim 14 [['Jack Clayton', 9, 21, None], ['Osman Kawara', 21, 56, None]]
+sim 15 [['Jack Clayton', 10, 23, None], ['Osman Kawara', 27, 60, None]]
+sim 16 [['Jack Clayton', 10, 23, None], ['Osman Kawara', 31, 66, None]]
+sim 16 [['Jack Clayton', 15, 29, None], ['Osman Kawara', 31, 66, None]]
+sim 17 [['Jack Clayton', 19, 35, None], ['Osman Kawara', 31, 66, None]]
+sim 18 [['Jack Clayton', 19, 36, None], ['Osman Kawara', 32, 71, None]]
+sim 18 [['Jack Clayton', 19, 36, None], ['Osman Kawara', 35, 77, None]]
+sim 19 [['Jack Clayton', 19, 37, None], ['Steven Smitherson', 3, 2, None]]
+sim 20 [['Jack Clayton', 20, 40, None], ['Steven Smitherson', 4, 5, None]]
+sim 21 [['Jack Clayton', 21, 44, None], ['Steven Smitherson', 4, 7, None]]
+sim 21 [['Jack Clayton', 22, 49, None], ['Steven Smitherson', 4, 8, None]]
+sim 22 [['Jack Clayton', 28, 55, None], ['Steven Smitherson', 4, 8, None]]
+sim 23 [['Jack Clayton', 30, 58, None], ['Steven Smitherson', 9, 11, None]]
+sim 24 [['Jack Clayton', 31, 63, None], ['Steven Smitherson', 12, 12, None]]
+sim 25 [['Jack Clayton', 31, 69, None], ['Steven Smitherson', 12, 12, None]]
+sim 25 [['Jack Clayton', 31, 69, None], ['Steven Smitherson', 14, 18, None]]
+sim 26 [['Jack Clayton', 31, 75, None], ['Steven Smitherson', 14, 18, None]]
+sim 27 [['Jack Clayton', 31, 75, None], ['Steven Smitherson', 18, 24, None]]
+sim 27 [['Jack Clayton', 36, 80, None], ['Steven Smitherson', 18, 25, None]]
+sim 28 [['Jack Clayton', 36, 86, None], ['Steven Smitherson', 18, 25, None]]
+sim 29 [['Jack Clayton', 36, 87, None], ['Steven Smitherson', 19, 30, None]]
+sim 29 [['Jack Clayton', 36, 87, None], ['Steven Smitherson', 19, 36, None]]
+sim 30 [['Jack Clayton', 36, 93, None], ['Steven Smitherson', 19, 36, None]]
+sim 31 [['Jack Clayton', 37, 94, None], ['Steven Smitherson', 28, 41, None]]
+sim 32 [['Jack Clayton', 39, 100, None], ['Steven Smitherson', 28, 41, None]]
+sim 32 [['Jack Clayton', 39, 100, None], ['Steven Smitherson', 28, 47, None]]
+sim 33 [['Jack Clayton', 40, 101, None], ['Steven Smitherson', 28, 52, None]]
+sim 34 [['Jack Clayton', 41, 102, None], ['Steven Smitherson', 28, 57, None]]
+sim 35 [['Jack Clayton', 42, 103, None], ['Steven Smitherson', 34, 62, None]]
+partner ['result', 'NO RUN', 'Straight drive', 135, 3, 289]
+partner ['result', 'NO RUN', 'Late cut', 135, 3, 290]
+partner ['result', 'NO RUN', 'Cover drive', 135, 3, 291]
+partner ['result', 'NO RUN', 'Straight drive', 135, 3, 292]
+partner ['result', 'NO RUN', 'Square cut', 135, 3, 293]
+partner ['result', 'NO RUN', 'Square cut', 135, 3, 294]
+/tmp/rig/clips/c1_a1_n0/ 301 frames
+LIVE 0 before ['Jack Clayton', 47, 105, None] msg ['result', 'NO RUN', 'Square cut', 135, 3, 295] after [['Jack Clayton', 47, 106, None]]
+/tmp/rig/clips/c1_a1_n1/ 270 frames
+LIVE 1 before ['Jack Clayton', 47, 106, None] msg ['result', 'NO RUN', 'Straight drive', 135, 3, 296] after [['Jack Clayton', 47, 107, None]]
+/tmp/rig/clips/c1_a1_n2/ 192 frames
+LIVE 2 before ['Jack Clayton', 47, 107, None] msg ['result', 'NO RUN', 'Outside edge', 135, 3, 297] after [['Jack Clayton', 47, 108, None]]
+/tmp/rig/clips/c1_a1_n3/ 224 frames
+LIVE 3 before ['Jack Clayton', 47, 108, None] msg ['result', 'NO RUN', 'Square cut', 135, 3, 298] after [['Jack Clayton', 47, 109, None]]
+/tmp/rig/clips/c1_a1_n4/ 222 frames
+LIVE 4 before ['Jack Clayton', 47, 109, None] msg ['result', 'NO RUN', 'Cover drive', 135, 3, 299] after [['Jack Clayton', 47, 110, None]]
+/tmp/rig/clips/c1_a1_n5/ 230 frames
+LIVE 5 before ['Jack Clayton', 47, 110, None] msg ['result', 'NO RUN', 'Cover drive', 135, 3, 300] after [['Jack Clayton', 47, 111, None]]
+partner ['result', 'NO RUN', 'Straight drive', 135, 3, 301]
+partner ['result', 'NO RUN', 'Late cut', 135, 3, 302]
+partner ['result', 'NO RUN', 'Square cut', 135, 3, 303]
+partner ['result', 'NO RUN', 'Late cut', 135, 3, 304]
+partner ['result', 'NO RUN', 'Cover drive', 135, 3, 305]
+partner ['result', 'NO RUN', 'Cover drive', 135, 3, 306]
+/tmp/rig/clips/c1_a1_n6/ 268 frames
+LIVE 6 before ['Jack Clayton', 47, 111, None] msg ['result', 'NO RUN', 'Late cut', 135, 3, 307] after [['Jack Clayton', 47, 112, None]]
+/tmp/rig/clips/c1_a1_n7/ 283 frames
+LIVE 7 before ['Jack Clayton', 47, 112, None] msg ['result', 'NO RUN', 'Late cut', 135, 3, 308] after [['Jack Clayton', 47, 113, None]]
+/tmp/rig/clips/c1_a1_n8/ 223 frames
+LIVE 8 before ['Jack Clayton', 47, 113, None] msg ['result', 'NO RUN', 'Square cut', 135, 3, 309] after [['Jack Clayton', 47, 114, None]]
+/tmp/rig/clips/c1_a1_n9/ 274 frames
+LIVE 9 before ['Jack Clayton', 47, 114, None] msg ['result', 'NO RUN', 'Square cut', 135, 3, 310] after [['Jack Clayton', 47, 115, None]]

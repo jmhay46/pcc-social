@@ -1,0 +1,29 @@
+BASE 100 27
+   br0 ['sim', ['Jack Clayson', 14, 25, None], 66, 2, 102] 46s
+   br0 ['jc', 14, 'NO RUN', 'Square cut', 14, None, 66, 2] 76s
+   br1 ['jc', 14, 'CAUGHT!', 'Taken at Mid-on', -1, True, 66, 3] 106s
+   br2 ['jc', 14, 'NO RUN', 'Flick', 14, None, 66, 2] 137s
+   br3 fail jc out leaving 167s
+   br4 ['jc', 14, 'NO RUN', 'Flick', 14, None, 67, 2] 200s
+   br5 ['jc', 14, 'BEATEN', 'Swing and a miss', 14, None, 66, 2] 232s
+   br6 ['jc', 14, 'NO RUN', 'Square cut', 14, None, 67, 4] 265s
+   br7 ['jc', 14, 'BEATEN', 'Swing and a miss', 14, None, 67, 2] 297s
+   br8 ['jc', 14, 'NO RUN', 'Cover drive', 14, None, 66, 2] 328s
+   br9 ['jc', 14, 'SIX!', 'Lofted cover drive · 93 m', 20, None, 72, 2] 360s
+   br0 ['sim', ['Jack Clayson', 39, 70, None], 120, 3, 198] 401s
+   br0 ['jc', 39, 'FOUR!', 'Slash over point · 69 m', 43, None, 124, 3] 443s
+   br0 ['sim', ['Jack Clayson', 60, 114, None], 159, 3, 282] 495s
+   br0 ['jc', 60, 'NO RUN', 'Square cut', 60, None, 160, 3] 571s
+   br1 ['jc', 60, 'FOUR!', 'Lofted on-drive · 73 m', 64, None, 163, 3] 642s
+   br0 fail jc out in sim 845s
+   br1 ['sim', ['Jack Clayson', 89, 148, None], 203, 3, 354] 919s
+   br0 ['jc', 89, 'SIX!', 'Lofted on-drive · 96 m', 95, None, 209, 3] 1010s
+   br0 ['sim', ['Jack Clayson', 96, 150, None], 214, 3, 366] 1094s
+   br0 ['jc', 96, 'NO RUN', 'Forward defence', 96, None, 214, 3] 1181s
+   br0 ['jc', 96, 'NO RUN', 'Forward defence', 96, None, 214, 3] 1274s
+   br0 ['jc', 96, 'NO RUN', 'Forward defence', 96, None, 214, 3] 1365s
+   br0 ['jc', 96, 'NO RUN', 'Flick', 96, None, 214, 3] 1461s
+   br1 ['jc', 96, 'NO RUN', 'Lofted on-drive', 96, None, 214, 3] 1557s
+   br2 ['jc', 96, 'NO RUN', 'Square cut', 96, None, 216, 3] 1672s
+   br3 ['jc', 96, 'FOUR!', 'Slash over point · 65 m', 100, None, 218, 3] 1773s
+FOUND 100 [['sim', ['Jack Clayson', 14, 25, None], 66, 2, 102], ['partner', 'NO RUN', 66, 2], ['partner', 'NO RUN', 66, 2], ['partner', 'NO RUN', 66, 2], ['partner', 'NO RUN', 66, 2], ['partner', 'DOT BALL', 66, 2], ['partner', 'NO RUN', 66, 2], ['jcleave', 'NO RUN', 66, 2], ['jcleave', 'NO RUN', 66, 2], ['jc', 14, 'SIX!', 'Lofted cover drive · 93 m', 20, None, 72, 2], ['sim', ['Jack Clayson', 39, 70, None], 120, 3, 198], ['jc', 39, 'FOUR!', 'Slash over point · 69 m', 43, None, 124, 3], ['sim', ['Jack Clayson', 60, 114, None], 159, 3, 282], ['partner', 'NO RUN', 159, 3], ['partner', 'DOT BALL', 159, 3], ['partner', 'NO RUN', 159, 3], ['partner', 'NO RUN', 159, 3], ['partner', 'NO RUN', 159, 3], ['partner', 'NO RUN', 159, 3], ['jc', 60, 'FOUR!', 'Lofted on-drive · 73 m', 64, None, 163, 3], ['sim', ['Jack Clayson', 89, 148, None], 203, 3, 354], ['partner', 'NO RUN', 203, 3], ['partner', 'NO RUN', 203, 3], ['partner', 'NO RUN', 203, 3], ['partner', 'DOT BALL', 203, 3], ['partner', 'NO RUN', 203, 3], ['partner', 'NO RUN', 203, 3], ['jc', 89, 'SIX!', 'Lofted on-drive · 96 m', 95, None, 209, 3], ['sim', ['Jack Clayson', 96, 150, None], 214, 3, 366], ['jc', 96, 'NO RUN', 'Forward defence', 96, None, 214, 3], ['jc', 96, 'NO RUN', 'Forward defence', 96, None, 214, 3], ['jc', 96, 'NO RUN', 'Forward defence', 96, None, 214, 3], ['jcleave', 'NO RUN', 214, 3], ['jc', 96, 'FOUR!', 'Slash over point · 65 m', 100, None, 218, 3]]

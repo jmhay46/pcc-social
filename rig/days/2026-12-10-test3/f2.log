@@ -1,0 +1,61 @@
+batting first after 1 boot(s)
+0 target ['Osman Kawara', 48, 69, None] 150
+/tmp/rig/clips/f2_a0_n0/ 302 frames
+0 live 0 48 -> ['Osman Kawara', 52, 70, None] ['result', 'FOUR!', 'Lofted straight drive · 76 m', 71, 1, 157] 157
+/tmp/rig/clips/f2_a0_n1/ 268 frames
+0 NEXTBALL ['result', 'NO RUN', 'Pull shot', 71, 1, 158] 158
+batting first after 1 boot(s)
+1 target ['Osman Kawara', 44, 92, None] 180
+/tmp/rig/clips/f2_a1_n0/ 346 frames
+1 live 0 44 -> ['Osman Kawara', 44, 93, None] ['result', 'NO RUN', 'Glance', 98, 3, 181] 181
+/tmp/rig/clips/f2_a1_n1/ 181 frames
+1 live 1 44 -> None ['result', 'CAUGHT!', 'Taken at Mid-wicket', 98, 4, 182] 182
+batting first after 1 boot(s)
+2 target ['Trent Heald', 45, 49, None] 108
+/tmp/rig/clips/f2_a2_n0/ 285 frames
+2 live 0 45 -> ['Trent Heald', 49, 50, None] ['result', 'FOUR!', 'Lofted cover drive · 72 m', 105, 1, 115] 115
+/tmp/rig/clips/f2_a2_n1/ 154 frames
+2 live 1 49 -> ['Trent Heald', 49, 51, None] ['result', 'BEATEN', 'Swing and a miss', 105, 1, 116] 116
+/tmp/rig/clips/f2_a2_n2/ 215 frames
+2 live 2 49 -> None ['result', 'CAUGHT!', 'Taken at Deep point', 105, 2, 117] 117
+batting first after 1 boot(s)
+batting first after 1 boot(s)
+4 target ['Magnus Labouchard', 44, 102, None] 240
+/tmp/rig/clips/f2_a4_n0/ 290 frames
+4 live 0 44 -> ['Magnus Labouchard', 48, 103, None] ['result', 'FOUR!', 'Lofted straight drive · 76 m', 116, 2, 241] 241
+/tmp/rig/clips/f2_a4_n1/ 212 frames
+4 live 1 48 -> None ['result', 'CAUGHT!', 'Taken at Mid-on', 116, 3, 242] 242
+batting first after 1 boot(s)
+5 target ['Steven Smitherson', 44, 41, None] 180
+/tmp/rig/clips/f2_a5_n0/ 281 frames
+5 live 0 44 -> ['Steven Smitherson', 44, 42, None] ['result', 'NO RUN', 'Lofted cover drive', 150, 5, 181] 181
+/tmp/rig/clips/f2_a5_n1/ 271 frames
+5 live 1 44 -> ['Steven Smitherson', 44, 43, None] ['result', 'NO RUN', 'Lofted on-drive', 150, 5, 182] 182
+/tmp/rig/clips/f2_a5_n2/ 143 frames
+5 live 2 44 -> ['Steven Smitherson', 44, 44, None] ['result', 'BEATEN', 'Swing and a miss', 150, 5, 183] 183
+/tmp/rig/clips/f2_a5_n3/ 227 frames
+5 live 3 44 -> None ['result', 'CAUGHT!', 'Taken at Short mid-wicket', 150, 6, 184] 184
+batting first after 2 boot(s)
+6 target ['Osman Kawara', 44, 78, None] 174
+/tmp/rig/clips/f2_a6_n0/ 281 frames
+6 live 0 44 -> ['Osman Kawara', 48, 79, None] ['result', 'FOUR!', 'Lofted straight drive · 76 m', 92, 0, 175] 175
+/tmp/rig/clips/f2_a6_n1/ 312 frames
+6 live 1 48 -> ['Osman Kawara', 48, 80, None] ['result', 'NO RUN', 'Slash over point', 92, 0, 176] 176
+/tmp/rig/clips/f2_a6_n2/ 327 frames
+6 live 2 48 -> ['Osman Kawara', 48, 81, None] ['result', 'NO RUN', 'Lofted straight drive', 92, 0, 177] 177
+/tmp/rig/clips/f2_a6_n3/ 264 frames
+6 live 3 48 -> ['Osman Kawara', 52, 82, None] ['result', 'FOUR!', 'Lofted cover drive · 75 m', 96, 0, 178] 178
+/tmp/rig/clips/f2_a6_n4/ 269 frames
+6 NEXTBALL ['result', 'NO RUN', 'Cover drive', 96, 0, 179] 179
+batting first after 2 boot(s)
+7 target ['Osman Kawara', 47, 74, None] 162
+/tmp/rig/clips/f2_a7_n0/ 158 frames
+7 live 0 47 -> ['Osman Kawara', 47, 75, None] ['result', 'BEATEN', 'Swing and a miss', 84, 0, 163] 163
+/tmp/rig/clips/f2_a7_n1/ 163 frames
+7 live 1 47 -> ['Osman Kawara', 47, 76, None] ['result', 'BEATEN', 'Swing and a miss', 84, 0, 164] 164
+/tmp/rig/clips/f2_a7_n2/ 161 frames
+7 live 2 47 -> ['Osman Kawara', 47, 77, None] ['result', 'BEATEN', 'Swing and a miss', 84, 0, 165] 165
+/tmp/rig/clips/f2_a7_n3/ 161 frames
+7 live 3 47 -> ['Osman Kawara', 47, 77, None] ['result', 'WIDE', '+1 extra, bowl again', 85, 0, 165] 165
+/tmp/rig/clips/f2_a7_n4/ 282 frames
+7 live 4 47 -> ['Osman Kawara', 47, 78, None] ['result', 'NO RUN', 'Glance', 85, 0, 166] 166

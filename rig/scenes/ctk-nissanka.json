@@ -1,0 +1,81 @@
+{
+ "id": "ctk-nissanka",
+ "fmt": "T20",
+ "bat": "SL",
+ "bowl": "IND",
+ "batNames": {
+  "1": "Pathum Nisunka",
+  "2": "Lahiru Udarra",
+  "3": "Kusal Mendiss",
+  "4": "Kamindu Mendiss",
+  "5": "Dasun Shanakka",
+  "6": "Janith Liyanaje",
+  "7": "Chamindu Wickramasinga",
+  "8": "Tharindu Rathnayak",
+  "9": "Maheesh Theekshanna",
+  "10": "Eshan Malingga",
+  "11": "Nuwan Thusharra"
+ },
+ "bowlNames": {
+  "1": "Abhishek Sharmah",
+  "2": "Vaibhav Suryavanshy",
+  "3": "Ishan Kishen",
+  "4": "Shreyas Iyar",
+  "5": "Tilak Varmah",
+  "6": "Naman Dheer",
+  "7": "Axar Patell",
+  "8": "Shivam Dubay",
+  "9": "Varun Chakravorty",
+  "10": "Arshdeep Singhh",
+  "11": "Prince Yadev"
+ },
+ "country": "IND",
+ "tod": "night",
+ "pitch": "slow",
+ "score": "117/3",
+ "overs": "16.3",
+ "target": 151,
+ "you": {
+  "pos": 1,
+  "runs": 47,
+  "balls": 52,
+  "f": 5,
+  "s": 0,
+  "hand": "R"
+ },
+ "partner": {
+  "pos": 5,
+  "runs": 32,
+  "balls": 21,
+  "f": 4,
+  "s": 1
+ },
+ "bowler": "Shivam Dubay",
+ "bowlerFig": {
+  "b": 15,
+  "r": 32,
+  "w": 1
+ },
+ "thisOver": [
+  "4",
+  "4",
+  "1"
+ ],
+ "play": [
+  {
+   "swing": "loft",
+   "leads": [
+    0.2,
+    0.17,
+    0.22
+   ],
+   "want": "caught noedge",
+   "hold": 80
+  }
+ ],
+ "hud": {
+  "hit": false
+ },
+ "base": 4,
+ "from": 1
+}

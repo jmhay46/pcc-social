@@ -1,0 +1,23 @@
+batting first after 1 boot(s)
+/tmp/rig/clips/d9b_b0/ 168 frames
+ball 0 ['result', 'NO BALL', '+1 extra, bowl again', 1, 0, 0] after: ['result', 'NO BALL', '+1 extra, bowl again', 1, 0, 0]
+/tmp/rig/clips/d9b_b1/ 248 frames
+ball 1 ['result', 'NO RUN', 'Square cut', 1, 0, 1] after: ['wait', None, None, 1, 0, 1]
+/tmp/rig/clips/d9b_b2/ 263 frames
+ball 2 ['result', 'FOUR!', 'Lofted straight drive · 76 m', 5, 0, 2] after: ['result', 'FOUR!', 'Lofted straight drive · 76 m', 5, 0, 2]
+/tmp/rig/clips/d9b_b3/ 156 frames
+ball 3 ['result', 'BEATEN', 'Swing and a miss', 5, 0, 3] after: ['result', 'BEATEN', 'Swing and a miss', 5, 0, 3]
+/tmp/rig/clips/d9b_b4/ 266 frames
+ball 4 ['result', 'FOUR!', 'Lofted cover drive · 75 m', 9, 0, 4] after: ['result', 'FOUR!', 'Lofted cover drive · 75 m', 9, 0, 4]
+/tmp/rig/clips/d9b_b5/ 182 frames
+ball 5 ['result', 'CAUGHT!', 'Taken at Mid-wicket', 9, 1, 5] after: ['result', 'CAUGHT!', 'Taken at Mid-wicket', 9, 1, 5]
+/tmp/rig/clips/d9b_b6/ 271 frames
+ball 6 ['result', 'FOUR!', 'Lofted cover drive · 75 m', 13, 1, 6] after: ['result', 'FOUR!', 'Lofted cover drive · 75 m', 13, 1, 6]
+/tmp/rig/clips/d9b_b7/ 258 frames
+ball 7 ['result', 'FOUR!', 'Lofted cover drive · 74 m', 17, 1, 7] after: ['result', 'FOUR!', 'Lofted cover drive · 74 m', 17, 1, 7]
+/tmp/rig/clips/d9b_b8/ 204 frames
+ball 8 ['result', 'CAUGHT!', 'Taken at Mid-wicket', 17, 2, 8] after: ['result', 'CAUGHT!', 'Taken at Mid-wicket', 17, 2, 8]
+/tmp/rig/clips/d9b_b9/ 184 frames
+ball 9 ['result', 'CAUGHT!', 'Taken at Mid-wicket', 17, 3, 9] after: ['result', 'CAUGHT!', 'Taken at Mid-wicket', 17, 3, 9]
+/tmp/rig/clips/d9b_b10/ 192 frames
+ball 10 ['result', 'CAUGHT!', 'Taken at Mid-on', 17, 4, 10] after: ['result', 'CAUGHT!', 'Taken at Mid-on', 17, 4, 10]

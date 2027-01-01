@@ -1,0 +1,8 @@
+{"id": "nz-third-new-ball", "fmt": "TEST", "bat": "NZ", "bowl": "AUS", "inn": 2, "day": 4,
+ "batNames": {"1": "Tom Lathum", "2": "Devon Conwey", "3": "Henry Nickolls", "4": "Rachin Ravindraa", "5": "Daryl Mitchel", "6": "Glenn Philips", "7": "Tom Blundel", "8": "Nathan Smyth", "9": "Matt Henree", "10": "Kyle Jamiesun", "11": "Will O'Rourk"},
+ "bowlNames": {"1": "Travis Heed", "2": "Matt Renshore", "3": "Jack Claytun", "4": "Steve Smyth", "5": "Cam Grean", "6": "Josh Ingliss", "7": "Alex Carree", "8": "Pat Cumminz", "9": "Mitch Starke", "10": "Scott Boulund", "11": "Corey Rocchioli"},
+ "score": "437/7", "overs": "160.0", "target": 0,
+ "you": {"pos": 8, "runs": 26, "balls": 50}, "partner": {"pos": 7, "runs": 86, "balls": 176},
+ "bowler": "Mitch Starke", "bowlerFig": {"b": 186, "r": 92, "w": 2},
+ "play": [{"swing": "loft", "leads": [0.12, 0.14], "want": "six", "hold": 70},
+          {"swing": "loft", "leads": [0.12, 0.14, 0.16], "want": "boundary", "hold": 80}]}

@@ -1,0 +1,39 @@
+[
+{
+"clip": "c5_a17_n0",
+"pre": 30,
+"text": [
+"ON 94.",
+"REAL JACK: 41 BALLS\nIN THE 90s."
+],
+"after": [
+"ON 98."
+],
+"asize": 70,
+"hold": 22
+},
+{
+"clip": "c5_a17_n4",
+"pre": 20,
+"text": [
+"ON 98."
+],
+"after": [],
+"clear": true,
+"hold": 58
+},
+{
+"clip": "c5_a17_n7",
+"pre": 24,
+"text": [
+"ON 143.",
+"REAL JACK MADE 144."
+],
+"after": [
+"GAME JACK: OUT FOR 143.",
+"ONE SHORT."
+],
+"asize": 70,
+"hold": 58
+}
+]

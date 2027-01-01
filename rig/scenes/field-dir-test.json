@@ -1,0 +1,2 @@
+{"id": "field-dir-test", "kind": "bowl", "fmt": "T20", "bowl": "AUS", "bat": "IND", "diff": "super", "tries": 3,
+ "balls": [{"del": "seam", "len": "good", "line": "off", "release": "perfect", "field": "steer", "hit": {"want": "2", "dir": 40, "v": 20, "lo": 3}, "want": "any", "hold": 40}]}

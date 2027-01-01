@@ -1,0 +1,14 @@
+try 0 0.15 (6, 'Lofted on-drive', False, '', '', 'Onto the shed roof!')
+try 0 0.14 (6, 'Lofted on-drive', False, '', '', 'Onto the shed roof!')
+0 0 0.15 6 Onto the shed roof! Lofted on-drive
+try 0 0.15 (4, 'Straight drive', False, '', '', 'Under the Hills hoist and into the fence')
+try 0 0.14 (2, 'Straight drive', False, '', '', 'Driven across the lawn')
+1 0 0.15 4 Under the Hills hoist and into the fence Straight drive
+try 40 0.15 (1, 'Pull shot', False, '', '', 'Tickled fine past the bins')
+try 40 0.14 (1, 'Pull shot', False, '', '', 'Tickled fine past the bins')
+try 40 0.17 (1, 'Pull shot', False, '', '', 'Tickled fine past the bins')
+try 40 0.12 (0, 'Forward defence', False, '', '', 'Dead bat. Solid.')
+try 41 0.14 (2, 'Straight drive', False, '', '', 'Driven across the lawn')
+try 41 0.15 (2, 'Cover drive', False, '', '', 'Driven across the lawn')
+try 41 0.17 (1, 'Cover drive', False, '', '', 'Pushed into the gap')
+try 41 0.12 (0, 'Forward defence', False, '', '', 'Dead bat. Solid.')

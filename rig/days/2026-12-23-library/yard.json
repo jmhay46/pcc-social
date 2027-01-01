@@ -1,0 +1,158 @@
+{
+ "br": {
+  "0": 12,
+  "1": 26,
+  "2": 12,
+  "3": 20,
+  "4": 29
+ },
+ "plan": [
+  {
+   "swing": "drive",
+   "lead": 0.15,
+   "hold": 60
+  },
+  {
+   "swing": "loft",
+   "lead": 0.14,
+   "hold": 60
+  },
+  {
+   "swing": "drive",
+   "lead": 0.15,
+   "hold": 60
+  },
+  {
+   "swing": "loft",
+   "lead": 0.14,
+   "hold": 60
+  },
+  {
+   "swing": "loft",
+   "lead": 0.14,
+   "hold": 60
+  }
+ ],
+ "res": [
+  {
+   "runs": 4,
+   "wkt": false,
+   "kind": "",
+   "how": "",
+   "runout": false,
+   "shot": "Flick",
+   "boundary": true,
+   "wide": false,
+   "noball": false,
+   "edge": false,
+   "free": false,
+   "you": true,
+   "r0": 0,
+   "name": "Travis Heed",
+   "sim": false,
+   "team": [
+    4,
+    0,
+    1
+   ],
+   "target": 0,
+   "sub": "Nearly took out the BBQ"
+  },
+  {
+   "runs": 6,
+   "wkt": false,
+   "kind": "",
+   "how": "",
+   "runout": false,
+   "shot": "Lofted straight drive",
+   "boundary": true,
+   "wide": false,
+   "noball": false,
+   "edge": false,
+   "free": false,
+   "you": true,
+   "r0": 4,
+   "name": "Travis Heed",
+   "sim": false,
+   "team": [
+    10,
+    0,
+    2
+   ],
+   "target": 0,
+   "sub": "Over the fence! Neighbours' yard"
+  },
+  {
+   "runs": 4,
+   "wkt": false,
+   "kind": "",
+   "how": "",
+   "runout": false,
+   "shot": "Straight drive",
+   "boundary": true,
+   "wide": false,
+   "noball": false,
+   "edge": false,
+   "free": false,
+   "you": true,
+   "r0": 10,
+   "name": "Travis Heed",
+   "sim": false,
+   "team": [
+    14,
+    0,
+    3
+   ],
+   "target": 0,
+   "sub": "Under the Hills hoist and into the fence"
+  },
+  {
+   "runs": 6,
+   "wkt": false,
+   "kind": "",
+   "how": "",
+   "runout": false,
+   "shot": "Lofted straight drive",
+   "boundary": true,
+   "wide": false,
+   "noball": false,
+   "edge": false,
+   "free": false,
+   "you": true,
+   "r0": 14,
+   "name": "Travis Heed",
+   "sim": false,
+   "team": [
+    20,
+    0,
+    4
+   ],
+   "target": 0,
+   "sub": "Onto the shed roof!"
+  },
+  {
+   "runs": 6,
+   "wkt": false,
+   "kind": "",
+   "how": "",
+   "runout": false,
+   "shot": "Lofted cover drive",
+   "boundary": true,
+   "wide": false,
+   "noball": false,
+   "edge": false,
+   "free": false,
+   "you": true,
+   "r0": 20,
+   "name": "Travis Heed",
+   "sim": false,
+   "team": [
+    26,
+    0,
+    5
+   ],
+   "target": 0,
+   "sub": "Over the fence and into the pool next door"
+  }
+ ]
+}

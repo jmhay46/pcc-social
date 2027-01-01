@@ -1,0 +1,88 @@
+{
+ "fmt": "TEST",
+ "inn": 3,
+ "day": 4,
+ "country": "AUS",
+ "tod": "day",
+ "target": 0,
+ "base": 1,
+ "bat": "NZ",
+ "bowl": "AUS",
+ "batNames": {
+  "1": "Tom Lathum",
+  "2": "Devon Conwey",
+  "3": "Henry Nicolls",
+  "4": "Rachin Ravindraa",
+  "5": "Daryl Mitchel",
+  "6": "Tom Blundel",
+  "7": "Glenn Philips",
+  "8": "Nathan Smithe",
+  "9": "Jacob Duffie",
+  "10": "Matt Fishor",
+  "11": "Michael Raye"
+ },
+ "bowlNames": {
+  "1": "Travis Heed",
+  "2": "Matt Renshore",
+  "3": "Jack Claytun",
+  "4": "Steve Smyth",
+  "5": "Cam Grean",
+  "6": "Josh Ingliss",
+  "7": "Alex Carree",
+  "8": "Michael Neeser",
+  "9": "Mitch Starke",
+  "10": "Scott Boulund",
+  "11": "Mitch Swepsun"
+ },
+ "id": "adl4-phillips-six",
+ "score": "268/6",
+ "overs": "80.2",
+ "thisOver": [
+  "\u2022"
+ ],
+ "you": {
+  "pos": 7,
+  "runs": 44,
+  "balls": 71,
+  "f": 4,
+  "s": 1
+ },
+ "partner": {
+  "pos": 8,
+  "runs": 30,
+  "balls": 58
+ },
+ "bowler": "Mitch Swepsun",
+ "bowlerFig": {
+  "b": 90,
+  "r": 55,
+  "w": 0
+ },
+ "play": [
+  {
+   "swing": "loft",
+   "leads": [
+    0.12,
+    0.14,
+    0.13
+   ],
+   "want": "six reach:50",
+   "hold": 60
+  }
+ ],
+ "testSc": [
+  {
+   "team": "us",
+   "runs": 384,
+   "wkts": 10,
+   "balls": 789
+  },
+  {
+   "team": "opp",
+   "runs": 363,
+   "wkts": 10,
+   "balls": 701
+  }
+ ],
+ "dayBalls": 428
+}

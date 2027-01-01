@@ -1,0 +1,3 @@
+batting first after 6 boot(s)
+/tmp/rig/clips/o2_b0/ 192 frames
+ball 0 swungAt 0.11863373968332482 msg ['result', 'BEATEN', 'Swing and a miss', 0, 0, 1] after ['result', 'BEATEN', 'Swing and a miss', 0, 0, 1] errs []

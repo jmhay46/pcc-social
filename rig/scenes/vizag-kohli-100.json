@@ -1,0 +1,60 @@
+{
+ "id": "vizag-kohli-100",
+ "fmt": "ODI",
+ "bat": "IND",
+ "bowl": "SL",
+ "batNames": {
+  "1": "Rohit Sharmah",
+  "2": "Shubman Gil",
+  "3": "Virat Kohly",
+  "4": "Shreyas Iyar",
+  "5": "KL Rahull",
+  "6": "Hardik Pandiya",
+  "7": "Axar Patell",
+  "8": "Washington Sundur",
+  "9": "Kuldeep Yadev",
+  "10": "Jasprit Bumra",
+  "11": "Arshdeep Singhh"
+ },
+ "bowlNames": {
+  "1": "Pathum Nisunka",
+  "2": "Kusal Mendiss",
+  "3": "Pavan Rathnayak",
+  "4": "Kamindu Mendiss",
+  "5": "Charith Asalunka",
+  "6": "Dasun Shanakka",
+  "7": "Janith Liyanaje",
+  "8": "Dunith Wellalaje",
+  "9": "Wanindu Hasarunga",
+  "10": "Asitha Fernandoh",
+  "11": "Maheesh Theekshanna"
+ },
+ "country": "IND",
+ "tod": "night",
+ "score": "214/1",
+ "overs": "33.2",
+ "target": 0,
+ "you": {
+  "pos": 3,
+  "runs": 95,
+  "balls": 88
+ },
+ "partner": {
+  "pos": 1,
+  "runs": 104,
+  "balls": 99
+ },
+ "bowler": "pace",
+ "play": [
+  {
+   "swing": "loft",
+   "leads": [
+    0.12,
+    0.14,
+    0.13
+   ],
+   "want": "six reach:100",
+   "hold": 60
+  }
+ ]
+}

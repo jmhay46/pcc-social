@@ -1,0 +1,70 @@
+{
+ "fmt": "ODI",
+ "bat": "IND",
+ "bowl": "SL",
+ "batNames": {
+  "1": "Virender Sewagg",
+  "2": "Sachin Tendulker",
+  "3": "Gautam Gambheer",
+  "4": "Virat Kohly",
+  "5": "MS Dhonee",
+  "6": "Yuvraj Singhh",
+  "7": "Suresh Rayna",
+  "8": "Harbhajan Singhh",
+  "9": "Zaheer Kahn",
+  "10": "Munaf Patell",
+  "11": "Sreesanthh"
+ },
+ "bowlNames": {
+  "1": "Upul Tharangah",
+  "2": "Tillakaratne Dilshen",
+  "3": "Kumar Sangakkarra",
+  "4": "Mahela Jayawardenah",
+  "5": "Thilan Samaraweerah",
+  "6": "Chamara Kapugederah",
+  "7": "Nuwan Kulasekra",
+  "8": "Suraj Randeev",
+  "9": "Lasith Malingah",
+  "10": "Thisara Pereira",
+  "11": "Muttiah Muralitharun"
+ },
+ "target": 275,
+ "tod": "night",
+ "country": "IND",
+ "id": "wc11-gambhir-97",
+ "score": "223/3",
+ "overs": "41.1",
+ "you": {
+  "pos": 3,
+  "runs": 97,
+  "balls": 121,
+  "hand": "L"
+ },
+ "partner": {
+  "pos": 5,
+  "runs": 50,
+  "balls": 51
+ },
+ "bowler": "Suraj Randeev",
+ "bowlerFig": {
+  "b": 49,
+  "r": 45,
+  "w": 1
+ },
+ "thisOver": [
+  "1"
+ ],
+ "play": [
+  {
+   "swing": "loft",
+   "leads": [
+    0.3,
+    0.26,
+    0.34,
+    0.22
+   ],
+   "want": "bowled",
+   "hold": 80
+  }
+ ]
+}

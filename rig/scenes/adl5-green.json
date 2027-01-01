@@ -1,0 +1,97 @@
+{
+ "fmt": "TEST",
+ "inn": 4,
+ "day": 5,
+ "country": "AUS",
+ "tod": "day",
+ "target": 351,
+ "base": 3,
+ "bat": "AUS",
+ "bowl": "NZ",
+ "batNames": {
+  "1": "Travis Heed",
+  "2": "Matt Renshore",
+  "3": "Jack Claytun",
+  "4": "Cam Grean",
+  "5": "Steve Smyth",
+  "6": "Josh Ingliss",
+  "7": "Alex Carree",
+  "8": "Michael Neeser",
+  "9": "Mitch Starke",
+  "10": "Scott Boulund",
+  "11": "Mitch Swepsun"
+ },
+ "bowlNames": {
+  "1": "Tom Lathum",
+  "2": "Devon Conwey",
+  "3": "Henry Nicolls",
+  "4": "Rachin Ravindraa",
+  "5": "Daryl Mitchel",
+  "6": "Tom Blundel",
+  "7": "Glenn Philips",
+  "8": "Nathan Smithe",
+  "9": "Jacob Duffie",
+  "10": "Matt Fishor",
+  "11": "Michael Raye"
+ },
+ "id": "adl5-green",
+ "score": "223/3",
+ "overs": "66.1",
+ "thisOver": [
+  "\u2022"
+ ],
+ "you": {
+  "pos": 4,
+  "runs": 40,
+  "balls": 70,
+  "f": 4,
+  "s": 0,
+  "skill": 7
+ },
+ "partner": {
+  "pos": 5,
+  "runs": 61,
+  "balls": 112
+ },
+ "bowler": "Michael Raye",
+ "bowlerFig": {
+  "b": 90,
+  "r": 55,
+  "w": 0
+ },
+ "play": [
+  {
+   "swing": "drive",
+   "leads": [
+    0.3,
+    0.26,
+    0.34,
+    0.22
+   ],
+   "run": 0.35,
+   "want": "runout legal",
+   "hold": 90
+  }
+ ],
+ "testSc": [
+  {
+   "team": "opp",
+   "runs": 384,
+   "wkts": 10,
+   "balls": 789
+  },
+  {
+   "team": "us",
+   "runs": 363,
+   "wkts": 10,
+   "balls": 701
+  },
+  {
+   "team": "opp",
+   "runs": 329,
+   "wkts": 8,
+   "balls": 545
+  }
+ ],
+ "dayBalls": 380
+}

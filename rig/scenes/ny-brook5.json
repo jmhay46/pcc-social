@@ -1,0 +1,88 @@
+{
+ "fmt": "TEST",
+ "bat": "ENG",
+ "bowl": "SA",
+ "inn": 4,
+ "day": 4,
+ "country": "SA",
+ "tod": "day",
+ "batNames": {
+  "1": "Ben Duckitt",
+  "2": "Emilio Gaye",
+  "3": "Asa Tryb",
+  "4": "Joe Roote",
+  "5": "Harry Brooke",
+  "6": "Dan Lawrense",
+  "7": "Jordan Cocks",
+  "8": "Gus Atkinsun",
+  "9": "Jofra Archar",
+  "10": "Ollie Robinsun",
+  "11": "Sonny Bayker"
+ },
+ "bowlNames": {
+  "1": "Aiden Markrem",
+  "2": "Tony de Zorzee",
+  "3": "Zubayr Hamzah",
+  "4": "Temba Bavumah",
+  "5": "David Bedinghem",
+  "6": "Ryan Rickeltun",
+  "7": "Wiaan Muldar",
+  "8": "Marco Jansin",
+  "9": "Simon Harmar",
+  "10": "Kagiso Rabadah",
+  "11": "Anrich Nortjee"
+ },
+ "target": 409,
+ "bowler": "Kagiso Rabadah",
+ "base": 1,
+ "id": "ny-brook5",
+ "score": "38/3",
+ "overs": "11.2",
+ "extras": 6,
+ "thisOver": [],
+ "bowlerFig": {
+  "b": 34,
+  "r": 31,
+  "w": 2
+ },
+ "you": {
+  "pos": 5,
+  "runs": 16,
+  "balls": 16
+ },
+ "partner": {
+  "pos": 4,
+  "runs": 9,
+  "balls": 21
+ },
+ "play": [
+  {
+   "swing": "loft",
+   "lead": 0.13,
+   "shot": {
+    "dir": -70,
+    "up": 32,
+    "v": 38
+   },
+   "want": "six",
+   "hold": 70
+  },
+  {
+   "swing": "drive",
+   "leads": [
+    0.13,
+    0.18,
+    0.22,
+    0.1
+   ],
+   "shot": {
+    "dir": 179,
+    "up": 3,
+    "v": 28
+   },
+   "want": "caught at:keeper",
+   "hold": 80
+  }
+ ],
+ "noAch": true
+}

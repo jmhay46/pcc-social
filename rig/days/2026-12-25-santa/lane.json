@@ -1,0 +1,39 @@
+{
+ "br": {
+  "0": 8
+ },
+ "plan": [
+  {
+   "swing": "loft",
+   "lead": 0.14,
+   "hold": 60
+  }
+ ],
+ "res": [
+  {
+   "runs": 6,
+   "wkt": false,
+   "kind": "",
+   "how": "",
+   "runout": false,
+   "shot": "Lofted on-drive",
+   "len": 3.440294015462721,
+   "boundary": true,
+   "wide": false,
+   "noball": false,
+   "edge": false,
+   "free": false,
+   "you": true,
+   "r0": 0,
+   "name": "S. Claus",
+   "sim": false,
+   "team": [
+    6,
+    0,
+    1
+   ],
+   "target": 0,
+   "sub": "Off the second-floor wall on the full and away. Chintu gives it six"
+  }
+ ]
+}

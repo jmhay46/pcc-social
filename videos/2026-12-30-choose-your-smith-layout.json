@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "problems": [],
+ "cuts": [],
+ "hook": {
+  "text_on_frame0": true,
+  "voiced": false,
+  "seconds": 15.8,
+  "music": "chip-869710",
+  "cutaways": true
+ }
+}

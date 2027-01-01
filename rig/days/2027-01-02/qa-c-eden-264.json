@@ -1,0 +1,15 @@
+{
+ "w": 1080,
+ "h": 1920,
+ "fps": 30.0,
+ "dur": 11.733,
+ "audio": true,
+ "lufs": -14.3,
+ "bright": 0.13,
+ "passed": true,
+ "fails": [],
+ "notes": [
+  "still picture (check it's on purpose) at 6.1-8.2s"
+ ],
+ "sheet": "../videos/2027-01-02-c-eden-264-qa.png"
+}

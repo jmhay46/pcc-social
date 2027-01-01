@@ -1,0 +1,48 @@
+attempt 0 bowl first
+attempt 1 bat first
+sim 33 [['Trent Heald', 80, 135, None], ['Jack Clayton', 0, 3, None]]
+sim 34 [['Trent Heald', 81, 136, None], ['Jack Clayton', 0, 8, None]]
+sim 34 [['Trent Heald', 81, 142, None], ['Jack Clayton', 0, 8, None]]
+sim 35 [['Trent Heald', 82, 144, None], ['Jack Clayton', 5, 12, None]]
+sim 36 [['Steven Smitherson', 1, 1, None], ['Jack Clayton', 6, 13, None]]
+sim 36 [['Steven Smitherson', 6, 7, None], ['Jack Clayton', 6, 13, None]]
+sim 37 [['Steven Smitherson', 6, 13, None], ['Jack Clayton', 6, 13, None]]
+sim 38 [['Steven Smitherson', 7, 15, None], ['Jack Clayton', 9, 17, None]]
+sim 38 [['Steven Smitherson', 8, 20, None], ['Jack Clayton', 9, 18, None]]
+CLAYTON GONE {'si': 0, 'runs': 193, 'wkts': 3, 'balls': 348, 'bats': [['Steven Smitherson', 9, 22, None], ['Callum Greenway', 0, 1, None]]}
+attempt 1 best 9
+attempt 2 bat first
+sim 6 [['Trent Heald', 9, 28, None], ['Jack Clayton', 1, 2, None]]
+sim 7 [['Trent Heald', 15, 35, None], ['Jack Clayton', 1, 2, None]]
+sim 8 [['Trent Heald', 15, 35, None], ['Jack Clayton', 1, 8, None]]
+sim 9 [['Trent Heald', 16, 37, None], ['Jack Clayton', 1, 12, None]]
+sim 9 [['Trent Heald', 24, 43, None], ['Jack Clayton', 1, 12, None]]
+CLAYTON GONE {'si': 0, 'runs': 46, 'wkts': 2, 'balls': 84, 'bats': [['Trent Heald', 24, 43, None], ['Steven Smitherson', 0, 2, None]]}
+attempt 2 best 1
+attempt 3 bat first
+sim 4 [['Trent Heald', 19, 23, None], ['Jack Clayton', 0, 1, None]]
+sim 5 [['Trent Heald', 24, 28, None], ['Jack Clayton', 0, 2, None]]
+sim 6 [['Trent Heald', 31, 31, None], ['Jack Clayton', 2, 5, None]]
+sim 6 [['Steven Smitherson', 0, 1, None], ['Jack Clayton', 2, 5, None]]
+CLAYTON GONE {'si': 1, 'runs': 46, 'wkts': 3, 'balls': 60, 'bats': [['Steven Smitherson', 0, 1, None], ['Callum Greenway', 5, 5, None]]}
+attempt 3 best 2
+attempt 4 bowl first
+attempt 5 bowl first
+attempt 6 bat first
+sim 1 [['Trent Heald', 1, 2, None], ['Jack Clayton', 0, 2, None]]
+sim 2 [['Trent Heald', 2, 3, None], ['Jack Clayton', 0, 7, None]]
+sim 2 [['Trent Heald', 6, 9, None], ['Jack Clayton', 0, 7, None]]
+sim 3 [['Trent Heald', 6, 9, None], ['Jack Clayton', 10, 13, None]]
+sim 4 [['Trent Heald', 10, 15, None], ['Jack Clayton', 10, 13, None]]
+sim 4 [['Trent Heald', 16, 20, None], ['Jack Clayton', 11, 14, None]]
+sim 5 [['Trent Heald', 16, 23, None], ['Jack Clayton', 12, 17, None]]
+sim 6 [['Trent Heald', 18, 27, None], ['Jack Clayton', 13, 19, None]]
+sim 6 [['Trent Heald', 18, 27, None], ['Jack Clayton', 13, 25, None]]
+sim 7 [['Steven Smitherson', 0, 4, None], ['Jack Clayton', 13, 25, None]]
+sim 8 [['Steven Smitherson', 0, 4, None], ['Jack Clayton', 13, 31, None]]
+sim 9 [['Steven Smitherson', 0, 10, None], ['Jack Clayton', 13, 31, None]]
+sim 9 [['Steven Smitherson', 0, 13, None], ['Jack Clayton', 14, 34, None]]
+sim 10 [['Steven Smitherson', 1, 15, None], ['Jack Clayton', 23, 38, None]]
+sim 10 [['Steven Smitherson', 2, 20, None], ['Jack Clayton', 24, 39, None]]
+CLAYTON GONE {'si': 0, 'runs': 50, 'wkts': 3, 'balls': 96, 'bats': [['Steven Smitherson', 2, 20, None], ['Callum Greenway', 4, 5, None]]}
+attempt 6 best 24

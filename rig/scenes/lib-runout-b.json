@@ -1,0 +1,45 @@
+{
+ "id": "lib-runout-b",
+ "hud": {
+  "hit": false
+ },
+ "target": 0,
+ "fmt": "T20",
+ "bat": "SL",
+ "bowl": "PAK",
+ "bowler": "spin",
+ "score": "88/3",
+ "overs": "11.2",
+ "you": {
+  "pos": 3,
+  "runs": 27,
+  "balls": 21
+ },
+ "partner": {
+  "runs": 14,
+  "balls": 12
+ },
+ "play": [
+  {
+   "swing": "drive",
+   "leads": [
+    0.17,
+    0.14,
+    0.2,
+    0.12
+   ],
+   "run": 1.4,
+   "want": "runout",
+   "hold": 100
+  }
+ ],
+ "thisOver": [
+  "•",
+  "•"
+ ],
+ "bowlerFig": {
+  "b": 14,
+  "r": 21,
+  "w": 2
+ }
+}

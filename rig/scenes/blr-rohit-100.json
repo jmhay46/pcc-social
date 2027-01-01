@@ -1,0 +1,67 @@
+{
+ "id": "blr-rohit-100",
+ "fmt": "ODI",
+ "bat": "IND",
+ "bowl": "SL",
+ "batNames": {
+  "1": "Rohit Sharmah",
+  "2": "Shubman Gil",
+  "3": "Virat Kohly",
+  "4": "Ishan Kishen",
+  "5": "KL Rahull",
+  "6": "Nitish Reddi",
+  "7": "Axar Patell",
+  "8": "Washington Sundur",
+  "9": "Kuldeep Yadev",
+  "10": "Jasprit Bumra",
+  "11": "Arshdeep Singhh"
+ },
+ "bowlNames": {
+  "1": "Pathum Nisunka",
+  "2": "Kusal Mendiss",
+  "3": "Pavan Rathnayak",
+  "4": "Janith Liyanaje",
+  "5": "Charith Asalunka",
+  "6": "Dasun Shanakka",
+  "7": "Wanindu Hasarunga",
+  "8": "Dunith Wellalaje",
+  "9": "Dilshan Madushanker",
+  "10": "Asitha Fernandoh",
+  "11": "Dushmantha Chamira"
+ },
+ "country": "IND",
+ "tod": "day",
+ "score": "152/1",
+ "overs": "20.5",
+ "target": 0,
+ "you": {
+  "pos": 1,
+  "runs": 96,
+  "balls": 71,
+  "f": 10,
+  "s": 5,
+  "hand": "R"
+ },
+ "partner": {
+  "pos": 3,
+  "runs": 1,
+  "balls": 3
+ },
+ "bowler": "Dilshan Madushanker",
+ "play": [
+  {
+   "swing": "loft",
+   "leads": [
+    0.13,
+    0.16,
+    0.14
+   ],
+   "want": "four reach:100 legal",
+   "hold": 90
+  }
+ ],
+ "base": 1,
+ "hud": {
+  "hit": false
+ }
+}

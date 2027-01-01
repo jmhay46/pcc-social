@@ -1,0 +1,79 @@
+{
+ "fmt": "TEST",
+ "inn": 2,
+ "day": 2,
+ "country": "AUS",
+ "tod": "day",
+ "target": 0,
+ "base": 3,
+ "bat": "AUS",
+ "bowl": "NZ",
+ "batNames": {
+  "1": "Travis Heed",
+  "2": "Matt Renshore",
+  "3": "Jack Claytun",
+  "4": "Steve Smyth",
+  "5": "Cam Grean",
+  "6": "Josh Ingliss",
+  "7": "Alex Carree",
+  "8": "Michael Neeser",
+  "9": "Mitch Starke",
+  "10": "Scott Boulund",
+  "11": "Mitch Swepsun"
+ },
+ "bowlNames": {
+  "1": "Tom Lathum",
+  "2": "Devon Conwey",
+  "3": "Henry Nicolls",
+  "4": "Rachin Ravindraa",
+  "5": "Daryl Mitchel",
+  "6": "Tom Blundel",
+  "7": "Glenn Philips",
+  "8": "Nathan Smithe",
+  "9": "Jacob Duffie",
+  "10": "Matt Fishor",
+  "11": "Michael Raye"
+ },
+ "id": "adl3-renshaw2",
+ "score": "29/0",
+ "overs": "7.4",
+ "thisOver": [
+  "\u2022",
+  "\u2022",
+  "\u2022",
+  "\u2022"
+ ],
+ "you": {
+  "pos": 2,
+  "runs": 3,
+  "balls": 26,
+  "f": 0,
+  "s": 0,
+  "skill": 4
+ },
+ "partner": {
+  "pos": 1,
+  "runs": 24,
+  "balls": 21
+ },
+ "bowler": "Nathan Smithe",
+ "bowlerFig": {
+  "b": 22,
+  "r": 6,
+  "w": 0
+ },
+ "play": [
+  {
+   "swing": "drive",
+   "leads": [
+    0.26,
+    0.2,
+    0.3,
+    0.23,
+    0.16
+   ],
+   "want": "caught legal at:keeper|slip|gully",
+   "hold": 80
+  }
+ ]
+}

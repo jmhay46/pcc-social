@@ -1,0 +1,4 @@
+{"id": "green-zone", "fmt": "T20", "bat": "ENG", "bowl": "PAK", "score": "0/0", "overs": "0.0",
+ "you": {"pos": 1, "runs": 0, "balls": 0}, "partner": {"runs": 0, "balls": 0}, "bowler": "pace", "thisOver": [],
+ "play": [{"swing": "loft", "leads": [0.12, 0.14, 0.13], "want": "six", "hold": 60,
+           "also": [{"swing": "loft", "lead": 0.30, "want": "bowled"}, {"swing": "loft", "lead": 0.04, "want": "any"}]}]}

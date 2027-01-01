@@ -1,0 +1,9 @@
+try 0 0.15 (6, 'Lofted on-drive', False, '', '', 'Onto the shed roof!')
+try 0 0.14 (6, 'Lofted on-drive', False, '', '', 'Onto the shed roof!')
+0 0 0.15 6 Onto the shed roof! Lofted on-drive
+try 0 0.15 (4, 'Straight drive', False, '', '', 'Under the Hills hoist and into the fence')
+try 0 0.14 (2, 'Straight drive', False, '', '', 'Driven across the lawn')
+1 0 0.15 4 Under the Hills hoist and into the fence Straight drive
+try 12 0.14 (0, 'Straight drive', True, '', '', 'b Lachy Reid')
+try 12 0.15 (0, 'Forward defence', False, '', '', 'Dead bat. Solid.')
+2 12 0.45 0 b Lachy Reid Straight drive

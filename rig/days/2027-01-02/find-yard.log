@@ -1,0 +1,6 @@
+try 0 0.14 (4, 'Cover drive', False, '', '', 'Cracked into the fence')
+try 0 0.15 (4, 'Cover drive', False, '', '', 'Cracked into the fence')
+0 0 0.14 4 Cracked into the fence Cover drive
+try 0 0.14 (4, 'Square cut', False, '', '', 'Clattered the wheelie bins')
+try 0 0.15 (4, 'Square cut', False, '', '', 'Clattered the wheelie bins')
+1 0 0.14 4 Clattered the wheelie bins Square cut

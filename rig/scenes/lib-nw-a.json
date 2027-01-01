@@ -1,0 +1,43 @@
+{
+ "id": "lib-nw-a",
+ "hud": {
+  "hit": false
+ },
+ "target": 0,
+ "fmt": "TEST",
+ "bat": "NZ",
+ "bowl": "AUS",
+ "country": "AUS",
+ "tod": "night",
+ "inn": 1,
+ "day": 1,
+ "bowler": "pace",
+ "score": "212/2",
+ "overs": "89.0",
+ "you": {
+  "pos": 4,
+  "runs": 0,
+  "balls": 0,
+  "skill": 3,
+  "name": "Matt Henree"
+ },
+ "partner": {
+  "pos": 3,
+  "runs": 61,
+  "balls": 143
+ },
+ "thisOver": [],
+ "bowlerFig": {
+  "b": 108,
+  "r": 44,
+  "w": 1
+ },
+ "play": [
+  {
+   "swing": "drive",
+   "lead": null,
+   "want": "dot notout legal",
+   "hold": 40
+  }
+ ]
+}

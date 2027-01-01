@@ -1,0 +1,101 @@
+{
+ "br": {
+  "0": 0,
+  "1": 0,
+  "2": 52
+ },
+ "plan": [
+  {
+   "swing": "loft",
+   "lead": 0.15,
+   "hold": 75
+  },
+  {
+   "swing": "drive",
+   "lead": 0.15,
+   "hold": 75
+  },
+  {
+   "swing": "loft",
+   "lead": 0.45,
+   "hold": 75
+  }
+ ],
+ "res": [
+  {
+   "runs": 6,
+   "wkt": false,
+   "kind": "",
+   "how": "",
+   "runout": false,
+   "shot": "Lofted on-drive",
+   "len": 6.811399753956677,
+   "boundary": true,
+   "wide": false,
+   "noball": false,
+   "edge": false,
+   "free": false,
+   "you": true,
+   "r0": 0,
+   "name": "Travis Heed",
+   "sim": false,
+   "team": [
+    6,
+    0,
+    1
+   ],
+   "target": 0,
+   "sub": "Onto the shed roof!"
+  },
+  {
+   "runs": 4,
+   "wkt": false,
+   "kind": "",
+   "how": "",
+   "runout": false,
+   "shot": "Straight drive",
+   "len": 6.956523370408868,
+   "boundary": true,
+   "wide": false,
+   "noball": false,
+   "edge": false,
+   "free": false,
+   "you": true,
+   "r0": 6,
+   "name": "Travis Heed",
+   "sim": false,
+   "team": [
+    10,
+    0,
+    2
+   ],
+   "target": 0,
+   "sub": "Under the Hills hoist and into the fence"
+  },
+  {
+   "runs": 0,
+   "wkt": true,
+   "kind": "",
+   "how": "",
+   "runout": false,
+   "shot": "Straight drive",
+   "len": 9.711071996414102,
+   "boundary": false,
+   "wide": false,
+   "noball": false,
+   "edge": false,
+   "free": false,
+   "you": true,
+   "r0": 10,
+   "name": "Travis Heed",
+   "sim": false,
+   "team": [
+    10,
+    1,
+    3
+   ],
+   "target": 0,
+   "sub": "b Lachy Reid"
+  }
+ ]
+}

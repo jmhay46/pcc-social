@@ -1,0 +1,15 @@
+batting first after 3 boot(s)
+/tmp/rig/clips/d9a_t0/ 249 frames
+try 0 swungAt 0.028756855013376208 ['result', 'NO RUN', 'Straight drive', 0, 0, 1] after: ['wait', None, None, 0, 0, 1] errs []
+batting first after 1 boot(s)
+/tmp/rig/clips/d9a_t1/ 248 frames
+try 1 swungAt 0.028855622850959002 ['result', 'NO RUN', 'Straight drive', 0, 0, 1] after: ['wait', None, None, 0, 0, 1] errs []
+batting first after 1 boot(s)
+/tmp/rig/clips/d9a_t2/ 275 frames
+try 2 swungAt 0.02758769765079364 ['result', 'NO RUN', 'Square cut', 0, 0, 1] after: ['wait', None, None, 0, 0, 1] errs []
+batting first after 1 boot(s)
+/tmp/rig/clips/d9a_t3/ 250 frames
+try 3 swungAt 0.030046787100093054 ['result', 'NO RUN', 'Straight drive', 0, 0, 1] after: ['wait', None, None, 0, 0, 1] errs []
+batting first after 4 boot(s)
+/tmp/rig/clips/d9a_t4/ 271 frames
+try 4 swungAt 0.03407769488160518 ['result', 'NO RUN', 'Flick', 0, 0, 1] after: ['wait', None, None, 0, 0, 1] errs []

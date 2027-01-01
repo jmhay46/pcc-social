@@ -1,0 +1,13 @@
+{
+ "w": 1080,
+ "h": 1920,
+ "fps": 30.0,
+ "dur": 10.566667,
+ "audio": true,
+ "lufs": -14.5,
+ "bright": 0.2,
+ "passed": true,
+ "fails": [],
+ "notes": [],
+ "sheet": "../videos/2027-01-02-b-his-bat-qa.png"
+}

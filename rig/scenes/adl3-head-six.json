@@ -1,0 +1,76 @@
+{
+ "fmt": "TEST",
+ "inn": 2,
+ "day": 2,
+ "country": "AUS",
+ "tod": "day",
+ "target": 0,
+ "base": 1,
+ "bat": "AUS",
+ "bowl": "NZ",
+ "batNames": {
+  "1": "Travis Heed",
+  "2": "Matt Renshore",
+  "3": "Jack Claytun",
+  "4": "Steve Smyth",
+  "5": "Cam Grean",
+  "6": "Josh Ingliss",
+  "7": "Alex Carree",
+  "8": "Michael Neeser",
+  "9": "Mitch Starke",
+  "10": "Scott Boulund",
+  "11": "Mitch Swepsun"
+ },
+ "bowlNames": {
+  "1": "Tom Lathum",
+  "2": "Devon Conwey",
+  "3": "Henry Nicolls",
+  "4": "Rachin Ravindraa",
+  "5": "Daryl Mitchel",
+  "6": "Tom Blundel",
+  "7": "Glenn Philips",
+  "8": "Nathan Smithe",
+  "9": "Jacob Duffie",
+  "10": "Matt Fishor",
+  "11": "Michael Raye"
+ },
+ "id": "adl3-head-six",
+ "score": "100/2",
+ "overs": "38.2",
+ "extras": 6,
+ "thisOver": [
+  "\u2022",
+  "1"
+ ],
+ "you": {
+  "pos": 1,
+  "runs": 57,
+  "balls": 89,
+  "f": 6,
+  "s": 1
+ },
+ "partner": {
+  "pos": 4,
+  "runs": 21,
+  "balls": 68
+ },
+ "bowler": "Glenn Philips",
+ "bowlerFig": {
+  "b": 40,
+  "r": 10,
+  "w": 0
+ },
+ "play": [
+  {
+   "swing": "loft",
+   "leads": [
+    0.12,
+    0.13,
+    0.14,
+    0.11
+   ],
+   "want": "six legal noedge",
+   "hold": 100
+  }
+ ]
+}

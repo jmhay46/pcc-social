@@ -1,0 +1,2 @@
+{"id": "bowl-v11-runout", "kind": "bowl", "fmt": "T20", "bowl": "AUS", "bat": "IND", "diff": "super",
+ "balls": [{"del": "out", "pace": "stock", "len": "good", "line": "off", "release": "perfect", "field": "steer", "throw": {"end": "auto", "grade": 3}, "want": "runout", "hold": 50}]}

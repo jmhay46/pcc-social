@@ -1,0 +1,39 @@
+{
+ "br": {
+  "0": 14
+ },
+ "plan": [
+  {
+   "swing": "loft",
+   "lead": 0.45,
+   "hold": 75
+  }
+ ],
+ "res": [
+  {
+   "runs": 0,
+   "wkt": true,
+   "kind": "",
+   "how": "",
+   "runout": false,
+   "shot": "",
+   "len": 2.2674055011088767,
+   "boundary": false,
+   "wide": false,
+   "noball": false,
+   "edge": false,
+   "free": false,
+   "you": true,
+   "r0": 0,
+   "name": "Travis Heed",
+   "sim": false,
+   "team": [
+    0,
+    1,
+    1
+   ],
+   "target": 0,
+   "sub": "b Lachy Reid"
+  }
+ ]
+}

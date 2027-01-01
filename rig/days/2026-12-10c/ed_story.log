@@ -1,0 +1,4 @@
+style for 2026-12-10-c-the-green-cap -> pixel / card
+music for 2026-12-10-c-the-green-cap -> chip-192783 124 bpm minor
+rendered /home/claude/pcc-social/videos/2026-12-10-c-the-green-cap.mp4 17.5s layout OK
+STYLE {'transition': 'pixel', 'ending': 'card'} TRACK chip-192783 frames 525 17.5

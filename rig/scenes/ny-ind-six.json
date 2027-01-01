@@ -1,0 +1,48 @@
+{
+ "id": "ny-ind-six",
+ "fmt": "ODI",
+ "bat": "IND",
+ "bowl": "ZIM",
+ "country": "IND",
+ "tod": "day",
+ "target": 0,
+ "score": "148/2",
+ "overs": "27.3",
+ "batNames": {
+  "1": "Shubman Gil",
+  "2": "Yashasvi Jaiswel",
+  "3": "Virat Kholi",
+  "4": "Shreyas Iyar",
+  "5": "KL Rahool",
+  "6": "Hardik Pandiya",
+  "7": "Axar Patell",
+  "8": "Kuldeep Yadev",
+  "9": "Arshdeep Singhh",
+  "10": "Mohammed Siraaj",
+  "11": "Jasprit Bumrha"
+ },
+ "you": {
+  "pos": 4,
+  "runs": 38,
+  "balls": 41
+ },
+ "partner": {
+  "runs": 52,
+  "balls": 60
+ },
+ "bowler": "spin",
+ "play": [
+  {
+   "swing": "loft",
+   "lead": 0.13,
+   "shot": {
+    "dir": -6,
+    "up": 34,
+    "v": 37
+   },
+   "want": "six",
+   "hold": 70
+  }
+ ],
+ "noAch": true
+}

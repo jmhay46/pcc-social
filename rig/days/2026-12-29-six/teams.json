@@ -1,0 +1,318 @@
+{
+"AUS": [
+{
+"n": "Travis Head",
+"db": "Trevor Heald",
+"bat": 0,
+"bw": 0,
+"bowl": 0
+},
+{
+"n": "Jake Weatherald",
+"db": null,
+"bat": 76,
+"bw": 0,
+"bowl": 0
+},
+{
+"n": "Jack Clayton",
+"db": null,
+"bat": 78,
+"bw": 0,
+"bowl": 0
+},
+{
+"n": "Steve Smith",
+"db": "Stefan Smitherson",
+"bat": 0,
+"bw": 0,
+"bowl": 0
+},
+{
+"n": "Cameron Green",
+"db": "Camden Greenway",
+"bat": 0,
+"bw": 1,
+"bowl": 0
+},
+{
+"n": "Josh Inglis",
+"db": null,
+"bat": 81,
+"bw": 0,
+"bowl": 0
+},
+{
+"n": "Alex Carey",
+"db": "Alec Carrow",
+"bat": 0,
+"bw": 0,
+"bowl": 0
+},
+{
+"n": "Pat Cummins",
+"db": "Paddy Cumberford",
+"bat": 0,
+"bw": 1,
+"bowl": 0
+},
+{
+"n": "Todd Murphy",
+"db": null,
+"bat": 32,
+"bw": 1,
+"bowl": 78
+},
+{
+"n": "Josh Hazlewood",
+"db": "Joss Hazelwick",
+"bat": 0,
+"bw": 1,
+"bowl": 0
+},
+{
+"n": "Scott Boland",
+"db": null,
+"bat": 24,
+"bw": 1,
+"bowl": 87
+}
+],
+"NZ": [
+{
+"n": "Tom Latham",
+"db": "Tobin Lathbury",
+"bat": 0,
+"bw": 0,
+"bowl": 0
+},
+{
+"n": "Devon Conway",
+"db": "Devlin Conroy",
+"bat": 0,
+"bw": 0,
+"bowl": 0
+},
+{
+"n": "Henry Nicholls",
+"db": null,
+"bat": 78,
+"bw": 0,
+"bowl": 0
+},
+{
+"n": "Rachin Ravindra",
+"db": "Rachit Ravindar",
+"bat": 0,
+"bw": 1,
+"bowl": 0
+},
+{
+"n": "Daryl Mitchell",
+"db": "Darren Mitcham",
+"bat": 0,
+"bw": 0,
+"bowl": 0
+},
+{
+"n": "Tom Blundell",
+"db": "Todd Blundon",
+"bat": 0,
+"bw": 0,
+"bowl": 0
+},
+{
+"n": "Glenn Phillips",
+"db": "Graham Philby",
+"bat": 0,
+"bw": 1,
+"bowl": 0
+},
+{
+"n": "Nathan Smith",
+"db": null,
+"bat": 58,
+"bw": 1,
+"bowl": 80
+},
+{
+"n": "Kyle Jamieson",
+"db": "Kyler Jamison",
+"bat": 0,
+"bw": 1,
+"bowl": 0
+},
+{
+"n": "Matt Henry",
+"db": "Mark Henley",
+"bat": 0,
+"bw": 1,
+"bowl": 0
+},
+{
+"n": "Michael Rae",
+"db": null,
+"bat": 20,
+"bw": 1,
+"bowl": 77
+}
+],
+"ENG": [
+{
+"n": "Ben Duckett",
+"db": "Bennett Duckham",
+"bat": 0,
+"bw": 0,
+"bowl": 0
+},
+{
+"n": "Emilio Gay",
+"db": null,
+"bat": 76,
+"bw": 0,
+"bowl": 0
+},
+{
+"n": "Jamie Smith",
+"db": "Jimmy Smithfield",
+"bat": 0,
+"bw": 0,
+"bowl": 0
+},
+{
+"n": "Joe Root",
+"db": "Joby Rootes",
+"bat": 0,
+"bw": 0,
+"bowl": 0
+},
+{
+"n": "Harry Brook",
+"db": "Harvey Brooksby",
+"bat": 0,
+"bw": 0,
+"bowl": 0
+},
+{
+"n": "Dan Lawrence",
+"db": null,
+"bat": 78,
+"bw": 1,
+"bowl": 62
+},
+{
+"n": "Jordan Cox",
+"db": null,
+"bat": 78,
+"bw": 0,
+"bowl": 0
+},
+{
+"n": "Gus Atkinson",
+"db": "Guy Atterton",
+"bat": 0,
+"bw": 1,
+"bowl": 0
+},
+{
+"n": "Ollie Robinson",
+"db": null,
+"bat": 40,
+"bw": 1,
+"bowl": 86
+},
+{
+"n": "Jofra Archer",
+"db": "Joffrey Archway",
+"bat": 0,
+"bw": 1,
+"bowl": 0
+},
+{
+"n": "Sonny Baker",
+"db": null,
+"bat": 18,
+"bw": 1,
+"bowl": 79
+}
+],
+"SA": [
+{
+"n": "Aiden Markram",
+"db": "Adrian Markham",
+"bat": 0,
+"bw": 0,
+"bowl": 0
+},
+{
+"n": "Marques Ackerman",
+"db": null,
+"bat": 77,
+"bw": 0,
+"bowl": 0
+},
+{
+"n": "David Bedingham",
+"db": null,
+"bat": 82,
+"bw": 0,
+"bowl": 0
+},
+{
+"n": "Temba Bavuma",
+"db": "Themba Bavana",
+"bat": 0,
+"bw": 0,
+"bowl": 0
+},
+{
+"n": "Tony de Zorzi",
+"db": "Toby de Zorza",
+"bat": 0,
+"bw": 0,
+"bowl": 0
+},
+{
+"n": "Ryan Rickelton",
+"db": "Ryder Rickleton",
+"bat": 0,
+"bw": 0,
+"bowl": 0
+},
+{
+"n": "Wiaan Mulder",
+"db": "Wian Moulder",
+"bat": 0,
+"bw": 1,
+"bowl": 0
+},
+{
+"n": "Marco Jansen",
+"db": "Markus Janssens",
+"bat": 0,
+"bw": 1,
+"bowl": 0
+},
+{
+"n": "Kagiso Rabada",
+"db": "Kagelo Rabana",
+"bat": 0,
+"bw": 1,
+"bowl": 0
+},
+{
+"n": "Anrich Nortje",
+"db": null,
+"bat": 20,
+"bw": 1,
+"bowl": 88
+},
+{
+"n": "Dane Paterson",
+"db": null,
+"bat": 22,
+"bw": 1,
+"bowl": 80
+}
+]
+}

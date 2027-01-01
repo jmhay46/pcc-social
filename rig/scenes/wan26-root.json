@@ -1,0 +1,71 @@
+{
+ "fmt": "TEST",
+ "bat": "ENG",
+ "bowl": "SA",
+ "inn": 1,
+ "day": 1,
+ "country": "SA",
+ "tod": "day",
+ "batNames": {
+  "1": "Ben Duckitt",
+  "2": "Emilio Gaye",
+  "3": "Asa Tryb",
+  "4": "Joe Roote",
+  "5": "Harry Brooke",
+  "6": "Dan Lawrense",
+  "7": "Jordan Cocks",
+  "8": "Gus Atkinsun",
+  "9": "Jofra Archar",
+  "10": "Ollie Robinsun",
+  "11": "Sonny Bayker"
+ },
+ "bowlNames": {
+  "1": "Aiden Markrem",
+  "2": "Tony de Zorzee",
+  "3": "Zubayr Hamzah",
+  "4": "Temba Bavumah",
+  "5": "David Bedinghem",
+  "6": "Ryan Rickeltun",
+  "7": "Wiaan Muldar",
+  "8": "Marco Jansin",
+  "9": "Simon Harmar",
+  "10": "Kagiso Rabadah",
+  "11": "Anrich Nortjee"
+ },
+ "target": 0,
+ "bowler": "Anrich Nortjee",
+ "base": 1,
+ "id": "wan26-root",
+ "score": "244/2",
+ "overs": "57.0",
+ "extras": 4,
+ "thisOver": [],
+ "bowlerFig": {
+  "b": 84,
+  "r": 55,
+  "w": 1
+ },
+ "you": {
+  "pos": 4,
+  "runs": 19,
+  "balls": 43
+ },
+ "partner": {
+  "pos": 3,
+  "runs": 46,
+  "balls": 84
+ },
+ "play": [
+  {
+   "swing": "drive",
+   "leads": [
+    0.2,
+    0.24,
+    0.06,
+    0.04
+   ],
+   "want": "caught edge legal",
+   "hold": 80
+  }
+ ]
+}

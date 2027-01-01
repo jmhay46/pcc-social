@@ -1,0 +1,44 @@
+{
+ "id": "lib-six-a",
+ "hud": {
+  "hit": false
+ },
+ "target": 0,
+ "fmt": "ODI",
+ "bat": "IND",
+ "bowl": "AUS",
+ "bowler": "spin",
+ "score": "241/4",
+ "overs": "44.2",
+ "you": {
+  "pos": 4,
+  "runs": 93,
+  "balls": 103
+ },
+ "partner": {
+  "runs": 23,
+  "balls": 30
+ },
+ "thisOver": [
+  "1",
+  "1"
+ ],
+ "bowlerFig": {
+  "b": 50,
+  "r": 41,
+  "w": 1
+ },
+ "play": [
+  {
+   "swing": "loft",
+   "leads": [
+    0.12,
+    0.14,
+    0.13,
+    0.11
+   ],
+   "want": "six legal",
+   "hold": 50
+  }
+ ]
+}

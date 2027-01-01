@@ -1,0 +1,42 @@
+{
+ "id": "nightwatchman-ball3",
+ "fmt": "TEST",
+ "bat": "NZ",
+ "bowl": "AUS",
+ "country": "AUS",
+ "tod": "night",
+ "score": "212/2",
+ "overs": "89.2",
+ "inn": 1,
+ "day": 1,
+ "you": {
+  "pos": 4,
+  "runs": 0,
+  "balls": 2,
+  "skill": 3,
+  "name": "Matt Henree"
+ },
+ "partner": {
+  "pos": 3,
+  "runs": 61,
+  "balls": 143
+ },
+ "bowler": "pace",
+ "play": [
+  {
+   "swing": "drive",
+   "leads": [
+    0.3,
+    0.26,
+    0.28,
+    0.32
+   ],
+   "want": "bowled",
+   "hold": 80
+  }
+ ],
+ "thisOver": [
+  "\u2022",
+  "\u2022"
+ ]
+}
