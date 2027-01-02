@@ -29,6 +29,8 @@ Small numbers, paid views not separated, and most of the winners rode the Boxing
 
 - 1 Jan, Michael on the three-a-day set: didn't like the India v Zimbabwe fan video ("A six is a six": a fan counting down to a match two days away; no reason given). Liked the England resolution one but "the bowler needs to bowl a short ball then. They were good/full": when the joke or the real moment is about a short ball, the game's ball has to look short (scene `want` with `len>=8`). Backyard: he changed "trial ball" to "FIRST BALL OF 2027" on the fence, bowled, then "CAN'T GET OUT FIRST BALL."
 
+- 2 Jan, Michael picked only A of three: the Aussie dad at the shed who won't talk about 1985-86 (fan feeling about the SCG Test, drawn characters, one real ball as his fear). Passed on B (backyard kid who won't give the bat back, day to night) and C (Rohit's 264 at Eden recreated for his 300th ODI), no reason given.
+
 - Split screens (Michael, 29 Dec, on "Backyard v Saturday": "i like the field vs backyard, but the batter needs to be the same batting hand"): when two halves stand for the same player, both batters bat with the same hand. The backyard rig (`days/2026-12-29/yard.py`) sets the hand in its SETUP.
 
 ## The 18 Dec pivot (Michael, read this first)
